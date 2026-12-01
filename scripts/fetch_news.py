@@ -52,8 +52,8 @@ PAGES_BASE = _pages_base()
 LIVE_JSON = PAGES_BASE + "/data/latest.json"
 HISTORY_URL = PAGES_BASE + "/data/history.json"
 CPO_HISTORY_URL = PAGES_BASE + "/data/cpo_history.json"
-CPO_PRIMARY_URL = "https://www.investing.com/commodities/palm-oil-historical-data"
-CPO_FALLBACK_URL = "https://tradingeconomics.com/commodity/palm-oil"
+CPO_PRIMARY_URL = "https://tradingeconomics.com/commodity/palm-oil"
+CPO_FALLBACK_URL = "https://www.investing.com/commodities/palm-oil-historical-data"
 CPO_LOOKBACK_DAYS = max(30, int(os.getenv("CPO_LOOKBACK_DAYS", "365")))
 # TBS sanity band. Configurable so a genuine market move cannot silently void
 # every reading the way a hardcoded band eventually would.
@@ -553,24 +553,56 @@ def fetch_json(url: str):
         return None
 
 
-def _cpo_date(value: str) -> str | None:
+def _cpo_date(value: str, year: int | None = None) -> str | None:
     value = clean_text(value).replace(",", "")
     for pattern in ("%b %d %Y", "%B %d %Y", "%Y-%m-%d", "%d/%m/%Y", "%m/%d/%Y"):
         try:
             return datetime.strptime(value, pattern).date().isoformat()
         except ValueError:
             continue
+    short_date = re.fullmatch(r"([A-Za-z]{3})/(\d{1,2})", value)
+    if short_date:
+        try:
+            parsed = datetime.strptime(
+                f"{short_date[1]} {short_date[2]} {year or date.today().year}",
+                "%b %d %Y",
+            ).date()
+            if year is None and parsed > date.today() + timedelta(days=1):
+                parsed = parsed.replace(year=parsed.year - 1)
+            return parsed.isoformat()
+        except ValueError:
+            pass
     return None
 
 
 def _cpo_points_from_html(content: bytes, source: str) -> list[dict]:
-    """Extract date/close pairs from a provider page without trusting scripts."""
+    """Extract dated closes, including Trading Economics' current quote row."""
     soup = BeautifulSoup(content, "html.parser")
     points = {}
     for row in soup.select("tr"):
         cells = [clean_text(cell.get_text(" ", strip=True)) for cell in row.select("th, td")]
         if len(cells) < 2:
             continue
+
+        if source == "Trading Economics" and any(
+            re.search(r"\bpalm oil\b", cell, re.IGNORECASE) for cell in cells
+        ):
+            day = next(
+                (parsed for cell in reversed(cells) if (parsed := _cpo_date(cell))),
+                None,
+            )
+            price_match = re.fullmatch(
+                r"(\d{1,3}(?:,\d{3})+(?:\.\d{1,2})?|\d{2,6}(?:\.\d{1,2})?)",
+                cells[1].replace(" ", ""),
+            )
+            if day and price_match:
+                points[day] = {
+                    "date": day,
+                    "price": round(float(price_match[1].replace(",", "")), 2),
+                    "source": source,
+                    "currency": "MYR",
+                }
+
         day = _cpo_date(cells[0])
         if not day:
             continue
@@ -590,11 +622,11 @@ def _cpo_points_from_html(content: bytes, source: str) -> list[dict]:
 
 
 def fetch_cpo_history() -> tuple[list[dict], str | None, list[str]]:
-    """Fetch a rolling daily FCPO series, preferring Investing.com over fallback."""
+    """Fetch the rolling daily CPO series, preferring Trading Economics."""
     errors = []
     providers = [
-        ("Investing.com", CPO_PRIMARY_URL),
-        ("Trading Economics", CPO_FALLBACK_URL),
+        ("Trading Economics", CPO_PRIMARY_URL),
+        ("Investing.com", CPO_FALLBACK_URL),
     ]
     cutoff = date.today() - timedelta(days=CPO_LOOKBACK_DAYS)
     for source, url in providers:
@@ -793,7 +825,14 @@ def main() -> int:
     STAGE_STATUS["tbs"] = "ok" if tbs_prices else "unavailable"
     cpo_points, cpo_source, cpo_errors = fetch_cpo_history()
     cpo_history = update_cpo_history(cpo_points, cpo_source, datetime.now(timezone.utc).isoformat())
-    STAGE_STATUS["cpo"] = "ok" if cpo_history else "unavailable"
+    STAGE_STATUS["cpo"] = "ok" if cpo_points else "unavailable"
+    if cpo_points:
+        latest_cpo = cpo_points[-1]
+        log(f"CPO: {len(cpo_points)} fresh daily points from {cpo_source}; latest {latest_cpo['date']} at MYR {latest_cpo['price']}.")
+    else:
+        log("CPO: no fresh price points; retaining previously collected history.")
+        for error in cpo_errors:
+            log(f"CPO source issue: {error}")
     existing = DATA / "latest.json"
     if not stories:
         # The committed data/latest.json is only a seed. Publishing it would

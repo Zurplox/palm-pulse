@@ -11,6 +11,7 @@ import sys
 import types
 import unittest
 from datetime import datetime, timezone
+from unittest.mock import patch
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
@@ -94,6 +95,33 @@ class CpoHistory(unittest.TestCase):
         <tr><td>Nov 05, 2026</td><td>n/a</td></tr></table>
         """
         self.assertEqual(fn._cpo_points_from_html(html, "Trading Economics"), [])
+
+    def test_extracts_trading_economics_current_quote(self):
+        today = datetime.now().strftime("%b/%d")
+        html = f"""
+        <table><tr><td>Palm Oil</td><td>4,241.00</td><td></td>
+        <td>-23.00</td><td>-0.54%</td><td>-8.78%</td>
+        <td>1.95%</td><td>{today}</td></tr></table>
+        """.encode()
+
+        points = fn._cpo_points_from_html(html, "Trading Economics")
+        self.assertEqual(len(points), 1)
+        self.assertEqual(points[0]["date"], datetime.now().date().isoformat())
+        self.assertEqual(points[0]["price"], 4241.0)
+        self.assertEqual(points[0]["source"], "Trading Economics")
+
+    def test_fetch_prefers_trading_economics(self):
+        html = f"""
+        <table><tr><td>Palm Oil</td><td>4,241.00</td><td>{datetime.now().strftime("%b/%d")}</td></tr></table>
+        """.encode()
+        response = types.SimpleNamespace(content=html, raise_for_status=lambda: None)
+        with patch.object(fn.requests, "get", return_value=response) as get:
+            points, source, errors = fn.fetch_cpo_history()
+
+        self.assertEqual(get.call_args.args[0], fn.CPO_PRIMARY_URL)
+        self.assertEqual(source, "Trading Economics")
+        self.assertEqual(points[0]["price"], 4241.0)
+        self.assertEqual(errors, [])
 
 
 class Classification(unittest.TestCase):
