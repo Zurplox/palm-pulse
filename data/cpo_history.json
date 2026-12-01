@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T10:53:35.678860+00:00",
-  "source": "Investing.com",
+  "updated_at": "2026-12-01T14:46:38.086865+00:00",
+  "source": "Trading Economics",
   "currency": "MYR",
   "points": [
     {
@@ -1135,6 +1135,12 @@
       "date": "2026-11-20",
       "price": 4217.0,
       "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-12-01",
+      "price": 4241.0,
+      "source": "Trading Economics",
       "currency": "MYR"
     }
   ]
