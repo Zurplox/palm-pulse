@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-05T03:41:54.818092+00:00",
+  "generated_at": "2026-12-05T18:53:40.855487+00:00",
   "timezone": "Asia/Singapore",
-  "market_signal": "Balanced",
+  "market_signal": "Cautious",
   "story_count": 18,
   "gemini_enabled": true,
-  "ai_model": "gemini-3.6-flash",
-  "master_summary": "RINGKASAN EKSEKUTIF\n- Pergerakan harga CPO global mengalami dinamika fluktuatif, sempat menguat tipis 0,44 persen namun secara mingguan cenderung tertekan akibat lesunya permintaan ekspor dan melemahnya harga minyak kedelai.\n- Pemerintah Indonesia menetapkan kewajiban penggunaan portal NADI untuk ekspor sawit mulai 1 Januari 2027, sementara CPOPC memperkuat posisi global dengan bergabungnya Nigeria dan mendorong pengakuan sertifikasi ISPO serta MSPO di Uni Eropa.\n- Di Malaysia, penumpukan stok CPO memicu kendala operasional hingga menyebabkan sejumlah pabrik kelapa sawit menghentikan sementara penerimaan dan pengolahan akibat tangki penyimpanan yang penuh.\nINDONESIA\n- Mekanisme ekspor minyak sawit Indonesia akan diwajibkan melalui portal NADI mulai 1 Januari 2027, yang mengharuskan eksportir menyiapkan dokumen kontrak secara komprehensif.\n- Perusahaan kelapa sawit dan pertambangan di Indonesia tercatat telah membayar denda hampir mencapai 1 miliar dolar AS terkait penyelesaian pelanggaran regulasi.\n- CPOPC terus mendukung agar sertifikasi ISPO dari Indonesia dan MSPO dari Malaysia dapat diakui oleh Uni Eropa dalam kerangka kepatuhan regulasi EUDR.\nMALAYSIA\n- Sejumlah pabrik kelapa sawit di Malaysia dilaporkan menghentikan operasional sementara waktu karena tangki penyimpanan CPO telah penuh akibat penumpukan stok.\n- Harga CPO Malaysia secara mingguan mengalami penurunan akibat tingginya tingkat persediaan dan permintaan ekspor yang masih lambat.\n- Malaysia dijadwalkan akan memimpin organisasi CPOPC mulai tahun 2027 seiring dengan masuknya Nigeria sebagai anggota baru.\nPENGGERAK HARGA DAN PASAR\n- Harga CPO sempat menguat 0,44 persen pada 4 Desember 2026 yang didorong oleh pengumuman rencana biaya verifikasi ekspor dari Indonesia.\n- Penurunan harga minyak kedelai di bursa CBOT serta lemahnya permintaan global menjadi penekan utama yang menahan laju kenaikan harga CPO dari posisi sebelumnya di RM5.200 per ton.\n- Berdasarkan analisis pasar, Analis Andrial Saputra memprediksi adanya peluang harga CPO bergerak kembali ke level RM5.000 per ton jika faktor penentu pasar membaik.\nDAMPAK BAGI PEKEBUN\n- Harga TBS sawit pekebun mitra swadaya di Provinsi Riau periode 2–8 Desember 2026 mengalami penurunan sebesar Rp116,66 per kg, sehingga harga untuk tanaman umur 9 tahun ditetapkan menjadi Rp3.410,46 per kg.\n- Penuhnya tangki penyimpanan dan berhentinya sementara operasional pabrik di Malaysia menjadi sinyal kewaspadaan bagi pekebun terkait potensi kelancaran penyerapan FFB di tingkat pabrik.\n- Kepastian regulasi ekspor dan penguatan sertifikasi ISPO diharapkan dapat menjaga kepastian tata niaga dan penerimaan harga TBS yang adil bagi pekebun dalam jangka panjang.\nPANTAUAN\n- Kesiapan dan sosialisasi alur dokumen eksportir menjelang pemberlakuan wajib portal NADI pada 1 Januari 2027.\n- Perkembangan tingkat stok CPO di Malaysia dan dampaknya terhadap kelancaran operasional pabrik kelapa sawit dalam menyerap FFB pekebun.\n- Pergerakan harga minyak nabati pesaing, khususnya minyak kedelai di bursa CBOT, serta volume permintaan dari negara pengimpor utama.\n- Progres diplomasi CPOPC terkait pengakuan sertifikasi ISPO dan MSPO oleh Uni Eropa menjelang penerapan regulasi EUDR.",
+  "ai_model": "gemini-3.5-flash-lite",
+  "master_summary": "RINGKASAN EKSEKUTIF\n- Industri kelapa sawit global menghadapi dinamika harga yang fluktuatif, dipengaruhi oleh pelemahan harga minyak kedelai, lambatnya permintaan global, serta masalah kapasitas penyimpanan di tingkat pabrik Malaysia.\n- Kebijakan baru di Indonesia mewajibkan penggunaan portal NADI untuk ekspor sawit mulai 1 Januari 2027, sementara Nigeria resmi menjadi anggota penuh keenam CPOPC untuk memperkuat koalisi produsen global.\n- Pasar berjangka FCPO di Bursa Malaysia sempat mengalami penurunan harian akibat tekanan pasar global, namun juga sempat berbalik menguat didorong pelemahan nilai tukar Ringgit dan lonjakan impor India.\nINDONESIA\n- Provinsi Kalimantan Selatan mengembangkan program integrasi sapi dan sawit guna mendukung swasembada daging nasional.\n- Mekanisme ekspor minyak sawit Indonesia memasuki babak baru dengan kewajiban penggunaan Portal NADI mulai 1 Januari 2027, di mana eksportir harus menyiapkan dokumen kontrak.\n- Harga TBS kelapa sawit pekebun mitra swadaya di Provinsi Riau periode 2 hingga 8 Desember 2026 mengalami penurunan sebesar Rp116,66 per kilogram, dengan harga untuk tanaman umur 9 tahun menjadi Rp3.410,46 per kilogram.\n- Analis memprediksi harga CPO memiliki peluang untuk kembali ke level RM5.000 per ton, meskipun saat ini harga menghadapi tekanan setelah sempat menyentuh RM5.200 per ton.\nMALAYSIA\n- Sejumlah pabrik kelapa sawit di Malaysia terpaksa menghentikan operasional sementara karena tangki penyimpanan sudah penuh, menurut laporan MPOB.\n- Malaysia berencana memperluas pasar global sawit dan melindungi pekebun pada tahun depan, serta akan mendorong akses pasar yang lebih luas saat menjabat sebagai ketua Dewan Negara-Negara Produsen Minyak Sawit atau CPOPC pada 2027.\n- Kontrak berjangka CPO di Bursa Malaysia mencatatkan penurunan mingguan akibat tekanan pasar global, harga minyak kedelai yang lemah, serta permintaan yang lambat.\n- Harga CPO sempat berbalik menguat ke level 4.319 Ringgit per ton yang ditopang oleh pelemahan nilai tukar Ringgit dan lonjakan impor dari India, serta pengumuman biaya verifikasi ekspor baru di Indonesia.\nPENGGERAK HARGA DAN PASAR\n- Harga CPO diproyeksikan bergerak terbatas atau range-bound pada perdagangan mendatang, dipengaruhi oleh faktor fundamental penawaran dan permintaan fisik.\n- Lemahnya harga minyak kedelai atau soyoil di pasar global dan lambatnya permintaan turut menyeret turun harga penutupan mingguan sawit.\n- Faktor pelemahan mata uang Ringgit Malaysia dan peningkatan impor dari India menjadi pendorong utama yang sempat mengangkat kembali harga CPO di bursa berjangka.\n- Kebijakan dan pengumuman administratif seperti biaya verifikasi ekspor di Indonesia turut memberikan sentimen pergerakan pada bursa FCPO Malaysia.\nDAMPAK BAGI PEKEBUN\n- Penurunan harga CPO di pasar internasional berdampak langsung pada melemahnya harga TBS di tingkat lokal, seperti yang terjadi pada pekebun mitra swadaya di Riau.\n- Penghentian sementara operasional sebagian pabrik sawit akibat penuhnya tangki penyimpanan berisiko menghambat kelancaran penjualan TBS segar dari pekebun kepada pabrik.\n- Program integrasi sapi dan sawit di Kalimantan Selatan berpotensi memberikan tambahan sumber pendapatan alternatif bagi pekebun di wilayah tersebut.\n- Komitmen Malaysia untuk melindungi pekebun kecil pada tahun depan diharapkan dapat memberikan jaminan kesejahteraan yang lebih baik di tengah ketidakpastian pasar.\nPANTAUAN\n- Perkembangan kapasitas penyimpanan di pabrik-pabrik kelapa sawit Malaysia untuk melihat apakah penghentian operasional akan meluas atau segera teratasi.\n- Kesiapan teknis eksportir dan sosialisasi penggunaan Portal NADI menjelang pemberlakuan wajib ekspor pada 1 Januari 2027 di Indonesia.\n- Pergerakan harga minyak nabati pesaing utama di pasar global, terutama minyak kedelai di bursa CBOT.\n- Realisasi volume ekspor ke negara-negara konsumen utama seperti India dan dinamika kebijakan anggota CPOPC setelah bergabungnya Nigeria.",
   "master_summary_type": "ai",
   "ai_summary_count": 18,
   "tbs_prices": [
@@ -14,9 +14,9 @@
       "reference_for": "Siak",
       "scheme": "Plasma",
       "palm_age_years": 9,
-      "price_rp_per_kg": 2539.27,
+      "price_rp_per_kg": 2377.01,
       "age_prices_rp_per_kg": {
-        "9": 2539.27
+        "9": 2377.01
       },
       "change_rp_per_kg": -162.26,
       "valid_from": "2026-12-02",
@@ -30,7 +30,7 @@
       "data_quality": "benchmark_only",
       "status": "current_period",
       "trend": "down",
-      "change_percent": -6.01
+      "change_percent": -6.39
     },
     {
       "region": "Riau",
@@ -59,7 +59,7 @@
       "change_percent": -4.54
     }
   ],
-  "tbs_price_updated_at": "2026-12-05T03:41:54.818092+00:00",
+  "tbs_price_updated_at": "2026-12-05T18:53:40.855487+00:00",
   "cpo_history": [
     {
       "date": "2025-12-08",
@@ -1196,9 +1196,129 @@
       "currency": "MYR"
     }
   ],
-  "cpo_price_updated_at": "2026-12-05T03:41:54.818092+00:00",
+  "cpo_price_updated_at": "2026-12-05T18:53:40.855487+00:00",
   "cpo_source": "Trading Economics",
   "stories": [
+    {
+      "id": "kalsel kembangkan integrasi sapi dan sawit untuk dukung swasembada daging nasional haisawit",
+      "title": "Kalsel Kembangkan Integrasi Sapi dan Sawit untuk Dukung Swasembada Daging Nasional - HaiSawit",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUFA2dFFXWld3RFRXUjhoVGZoSFNtY0dVZkdSUE9mbzF2V19rbmRGMEE4YkVMMlU5d1ZCVU83MEY0eU9qZmZoRDN1WFM1WFdNalZOWDBVUzZXVkFRaVRmWEJsYUhyZ1R0QVFUbUctbXZsQ1I4SURwTkt6X3V2Zk9rYjkybk4xNGxSOV9XX1ZHMlZfa3hjM25kNVd2ZHhrbG5PNS1fcml2clRlUFlIYVBRVVZDd3c3TFl3?oc=5",
+      "source": "Google News · Perkebunan (Bahasa)",
+      "country": "Indonesia",
+      "category": "Plantation",
+      "impact": "Neutral",
+      "published_at": "2026-12-05T15:50:34+00:00",
+      "lang": "id",
+      "snippet": "Kalsel Kembangkan Integrasi Sapi dan Sawit untuk Dukung Swasembada Daging Nasional HaiSawit",
+      "summary": "Kalimantan Selatan mengembangkan program integrasi sapi dan sawit. Langkah ini bertujuan untuk mendukung program swasembada daging nasional.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "malaysia expand global palm oil markets protect smallholders next year",
+      "title": "Malaysia to expand global palm oil markets and protect smallholders next year - 联合早报",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjE5WlVyVFlQWW5pajNKTkVlcmZfR0dZQ3hway16RW9obE43bThrbjdFTWpxRng0QUV5TWtjajVQajVGUE1TWXlvZm9XdVhac0lMakNPX2t6UTlXQkdWUVZTV1hhVXE4dThFaGtIN3E1dXdMYTVGcUdUTXM2bWNCM0NZMnhvSXg3ZFZKY3NYbWlERTQzYVFnVkJBU1c2Z2loZzJKVU1HbEJSRzdYN01Sc3RR?oc=5",
+      "source": "Google News · Malaysia",
+      "country": "Malaysia",
+      "category": "Plantation",
+      "impact": "Neutral",
+      "published_at": "2026-12-05T10:57:47+00:00",
+      "lang": "en",
+      "snippet": "Malaysia to expand global palm oil markets and protect smallholders next year 联合早报",
+      "summary": "Malaysia berencana memperluas pasar minyak sawit global dan melindungi petani kecil pada tahun depan. Kebijakan ini penting untuk menjaga kesejahteraan pekebun serta memperkuat posisi sawit di pasar internasional.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "harga cpo turun 0 37 persen di bursa malaysia cwibc co id",
+      "title": "Harga CPO Turun 0,37 Persen di Bursa Malaysia - cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZQVBQT0FTdnd3MllqaklNUjJ5Y2l4dGdRemRNMm9hdjljTW1sVWFJQlRCdEVCRlBTLTByeFVERGNzT3BLV2hNcmpTVWtORlRtYjlScVZBWnlySmt1djRv?oc=5",
+      "source": "Google News · Pasar (Bahasa)",
+      "country": "Malaysia",
+      "category": "Market",
+      "impact": "Negative",
+      "published_at": "2026-12-05T06:27:58+00:00",
+      "lang": "id",
+      "snippet": "Harga CPO Turun 0,37 Persen di Bursa Malaysia cwibc.co.id",
+      "summary": "Harga CPO di Bursa Malaysia dilaporkan mengalami penurunan sebesar 0,37 persen. Pergerakan harga ini penting untuk dicermati oleh para pelaku usaha dan pekebun sawit.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "harga cpo turun 0 37 persen di bursa malaysia limapagi",
+      "title": "Harga CPO Turun 0,37 Persen di Bursa Malaysia - Limapagi",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UTXY1d0tKUjdMVGVlRm14dDY1UDN6ZW1xb2RRUUdHUDQ2S0NRdm1GV1B5bDB5Mlpya0J1SFJ3VXV3YnljRXBoWk9DVmZubU5SQ1JDWjlSZDkxd2JiczRXSHVraGg?oc=5",
+      "source": "Google News · Malaysia (Bahasa)",
+      "country": "Malaysia",
+      "category": "Market",
+      "impact": "Negative",
+      "published_at": "2026-12-05T06:27:50+00:00",
+      "lang": "id",
+      "snippet": "Harga CPO Turun 0,37 Persen di Bursa Malaysia Limapagi",
+      "summary": "Harga CPO tercatat turun 0,37 persen di Bursa Malaysia. Fluktuasi harga ini perlu diperhatikan karena berdampak langsung pada pendapatan industri sawit.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "malaysia push wider palm oil market access it takes global producers council chair 2027",
+      "title": "Malaysia to push for wider palm oil market access as it takes global producers’ council chair in 2027",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQ0V1UEEzUkdNU2tBVXlLRDVFaHVvbFY2NnBQdGlLZzVrVjE3VlhRUVhVYUE0cjU2MkNBN2lieDlvS1VvNG9KNFRUVy1qd21yVGF1UWIyZFk1OEthbi1FVkhfZnpWOFZfUjlsbFh6VjNCR210TXE5c1E1V01SNGJGbThDUmI0TTN2UkNudWtEZ3lFcmdQbVNDX3ZRX0ExeTRYTnhxdUI4N3RNc0dnMThhSmhEaG9SS0c3N3kxaDNOTDhqQWM0NnVwM18tRE1hWklLangyWXBnX2syUmRCOXAybmhiQk1qT0RsZ3dn0gHwAUFVX3lxTE5OUC1hYURGX1JXOUhsTDgzTmdETnFHeTU1S0NwUkNyYTRaNEs5M0tOaVFmaWlIVXdRcXAyNlVTLUNVV0lWbS1tMFZsME9sOVE0d3dzUklkQ0xjRnItRURPZmFXLUdXbzk1bmNpZUNNYjVlX2JsdUdnS0xGTUwxTkxlSnRZeDhzRzVNeDdCM1Jfcm44OGhDWm5JdVN4d0pFU2FQc0hfanJTNFEwbjRFRjFQOEhyZ3FFeHRmc3ozTnUtTGJacE5IdUNtalM3M2hCcE5JdURsendmaUlJblYzdU81VnFQWGdWLVhMLXFLeVB5eQ?oc=5",
+      "source": "Malay Mail",
+      "country": "Malaysia",
+      "category": "Malaysia",
+      "impact": "Neutral",
+      "published_at": "2026-12-05T05:13:43+00:00",
+      "lang": "en",
+      "snippet": "Malaysia to push for wider palm oil market access as it takes global producers’ council chair in 2027 Malay Mail",
+      "summary": "Malaysia akan mendorong akses pasar minyak sawit yang lebih luas seiring posisinya sebagai ketua Dewan Produsen Minyak Sawit Global pada 2027. Upaya ini penting untuk meningkatkan daya saing sawit di kancah internasional.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "some palm oil mills halted storage runs out mpob",
+      "title": "Some palm oil mills halted as storage runs out — MPOB",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85UVM1dklyaVdTalpJOTE5LXdWdWtYelN5RjFHeGMtUENnZUJFeUtSQ0IyTld6NENrT3IyODF6R080aG9DZkdBdWFXcU44WHR0?oc=5",
+      "source": "The Edge Malaysia",
+      "country": "Malaysia",
+      "category": "Malaysia",
+      "impact": "Neutral",
+      "published_at": "2026-12-05T04:59:08+00:00",
+      "lang": "en",
+      "snippet": "Some palm oil mills halted as storage runs out — MPOB The Edge Malaysia",
+      "summary": "Menurut MPOB, sejumlah pabrik kelapa sawit terpaksa menghentikan operasinya karena kapasitas penyimpanan yang sudah penuh. Kondisi ini sangat penting karena dapat mengganggu kelancaran pengolahan TBS dari para pekebun.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "cpo futures expected remain range bound next week bernamabiz",
+      "title": "CPO Futures Expected To Remain Range-Bound Next Week - BernamaBiz",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0yN2tUU1VCQWNqek1tdzNPTG9mTWdFWkR4S25jSWR1RVU3MTF1Yk42TWVmdjc1TDlTR19nN0YzM0lCeUdmS1VsZFlqLWlwS3hROHBoSA?oc=5",
+      "source": "Google News · Market",
+      "country": "Global",
+      "category": "Market",
+      "impact": "Neutral",
+      "published_at": "2026-12-05T03:38:06+00:00",
+      "lang": "en",
+      "snippet": "CPO Futures Expected To Remain Range-Bound Next Week BernamaBiz",
+      "summary": "Kontrak berjangka CPO diperkirakan akan bergerak dalam kisaran terbatas pada pekan depan. Hal ini penting diketahui pekebun untuk memantau arah pergerakan harga pasar.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "ditopang pelemahan ringgit dan lonjakan impor india harga cpo berbalik menguat ke 4 319 ringgit per ton dan berpeluang naik dua pekan berunt",
+      "title": "Ditopang Pelemahan Ringgit dan Lonjakan Impor India, Harga CPO Berbalik Menguat ke 4.319 Ringgit per Ton dan Berpeluang Naik Dua Pekan Beruntun",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPNjc3UjZSTEN2Z3ZidnczeFRUdG41cmdhTEROZkxVRUhyelNPRzY2T1pYaTVVUGpFMjhHZnJ4ZXQwbXd1ZHJ1NHVfUWNrUTdZWFptenB5UEZIemRYank5b0kwSXZjdEhMdnZ3cHBVWkZsZ3ZTRzB1ZEV3OGVFTmpoZmgwTlZVbUYyY3cwQ1U3eWlZbnV3Q3ZmRjl2WC1BbWFhMzhvV2dSdlRnNk03bFdMdldZQjdiaHA3eWd2U2lDZWdhQi1Bdi1VNy1oc0JrVUV2SHJtZVhBeEk5UDM5a29XbHN2S3o3U2lwQUJOVVhZbTV0SXo1RU56NnVQZnRxdw?oc=5",
+      "source": "Sawit Indonesia",
+      "country": "Indonesia",
+      "category": "Market",
+      "impact": "Positive",
+      "published_at": "2026-12-05T03:37:59+00:00",
+      "lang": "id",
+      "snippet": "Ditopang Pelemahan Ringgit dan Lonjakan Impor India, Harga CPO Berbalik Menguat ke 4.319 Ringgit per Ton dan Berpeluang Naik Dua Pekan Beruntun Sawit Indonesia",
+      "summary": "Harga CPO naik ke level 4.319 ringgit per ton karena didorong oleh pelemahan nilai tukar ringgit serta peningkatan impor dari India. Kondisi ini membuka peluang kenaikan harga selama dua pekan berturut-turut yang penting bagi pendapatan pekebun.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
     {
       "id": "ekspor sawit wajib lewat portal nadi mulai 1 januari 2027 eksportir harus siapkan dokumen kontrak",
       "title": "Ekspor Sawit Wajib Lewat Portal NADI Mulai 1 Januari 2027, Eksportir Harus Siapkan Dokumen Kontrak",
@@ -1210,9 +1330,9 @@
       "published_at": "2026-12-05T01:51:26+00:00",
       "lang": "id",
       "snippet": "InfoSAWIT, JAKARTA – Mekanisme ekspor minyak sawit Indonesia memasuki babak baru.",
-      "summary": "Mekanisme ekspor minyak sawit Indonesia memasuki babak baru dengan kewajiban penggunaan portal NADI mulai 1 Januari 2027. Sehubungan dengan aturan ini, para eksportir diharuskan menyiapkan dokumen kontrak pendukung.",
+      "summary": "Mekanisme ekspor minyak sawit Indonesia akan memasuki babak baru dengan kewajiban melalui portal NADI mulai 1 Januari 2027. Para eksportir harus segera menyiapkan dokumen kontrak yang diperlukan.",
       "summary_type": "ai",
-      "summary_model": "gemini-3.6-flash"
+      "summary_model": "gemini-3.5-flash-lite"
     },
     {
       "id": "berikut faktor penentu harga cpo andrial saputra prediksi peluang kembali ke rm5 000 per ton",
@@ -1225,9 +1345,9 @@
       "published_at": "2026-12-05T01:49:33+00:00",
       "lang": "id",
       "snippet": "InfoSAWIT, JAKARTA – Setelah sempat menyentuh RM5.200 per ton, harga minyak sawit mentah atau crude palm oil (CPO) kembali menghadapi tekanan akibat [Baca Selengkapnya] The post Berikut Faktor Penentu Harga CPO, Andrial Saputra Prediksi Peluang Kembali ke RM5.000 per Ton appeared first on…",
-      "summary": "Harga minyak sawit mentah (CPO) kembali menghadapi tekanan setelah sempat menyentuh level RM5.200 per ton. Meski demikian, terdapat prediksi peluang harga CPO dapat kembali ke level RM5.000 per ton tergantung pada sejumlah faktor penentu pasar.",
+      "summary": "Harga CPO sempat menyentuh RM5.200 per ton sebelum kembali menghadapi tekanan pasar. Andrial Saputra memaparkan berbagai faktor penentu serta memprediksi peluang harga CPO untuk kembali ke level RM5.000 per ton.",
       "summary_type": "ai",
-      "summary_model": "gemini-3.6-flash"
+      "summary_model": "gemini-3.5-flash-lite"
     },
     {
       "id": "harga tbs sawit mitra swadaya riau periode 2 8 desember 2026 turun rp116 66 per kg umur 9 tahun jadi rp3 410 46 per kg",
@@ -1240,9 +1360,9 @@
       "published_at": "2026-12-05T01:48:08+00:00",
       "lang": "id",
       "snippet": "InfoSAWIT, PEKANBARU – Harga tandan buah segar (TBS) kelapa sawit pekebun mitra swadaya di Provinsi Riau kembali mengalami penurunan untuk periode 2–8 [Baca Selengkapnya] The post Harga TBS Sawit Mitra Swadaya Riau Periode 2–8 Desember 2026 Turun Rp116,66 per Kg, Umur 9 Tahun Jadi Rp3.410,46 per…",
-      "summary": "Harga tandan buah segar (TBS) kelapa sawit pekebun mitra swadaya di Provinsi Riau mengalami penurunan sebesar Rp116,66 per kg untuk periode 2–8 Desember 2026. Akibat penurunan ini, harga TBS untuk kelapa sawit umur 9 tahun menjadi Rp3.410,46 per kg.",
+      "summary": "Harga TBS kelapa sawit pekebun mitra swadaya di Provinsi Riau mengalami penurunan sebesar Rp116,66 per kg untuk periode 2–8 Desember 2026. Dengan penurunan ini, harga TBS untuk tanaman umur 9 tahun menjadi Rp3.410,46 per kg.",
       "summary_type": "ai",
-      "summary_model": "gemini-3.6-flash"
+      "summary_model": "gemini-3.5-flash-lite"
     },
     {
       "id": "harga cpo malaysia turun dua hari akibat tekanan pasar global demokratis co id",
@@ -1255,9 +1375,24 @@
       "published_at": "2026-12-05T00:35:03+00:00",
       "lang": "id",
       "snippet": "Harga CPO Malaysia Turun Dua Hari Akibat Tekanan Pasar Global Demokratis.co.id",
-      "summary": "Harga CPO di Malaysia mengalami penurunan selama dua hari berturut-turut. Penurunan ini disebabkan oleh adanya tekanan dari pasar global.",
+      "summary": "Harga CPO di Malaysia mengalami penurunan selama dua hari berturut-turut akibat tekanan dari pasar global. Perkembangan ini penting dipantau karena berdampak langsung pada tren harga sawit secara keseluruhan.",
       "summary_type": "ai",
-      "summary_model": "gemini-3.6-flash"
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "resmi jadi anggota penuh keenam cpopc nigeria perluas koalisi produsen sawit lintas kawasan haisawit",
+      "title": "Resmi Jadi Anggota Penuh Keenam CPOPC, Nigeria Perluas Koalisi Produsen Sawit Lintas Kawasan - HaiSawit",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZXFwRlhVYjZCaGQ3OFkwc05Ja1ZuQVQ2aHVNWjB0WUlDSTBtRDRGM2pVN3ZNUVpZNHVPNXpINzFBeS1hdXpWQzNnOWJQOHdwNTdXa1I3MmcyaE02YW51Mk5uTUJkNmFNUTVfNFlRRWJWcnlndzI0aFFpdy1JUnNGT2ZyeEZXbHFjUHRtSmttM1FBM05ONDYxcm0zREJKX2V2Q05Iakp4em5FUUFscGhlcDZBUGpOVGVjWUE5Mzg4R2xBdUg4?oc=5",
+      "source": "Google News · Perkebunan (Bahasa)",
+      "country": "Indonesia",
+      "category": "Market",
+      "impact": "Neutral",
+      "published_at": "2026-12-04T16:09:26+00:00",
+      "lang": "id",
+      "snippet": "Resmi Jadi Anggota Penuh Keenam CPOPC, Nigeria Perluas Koalisi Produsen Sawit Lintas Kawasan HaiSawit",
+      "summary": "Nigeria resmi menjadi anggota penuh keenam di CPOPC. Bergabungnya Nigeria memperluas koalisi produsen sawit lintas kawasan.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
     },
     {
       "id": "malaysia says palm oil mills pause storage fills tradingview",
@@ -1270,24 +1405,9 @@
       "published_at": "2026-12-04T14:06:22+00:00",
       "lang": "en",
       "snippet": "Malaysia Says Palm Oil Mills Pause as Storage Fills TradingView",
-      "summary": "Pemerintah Malaysia menyatakan bahwa sejumlah pabrik kelapa sawit menghentikan sementara operasionalnya karena tangki penyimpanan minyak sawit sudah penuh.",
+      "summary": "Malaysia menyatakan pabrik kelapa sawit menghentikan operasional sementara karena tangki penyimpanan penuh. Kondisi ini penting untuk dicermati karena mencerminkan dinamika stok di tingkat pabrik.",
       "summary_type": "ai",
-      "summary_model": "gemini-3.6-flash"
-    },
-    {
-      "id": "malaysia says some palm oil mills halted storage runs out bloomberg com",
-      "title": "Malaysia Says Some Palm Oil Mills Halted as Storage Runs Out - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUUFsaDVwbzNHMWVvYllaR0hLOEhqNzBaN0FzSTNCX0l2WWpfZkhpd3F5UEY4Vk9wRlhuZkJpZmdXMUQ5ME1PMExoSC0zSy1HdTBjUVdVV014ZGhBTk1JS0VoZy0yRmRVQWo0NGJ0ZlpBbk4wZDVfNzgtLXhIUGhKMkV1VFNySUx3ZHBUbTVFekZBSUFSZUphLTNJMUxzckdQbHZfTGs4UndPVXloLWRsTw?oc=5",
-      "source": "Google News · Malaysia",
-      "country": "Malaysia",
-      "category": "Malaysia",
-      "impact": "Neutral",
-      "published_at": "2026-12-04T13:11:54+00:00",
-      "lang": "en",
-      "snippet": "Malaysia Says Some Palm Oil Mills Halted as Storage Runs Out Bloomberg.com",
-      "summary": "Beberapa pabrik kelapa sawit di Malaysia dilaporkan menghentikan operasi akibat kapasitas fasilitas penyimpanan minyak sawit yang telah habis.",
-      "summary_type": "ai",
-      "summary_model": "gemini-3.6-flash"
+      "summary_model": "gemini-3.5-flash-lite"
     },
     {
       "id": "palm oil prices malaysia end week lower",
@@ -1300,9 +1420,9 @@
       "published_at": "2026-12-04T12:51:59+00:00",
       "lang": "en",
       "snippet": "Palm oil prices in Malaysia end the week lower УкрАгроКонсалт",
-      "summary": "Harga minyak sawit di Malaysia menutup perdagangan pekan ini dengan posisi lebih rendah. Penurunan harga di akhir pekan ini menjadi indikasi perkembangan pasar yang perlu dipantau oleh para pelaku usaha sawit.",
+      "summary": "Harga minyak sawit di Malaysia ditutup lebih rendah pada akhir pekan. Penurunan harga ini penting dipantau oleh para pelaku pasar dan pekebun.",
       "summary_type": "ai",
-      "summary_model": "gemini-3.6-flash"
+      "summary_model": "gemini-3.5-flash-lite"
     },
     {
       "id": "palm oil posts weekly loss weak soyoil sluggish demand",
@@ -1315,24 +1435,9 @@
       "published_at": "2026-12-04T10:58:35+00:00",
       "lang": "en",
       "snippet": "Palm oil posts weekly loss on weak soyoil, sluggish demand KLSE Screener",
-      "summary": "Minyak sawit mencatatkan penurunan harga mingguan akibat melemahnya harga minyak kedelai dan lesunya permintaan pasar. Perkembangan ini penting dicermati karena pergerakan harga minyak nabati pesaing dan tingkat permintaan global berdampak langsung pada harga sawit.",
+      "summary": "Mencatatkan kerugian mingguan akibat harga minyak kedelai yang lemah serta permintaan yang lesu. Tren ini penting karena mempengaruhi pergerakan harga komoditas sawit secara keseluruhan.",
       "summary_type": "ai",
-      "summary_model": "gemini-3.6-flash"
-    },
-    {
-      "id": "cpopc dukung sertifikasi sawit indonesia dan malaysia diakui eropa",
-      "title": "CPOPC dukung sertifikasi sawit Indonesia dan Malaysia diakui Eropa",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR3RIUWtNUklkaWY4aklJR3RzTzFXMFg1WFNCUjFWWWZVeGY3QzY0elFwcGV6VGlFcFVIN1VyV0pfZ0p4Qmp4UndSLXhYZDB2Um1jTjctRkV3TTZnVURwOENzWWExZXFBMGhkS0FiTzJ1UEVpTHJEcy1FNUVlUUJvRloxSGlmVFNCaUNSc0gwN3JvTXpnMEhuSEF0OHdSaHd4U3RlaU1teFRHRkw5eXI2LURzY9IBswFBVV95cUxPR3RIUWtNUklkaWY4aklJR3RzTzFXMFg1WFNCUjFWWWZVeGY3QzY0elFwcGV6VGlFcFVIN1VyV0pfZ0p4Qmp4UndSLXhYZDB2Um1jTjctRkV3TTZnVURwOENzWWExZXFBMGhkS0FiTzJ1UEVpTHJEcy1FNUVlUUJvRloxSGlmVFNCaUNSc0gwN3JvTXpnMEhuSEF0OHdSaHd4U3RlaU1teFRHRkw5eXI2LURzYw?oc=5",
-      "source": "ANTARA News Jambi",
-      "country": "Indonesia",
-      "category": "Market",
-      "impact": "Neutral",
-      "published_at": "2026-12-04T10:40:21+00:00",
-      "lang": "id",
-      "snippet": "CPOPC dukung sertifikasi sawit Indonesia dan Malaysia diakui Eropa ANTARA News Jambi",
-      "summary": "CPOPC mendukung agar sertifikasi sawit Indonesia dan Malaysia diakui secara resmi di Eropa. Langkah ini penting untuk menjamin kelancaran akses pasar dan keberlanjutan perdagangan minyak sawit kedua negara di kawasan Eropa.",
-      "summary_type": "ai",
-      "summary_model": "gemini-3.6-flash"
+      "summary_model": "gemini-3.5-flash-lite"
     },
     {
       "id": "december 3 2026 commodity price position closing physical exchange market",
@@ -1345,84 +1450,9 @@
       "published_at": "2026-12-04T10:16:38+00:00",
       "lang": "en",
       "snippet": "Commodity Price Position at the Closing of Physical Exchange & Market Date December 3, 2026 for submission in December 2026 CBOT soybean, @bushel USCents 1.262,0 Soy oil, @pound (lb) US Cents 59,77 EU mkt, palm oil crude, Ina/Msia orig, cif Rott, @ton US$ – RBD Olein, Msia orig, fob Msia, @ton US$…",
-      "summary": "Posisi harga komoditas pada penutupan bursa dan pasar fisik per 3 Desember 2026 mencatat kedelai CBOT sebesar 1.262,0 sen AS per gantang dan minyak kedelai 59,77 sen AS per pon. Data penutupan harga komoditas ini penting bagi pelaku industri sawit untuk memantau pergerakan harga pasar global.",
+      "summary": "Posisi harga komoditas pada penutupan bursa fisik dan pasar bertanggal 3 Desember 2026 mencakup data kedelai CBOT, minyak kedelai, serta minyak sawit mentah CPO dan RBD Olein asal Indonesia dan Malaysia. Informasi ini penting untuk memantau perkembangan harga berbagai minyak nabati di pasar global.",
       "summary_type": "ai",
-      "summary_model": "gemini-3.6-flash"
-    },
-    {
-      "id": "posisi harga komoditas pada penutupan bursa pasar fisik 3 desember 2026",
-      "title": "Posisi Harga Komoditas pada Penutupan Bursa & Pasar Fisik, 3 Desember 2026",
-      "url": "https://gapki.id/news/2026/12/04/posisi-harga-komoditas-pada-penutupan-bursa-pasar-fisik-3-desember-2026/",
-      "source": "GAPKI (Bahasa)",
-      "country": "Indonesia",
-      "category": "Market",
-      "impact": "Neutral",
-      "published_at": "2026-12-04T10:15:35+00:00",
-      "lang": "id",
-      "snippet": "Posisi harga komoditas pada penutupan bursa pasar fisik 3 Desember 2026 menunjukkan pergerakan yang perlu dicermati pelaku industri.",
-      "summary": "Posisi harga komoditas pada penutupan bursa pasar fisik 3 Desember 2026 menunjukkan pergerakan yang perlu dicermati pelaku industri. Informasi ini penting untuk mengantisipasi arah perubahan harga di pasar komoditas.",
-      "summary_type": "ai",
-      "summary_model": "gemini-3.6-flash"
-    },
-    {
-      "id": "malaysia s crude palm oil prices decline amid weak export demand",
-      "title": "Malaysia’s crude palm oil prices decline amid weak export demand - УкрАгроКонсалт",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNemVBTVpqZTloZUNXa0VFMGp3UEhlQ3d4UEplNmN5b3Nja3lyNDBzRFJRTGhqV08xUjhpcGgwRGVrRHRtZE9oSFFFMVJDUWVXTjRocDhpVzg3NV83MlhvZG9USEJkMU04N256YkZ3dWFJM3VVamNJXzJlaGhxZGt3RHJJS2QxWi1pR18xYkRCQjR3Q3pTVzBDT2hwOUh6UzVj?oc=5",
-      "source": "Google News · Market",
-      "country": "Malaysia",
-      "category": "Market",
-      "impact": "Neutral",
-      "published_at": "2026-12-04T09:25:57+00:00",
-      "lang": "en",
-      "snippet": "Malaysia’s crude palm oil prices decline amid weak export demand УкрАгроКонсалт",
-      "summary": "Harga CPO Malaysia mengalami penurunan di tengah lemahnya permintaan ekspor. Penurunan permintaan ekspor ini penting diperhatikan karena dapat memengaruhi stabilitas harga minyak sawit secara keseluruhan.",
-      "summary_type": "ai",
-      "summary_model": "gemini-3.6-flash"
-    },
-    {
-      "id": "cpopc perluas kekuatan global nigeria resmi bergabung malaysia pimpin mulai 2027 industry co id",
-      "title": "CPOPC Perluas Kekuatan Global, Nigeria Resmi Bergabung, Malaysia Pimpin Mulai 2027 - Industry.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS3Q0cXBLZ1U1SmZMSkRZeG5lc0d2UHcyQUhDZGM0aXlyZml1S0x5R2hheXdPTlhFRFZxdmRxOWlnbmg2eTJoY3FybnFqa1ZoVU1TQXBEb3hiRUUzeUhyLUZaTkthSTBMTlJ2OHlrSXZ6dm1IbTdNVFVxUDR2TnJ2b0ZSTGo4SXpic2VXYW1uT201eFE5bTI4cGEyMjJYV0F1WmxhYU1wMFVPUldWZk5xZ19wTWJMUlpQXzhF?oc=5",
-      "source": "Google News · Malaysia (Bahasa)",
-      "country": "Malaysia",
-      "category": "Market",
-      "impact": "Neutral",
-      "published_at": "2026-12-04T08:45:00+00:00",
-      "lang": "id",
-      "snippet": "CPOPC Perluas Kekuatan Global, Nigeria Resmi Bergabung, Malaysia Pimpin Mulai 2027 Industry.co.id",
-      "summary": "CPOPC memperluas kekuatan globalnya setelah Nigeria resmi bergabung sebagai anggota. Selain itu, Malaysia dijadwalkan akan memimpin organisasi tersebut mulai tahun 2027.",
-      "summary_type": "ai",
-      "summary_model": "gemini-3.6-flash"
-    },
-    {
-      "id": "harga cpo menguat 0 44 persen pada 4 desember 2026 cwibc co id",
-      "title": "Harga CPO Menguat 0,44 Persen pada 4 Desember 2026 - cwibc.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00alFBOERlT1c2c3o5c0pCM2t6SVZmOE0wQmdTOHpUSzhKOHpmM2twUjBSNU45QUpjZ2pkQzI1VU5hZXpYRWR0Nk1jRG9KTTBVOHAwcmxLMHpqdkQ4bHF3STM3Yw?oc=5",
-      "source": "Google News · Malaysia (Bahasa)",
-      "country": "Malaysia",
-      "category": "Market",
-      "impact": "Positive",
-      "published_at": "2026-12-04T07:57:01+00:00",
-      "lang": "id",
-      "snippet": "Harga CPO Menguat 0,44 Persen pada 4 Desember 2026 cwibc.co.id",
-      "summary": "Harga CPO mengalami penguatan sebesar 0,44 persen pada 4 Desember 2026. Perubahan ini menandai adanya pergerakan positif pada harga komoditas sawit.",
-      "summary_type": "ai",
-      "summary_model": "gemini-3.6-flash"
-    },
-    {
-      "id": "harga cpo menguat 0 44 persen di tengah tekanan stok malaysia limapagi",
-      "title": "Harga CPO Menguat 0,44 Persen di Tengah Tekanan Stok Malaysia - Limapagi",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBsZ19PLW9leFktVjd3LVl6anBCNEpHNGRsc0hrVFc5dDVubHRPd09PalVEZ1oxQXpYYWYtMldzbzJwQUdtbGZKUjJoMGtGV1JnSUc4UHBaVWhiRDJRMFZ0MGtVM2hPQQ?oc=5",
-      "source": "Google News · Malaysia (Bahasa)",
-      "country": "Malaysia",
-      "category": "Market",
-      "impact": "Positive",
-      "published_at": "2026-12-04T07:56:58+00:00",
-      "lang": "id",
-      "snippet": "Harga CPO Menguat 0,44 Persen di Tengah Tekanan Stok Malaysia Limapagi",
-      "summary": "Harga CPO berhasil menguat sebesar 0,44 persen di tengah tekanan akibat kondisi stok di Malaysia. Perkembangan ini penting bagi pelaku pasar dalam memantau tren harga sawit regional.",
-      "summary_type": "ai",
-      "summary_model": "gemini-3.6-flash"
+      "summary_model": "gemini-3.5-flash-lite"
     },
     {
       "id": "malaysian palm oil futures rise following announcement upcoming indonesian export verification fee",
@@ -1435,46 +1465,16 @@
       "published_at": "2026-12-04T07:39:46+00:00",
       "lang": "en",
       "snippet": "Malaysian palm oil futures rise following announcement of upcoming Indonesian export verification fee Oils & Fats International",
-      "summary": "Harga minyak sawit berjangka Malaysia mengalami kenaikan setelah adanya pengumuman mengenai rencana pemberlakuan biaya verifikasi ekspor Indonesia. Kebijakan baru dari Indonesia tersebut memberikan pengaruh terhadap pergerakan pasar minyak sawit.",
+      "summary": "Kontrak berjangka minyak sawit Malaysia mengalami kenaikan setelah pengumuman biaya verifikasi ekspor Indonesia yang akan datang. Perubahan ini penting karena kebijakan ekspor dapat mempengaruhi harga pasar global.",
       "summary_type": "ai",
-      "summary_model": "gemini-3.6-flash"
-    },
-    {
-      "id": "palm oil prices malaysia 4 dec 2026 pressure record stocks",
-      "title": "Palm Oil Prices Malaysia, 4 Dec 2026: Pressure from Record Stocks",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeGc4ekVrS2NtNW9TcWhPMWdYX0x3SU43VGRIRDRVREhBY0h2VGlIbHR1d0F4cnVhZUh2bmpTakxJdVhpakNWVFUwTUsyRnlhR2NzdzFBOGE1Tk1LQ2pUYVpDWkMyOEtPeWVVQUUtTTg2ai1ETDFPb2NrSXdhN0RvdEJjcm80QVkzQnNXdFFn?oc=5",
-      "source": "CMB News",
-      "country": "Malaysia",
-      "category": "Market",
-      "impact": "Neutral",
-      "published_at": "2026-12-04T07:00:36+00:00",
-      "lang": "en",
-      "snippet": "Palm Oil Prices Malaysia, 4 Dec 2026: Pressure from Record Stocks CMB News",
-      "summary": "Harga minyak sawit di Malaysia pada 4 Desember 2026 berada dalam tekanan akibat tingkat stok yang mencatatkan rekor tertinggi. Tingginya jumlah persediaan ini memicu tekanan terhadap pergerakan harga pasar.",
-      "summary_type": "ai",
-      "summary_model": "gemini-3.6-flash"
-    },
-    {
-      "id": "indonesian palm oil mining companies pay nearly 1 billion fines",
-      "title": "Indonesian Palm Oil and Mining Companies Pay Nearly $1 Billion in Fines",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLURTZ3pBaWl0bm9abU1NN0VLVnZJVjlsaTB6ampyLTNqWDFpMU5lSjVvOWswbHZCUmRyM2lwOVo2V1ZPakkzd2lIN0p6dVhEdURjYUpmVktnc24zaTBqaTVzcENMaXUyckMwZlpRNDBUT0lrOFRBM3JIVjkyejhRQnJ0cGMzTFFPdzdnb0c0d1hCd3h6UkcyOXB2ZHBseWVh?oc=5",
-      "source": "Jakarta Globe",
-      "country": "Indonesia",
-      "category": "Plantation",
-      "impact": "Neutral",
-      "published_at": "2026-12-04T06:04:00+00:00",
-      "lang": "en",
-      "snippet": "Indonesian Palm Oil and Mining Companies Pay Nearly $1 Billion in Fines Jakarta Globe",
-      "summary": "Perusahaan-perusahaan kelapa sawit dan pertambangan di Indonesia membayar denda hingga mencapai hampir 1 miliar dolar AS. Hal ini menjadi sorotan penting terkait penegakan aturan dan tata kelola industri.",
-      "summary_type": "ai",
-      "summary_model": "gemini-3.6-flash"
+      "summary_model": "gemini-3.5-flash-lite"
     }
   ],
   "health": {
     "feed_error_count": 0,
     "tbs_error_count": 0,
     "cpo_error_count": 0,
-    "summary_error_count": 1,
+    "summary_error_count": 2,
     "sources_total": 15,
     "sources_failed": 0,
     "rejected_price_count": 3,
