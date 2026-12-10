@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T00:45:08.501705+00:00",
+  "updated_at": "2026-12-10T10:19:02.872367+00:00",
   "source": "Trading Economics",
   "currency": "MYR",
   "points": [
@@ -1140,6 +1140,12 @@
     {
       "date": "2026-12-09",
       "price": 4148.0,
+      "source": "Trading Economics",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-12-10",
+      "price": 4249.0,
       "source": "Trading Economics",
       "currency": "MYR"
     }
