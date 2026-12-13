@@ -1,53 +1,53 @@
 {
-  "generated_at": "2026-12-13T02:01:26.813170+00:00",
+  "generated_at": "2026-12-13T09:40:13.475062+00:00",
   "timezone": "Asia/Singapore",
-  "market_signal": "Balanced",
+  "market_signal": "Constructive",
   "story_count": 18,
   "gemini_enabled": true,
-  "ai_model": "gemini-3.8-flash",
-  "master_summary": "RINGKASAN EKSEKUTIF\n- Harga CPO fisik di Indonesia terpantau menguat ke level Rp14.800 per kg dan harga di Rotterdam meningkat, meskipun pasar berjangka masih dibayangi sentimen pelemahan akibat kenaikan persediaan di Malaysia.\n- Pemerintah Indonesia menegaskan agenda strategis penertiban 6 juta hektare lahan sawit serta percepatan hilirisasi, sementara daerah menuntut evaluasi pembagian DBH Sawit yang turun tajam.\n- Analis memperkirakan tekanan pasar akibat penumpukan stok di Malaysia bersifat sementara dan harga berpotensi pulih bertahap memasuki kuartal pertama tahun depan seiring menyusutnya cadangan minyak sawit.\nINDONESIA\n- Pemerintah menegaskan komitmen penertiban 6 juta hektare lahan kelapa sawit dan percepatan hilirisasi komoditas guna memperkuat ketahanan ekonomi nasional.\n- GAPKI Sumatera Utara mengingatkan pengusaha dan pekebun untuk mengajukan perpanjangan HGU lebih awal agar hak atas tanah tidak hangus dan kembali dikuasai negara, sementara GAPKI pusat mendukung RUU Komoditas Strategis dengan catatan pembatasan peran BUMN ekspor.\n- Pemerintah daerah melalui Gubernur Kalimantan Timur mendesak evaluasi formula alokasi DBH Sawit dari pemerintah pusat menyusul penurunan dana bagi hasil hingga 74,7 persen dalam dua tahun terakhir.\n- Riset pemanfaatan produk samping terus maju, ditandai inovasi baterai listrik berbahan limbah kelapa sawit oleh BPDP serta pengolahan tandan kosong sawit menjadi emulsifier bahan peledak oleh mahasiswa UGM.\nMALAYSIA\n- Stok minyak sawit di Malaysia dilaporkan membengkak, yang menekan pergerakan harga sebagian besar kontrak berjangka CPO di bursa regional.\n- Kalangan analis pasar memperkirakan cadangan minyak sawit Malaysia masih akan bertahan tinggi dalam jangka pendek, namun fase terburuk diperkirakan segera terlewati seiring penurunan stok pada kuartal pertama 2027.\nPENGGERAK HARGA DAN PASAR\n- Harga lelang fisik CPO di KPBN Inacom menguat Rp200 menjadi Rp14.800 per kg, didukung kenaikan harga CPO di pasar Rotterdam sebesar 25 hingga 30 dolar AS per ton.\n- Kenaikan persediaan minyak sawit di Malaysia menjadi faktor utama yang menahan laju kenaikan harga dan menekan kontrak berjangka CPO.\n- Pergerakan harga minyak nabati substitusi seperti minyak kedelai di bursa CBOT tetap menjadi penentu arah daya saing harga CPO di pasar internasional.\nDAMPAK BAGI PEKEBUN\n- Penguatan harga CPO fisik di pasar dalam negeri berpeluang menjaga harga beli TBS di tingkat pabrik dan pekebun swadaya tetap stabil hingga naik.\n- Agenda penertiban 6 juta hektare lahan menuntut pekebun swadaya memastikan kejelasan status hukum dan legalitas kebun agar tidak terdampak sanksi penertiban.\n- Anjloknya alokasi DBH Sawit bagi daerah berpotensi menghambat pembiayaan perbaikan infrastruktur jalan produksi dan fasilitas pendukung perkebunan rakyat di daerah sentra.\nPANTAUAN\n- Mekanisme teknis penertiban 6 juta hektare lahan perkebunan sawit oleh pemerintah pusat serta kepatuhan tenggat waktu perpanjangan HGU.\n- Laporan resmi data produksi, ekspor, dan cadangan stok kelapa sawit dari Malaysia untuk memastikan awal tren pemulihan harga.\n- Kelanjutan pembahasan RUU Komoditas Strategis serta respon pemerintah pusat terkait usulan penyesuaian porsi DBH Sawit bagi daerah penghasil.",
+  "ai_model": "gemini-3.5-flash-lite",
+  "master_summary": "RINGKASAN EKSEKUTIF\n- Industri kelapa sawit global menghadapi dinamika harga yang bervariasi, di mana harga CPO di bursa fisik Indonesia dan Rotterdam menguat, sementara kontrak berjangka FCPO di Malaysia sempat mengalami tekanan mingguan akibat kenaikan stok.\n- Berbagai perkembangan kebijakan dan inovasi teknologi turut mewarnai sektor hulu dan hilir, mulai dari perundingan dagang internasional, pembahasan regulasi PSR, hingga penerapan kecerdasan buatan untuk efisiensi operasional kebun.\nINDONESIA\n- Agrinas Palma dan Kementerian Pertanian sedang membahas alternatif regulasi PSR untuk lahan kelolaan negara guna mempercepat peremajaan kebun sawit rakyat.\n- GAPKI Sumatra Utara mengingatkan para pelaku usaha agar mengajukan perpanjangan HGU lebih awal agar hak atas tanah tidak gugur dan kembali dikuasai negara, serta mendukung RUU Komoditas Strategis dengan catatan khusus terkait peran BUMN ekspor.\n- Harga CPO di tender KPBN Inacom tercatat naik Rp200 menjadi Rp14.800 per kilogram, sementara harga sawit di pasar domestik terpantau menguat.\n- Indonesia memulai perundingan I-U CEPA dengan Uruguay untuk membuka peluang ekspor produk kelapa sawit ke kawasan Amerika Latin.\n- Pemanfaatan kecerdasan buatan mulai diterapkan untuk memprediksi produksi dan mendeteksi buah matang, sementara BPDP memperkenalkan inovasi baterai listrik berbahan limbah kelapa sawit.\nMALAYSIA\n- Industri sawit dan karet Malaysia dinilai tetap tangguh di tengah gelombang ketidakpastian global dan tantangan produktivitas ke depan.\n- Harga CPO Malaysia mencatatkan kenaikan tipis pada perdagangan tertentu, namun secara keseluruhan kontrak berjangka FCPO mengalami penurunan mingguan kedua akibat tingginya tingkat stok.\n- Analis pasar memperkirakan harga CPO berpotensi kembali mendapatkan momentum penguatan seiring dengan mulai menyusutnya inventori minyak sawit.\n- Lembaga keuangan seperti CGS mempertahankan pandangan overweight pada sektor perkebunan karena pasokan diprediksi mengetat akibat dampak fenomena cuaca El Nino.\nPENGGERAK HARGA DAN PASAR\n- Harga CPO fisik di bursa KPBN Inacom naik ke posisi Rp14.800 per kilogram dan harga CPO Rotterdam menguat sebesar US$ 25 hingga 30 per ton.\n- Kontrak berjangka FCPO di Malaysia menghadapi tekanan dan mencatatkan penurunan mingguan akibat tingginya stok minyak sawit yang menahan laju kenaikan harga.\n- Pergerakan harga komoditas substitusi seperti minyak kedelai di CBOT serta dinamika pasokan global turut mempengaruhi fluktuasi harga minyak sawit dunia.\n- Perkiraan pengetatan pasokan akibat El Nino di masa mendatang diprediksi menjadi faktor pendorong yang dapat mengangkat kembali momentum harga CPO.\nDAMPAK BAGI PEKEBUN\n- Pekebun berpotensi menikmati kenaikan harga TBS seiring dengan menguatnya harga CPO di pasar domestik dan lelang KPBN Inacom.\n- Kebijakan alternatif PSR pada lahan kelolaan negara yang sedang dibahas pemerintah berpeluang mempermudah proses peremajaan tanaman sawit bagi pekebun.\n- Penerapan teknologi kecerdasan buatan di masa depan dapat membantu pekebun dalam memprediksi hasil panen dan memantau tingkat kematangan buah secara lebih akurat.\n- Pemanfaatan limbah kelapa sawit untuk inovasi energi baru, seperti baterai listrik, berpotensi memberikan nilai tambah ekonomi tambahan bagi rantai pasok sawit secara keseluruhan.\nPANTAUAN\n- Pantau perkembangan regulasi alternatif PSR dan kebijakan perpanjangan HGU di Indonesia agar kepastian status lahan pekebun dan perusahaan tetap aman.\n- Awasi pergerakan tingkat inventori minyak sawit di Malaysia dan Indonesia yang menjadi penentu utama arah tren harga CPO selanjutnya.\n- Perhatikan realisasi kebijakan hilirisasi, hasil perundingan dagang internasional seperti I-U CEPA, serta dampak lanjutan dari fenomena cuaca terhadap produktivitas kebun.",
   "master_summary_type": "ai",
-  "ai_summary_count": 18,
+  "ai_summary_count": 6,
   "tbs_prices": [
     {
       "region": "Riau",
       "reference_for": "Siak",
       "scheme": "Plasma",
       "palm_age_years": 9,
-      "price_rp_per_kg": 2489.81,
+      "price_rp_per_kg": 2558.15,
       "age_prices_rp_per_kg": {
-        "9": 2489.81
+        "9": 2558.15
       },
       "change_rp_per_kg": 68.34,
       "valid_from": "2026-12-09",
       "valid_to": "2026-12-15",
-      "published_at": "2026-12-08T08:08:25+00:00",
+      "published_at": "2026-12-08T06:46:00+00:00",
       "source_name": "InfoSAWIT",
-      "source_url": "https://www.infosawit.com/2026/12/08/harga-tbs-sawit-plasma-riau-periode-915-desember-2026-naik-rp6834-per-kg-umur-9-tahun-jadi-rp358117-per-kg/",
+      "source_url": "https://www.infosawit.com/2026/12/08/peringati-hari-sawit-nasional-2026-gapki-kaltara-gelar-fun-run-libatkan-petani-plasma-hingga-peserta-malaysia/",
       "price_source": "derived",
       "cross_checked_sources": 0,
       "confidence": "infosawit",
       "data_quality": "benchmark_only",
       "status": "current_period",
       "trend": "up",
-      "change_percent": 2.82
+      "change_percent": 2.74
     },
     {
       "region": "Riau",
       "reference_for": "Siak",
       "scheme": "Swadaya",
       "palm_age_years": 9,
-      "price_rp_per_kg": 3480.01,
+      "price_rp_per_kg": 3295.63,
       "age_prices_rp_per_kg": {
-        "4": 3004.3,
-        "5": 3224.73,
-        "6": 3349.26,
-        "9": 3480.01
+        "4": 2959.9,
+        "5": 3087.68,
+        "6": 3120.12,
+        "9": 3295.63
       },
       "change_rp_per_kg": 69.55,
       "valid_from": "2026-12-09",
       "valid_to": "2026-12-15",
-      "published_at": "2026-12-12T00:14:59+00:00",
+      "published_at": "2026-12-13T06:08:58+00:00",
       "source_name": "InfoSAWIT",
       "source_url": "https://www.infosawit.com/",
       "cross_checked_sources": 1,
@@ -56,7 +56,7 @@
       "price_source": "published",
       "status": "current_period",
       "trend": "up",
-      "change_percent": 2.04
+      "change_percent": 2.16
     },
     {
       "region": "Riau",
@@ -81,7 +81,7 @@
       "trend": "flat"
     }
   ],
-  "tbs_price_updated_at": "2026-12-13T02:01:26.813170+00:00",
+  "tbs_price_updated_at": "2026-12-13T09:40:13.475062+00:00",
   "cpo_history": [
     {
       "date": "2025-12-15",
@@ -1224,9 +1224,127 @@
       "currency": "MYR"
     }
   ],
-  "cpo_price_updated_at": "2026-12-13T02:01:26.813170+00:00",
+  "cpo_price_updated_at": "2026-12-13T09:40:13.475062+00:00",
   "cpo_source": "Trading Economics",
   "stories": [
+    {
+      "id": "cgs maintains overweight plantation sees supply tightening amid el nino",
+      "title": "CGS Maintains Overweight On Plantation, Sees Supply Tightening Amid El Nino",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcWxYZ1BWbGNwSGlGamFOTHExMk9yQVZHb2lRQkVmNE56NXQ2RkpKbzc4SVpDdXFiZE9Qc0lHWE1uQ0R3cWJFRlZqRXVuMUVHQ21kLXFjSjZtc0JoaTVuY05EV253ZDV6RWRfemhjVnViQ0dxSzU4SWYtZmxoa296dTJWUjBIVmFjS3FJZHJUNmJ1M1Z6U3c1OWcwRUUyZVdQNUtwcnpnQVNrQjUtYTU5ck5WSjBQc3hpVDU0?oc=5",
+      "source": "BusinessToday Malaysia",
+      "country": "Malaysia",
+      "category": "Plantation",
+      "impact": "Positive",
+      "published_at": "2026-12-13T06:52:33+00:00",
+      "lang": "en",
+      "snippet": "CGS Maintains Overweight On Plantation, Sees Supply Tightening Amid El Nino BusinessToday Malaysia",
+      "summary": "CGS mempertahankan pandangan overweight pada sektor perkebunan karena pasokan diprediksi mengetat akibat fenomena El Nino. Kondisi ini penting bagi pekebun karena potensi penurunan pasokan dapat memengaruhi dinamika harga CPO di pasar.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "harga cpo malaysia catat kenaikan tipis 11 desember 2026 limapagi",
+      "title": "Harga CPO Malaysia Catat Kenaikan Tipis 11 Desember 2026 - Limapagi",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41Mnh0Q3ZwY2dDbUwwZ3B4cEpoWS1zM0tjMDNSVHEtZkJCMXNjM2tfS0dmcVJNZnBuaUV6UFJqMkNTQ2lack94ZkRUYkVvZjRLRFdYZjM5RFROUjI0SWY5cE96RG44UGtvSmdZ?oc=5",
+      "source": "Google News · Malaysia (Bahasa)",
+      "country": "Malaysia",
+      "category": "Market",
+      "impact": "Positive",
+      "published_at": "2026-12-13T06:48:01+00:00",
+      "lang": "id",
+      "snippet": "Harga CPO Malaysia Catat Kenaikan Tipis 11 Desember 2026 Limapagi",
+      "summary": "Harga CPO Malaysia mencatat kenaikan tipis pada 11 Desember 2026. Informasi ini penting bagi pelaku usaha untuk memantau pergerakan harga pasar.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "agrinas palma dan kementan bahas alternatif regulasi psr di lahan kelolaan negara haisawit",
+      "title": "Agrinas Palma dan Kementan Bahas Alternatif Regulasi PSR di Lahan Kelolaan Negara - HaiSawit",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOemQ2WU95c3pxWXQ2cDF5Y19jdkhENU53aFFadzdzNGJGQnliVDF0cnJFWTBmREhkcFczUm1hcDdXejd2bGRNVDMwMldibGZMZXgxM295bWhzOHo0OVkwdVV5U0dkZGRKQTFpRUZxRXp5NFFBRkNVREU2am0yY0w3ZVFzU19jMURnWGtJUWhCbjg0S2I5UklVWTZxaWU1VEFsLXNMZ0pONk9pRk1LMTd0X0hqSTRWd2M?oc=5",
+      "source": "Google News · Perkebunan (Bahasa)",
+      "country": "Indonesia",
+      "category": "Policy",
+      "impact": "Neutral",
+      "published_at": "2026-12-13T06:28:07+00:00",
+      "lang": "id",
+      "snippet": "Agrinas Palma dan Kementan Bahas Alternatif Regulasi PSR di Lahan Kelolaan Negara HaiSawit",
+      "summary": "Agrinas Palma dan Kementerian Pertanian membahas alternatif regulasi Peremajaan Sawit Rakyat (PSR) di lahan yang dikelola negara. Pembahasan ini penting untuk mencari solusi percepatan peremajaan kebun sawit rakyat di atas lahan negara.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "ai mulai ubah cara kerja perkebunan sawit prediksi produksi hingga deteksi buah matang",
+      "title": "AI Mulai Ubah Cara Kerja Perkebunan Sawit, Prediksi Produksi hingga Deteksi Buah Matang",
+      "url": "https://www.infosawit.com/2026/12/13/ai-mulai-ubah-cara-kerja-perkebunan-sawit-prediksi-produksi-hingga-deteksi-buah-matang/",
+      "source": "InfoSAWIT",
+      "country": "Indonesia",
+      "category": "Plantation",
+      "impact": "Neutral",
+      "published_at": "2026-12-13T06:08:58+00:00",
+      "lang": "id",
+      "snippet": "InfoSAWIT, JAKARTA – Pemanfaatan kecerdasan buatan atau Artificial Intelligence (AI) mulai membuka peluang baru dalam menyelesaikan berbagai persoalan operasional perkebunan kelapa sawit.",
+      "summary": "Pemanfaatan kecerdasan buatan atau Artificial Intelligence (AI) mulai diterapkan untuk mengubah cara kerja perkebunan kelapa sawit. Teknologi ini digunakan dalam memprediksi produksi hingga mendeteksi tingkat kematangan buah. Hal ini penting untuk membantu pekebun meningkatkan efisiensi dan mengatasi berbagai persoalan operasional di kebun.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "indonesia dan uruguay mulai perundingan i u cepa sawit masuk produk ekspor potensial ke amerika latin",
+      "title": "Indonesia dan Uruguay Mulai Perundingan I-U CEPA, Sawit Masuk Produk Ekspor Potensial ke Amerika Latin",
+      "url": "https://www.infosawit.com/2026/12/13/indonesia-dan-uruguay-mulai-perundingan-i-u-cepa-sawit-masuk-produk-ekspor-potensial-ke-amerika-latin/",
+      "source": "InfoSAWIT",
+      "country": "Indonesia",
+      "category": "Market",
+      "impact": "Neutral",
+      "published_at": "2026-12-13T06:01:16+00:00",
+      "lang": "id",
+      "snippet": "InfoSAWIT, JAKARTA – Indonesia mulai membuka peluang perluasan pasar produk kelapa sawit ke kawasan Amerika Latin melalui peluncuran perundingan Perjanjian Kemitraan Ekonomi [Baca Selengkapnya] The post Indonesia dan Uruguay Mulai Perundingan I-U CEPA, Sawit Masuk Produk Ekspor Potensial ke…",
+      "summary": "Indonesia dan Uruguay resmi memulai perundingan Perjanjian Kemitraan Ekonomi atau I-U CEPA. Dalam perundingan tersebut, kelapa sawit dimasukkan sebagai salah satu produk ekspor potensial ke kawasan Amerika Latin. Langkah ini penting untuk memperluas pasar ekspor produk sawit nasional ke kancah internasional.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "emiten sawit hadapi tekanan produktivitas pada 2027 demokratis co id",
+      "title": "Emiten Sawit Hadapi Tekanan Produktivitas pada 2027 - Demokratis.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9waHg1TGRHYUg3NTkxWWpWYXVVVGhJQTlYYmx0YXdaamhVU24wV1pfWVpHQ0VpRzNXLVVZR01WSXJ1UE00b3A0c1RuU2piNS0tbHhibWVMQTU4SUVPYjBqaGhSVEdRM0ox?oc=5",
+      "source": "Google News · Kebijakan (Bahasa)",
+      "country": "Indonesia",
+      "category": "Policy",
+      "impact": "Neutral",
+      "published_at": "2026-12-13T05:08:24+00:00",
+      "lang": "id",
+      "snippet": "Emiten Sawit Hadapi Tekanan Produktivitas pada 2027 Demokratis.co.id",
+      "summary": "Emiten sawit diprediksi akan menghadapi tekanan produktivitas pada tahun 2027. Informasi ini penting bagi pemangku kepentingan industri untuk mempersiapkan strategi mitigasi dalam menghadapi tantangan hasil panen.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "riding waves uncertainty malaysia s palm oil rubber industries stay resilient 2026",
+      "title": "Riding waves of uncertainty: Malaysia's palm oil, rubber industries stay resilient in 2026",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOTZjQkMwTnJzS0ZqQTJEa21yQ19tb0k3VmRycy1kWGRnUGcwWGs4WF9NNG9odWV4T1I1bmU3UmFManJqXzI5MV9GQml5aGh6RUR0cDJ1Y1MxVS01WjBkUVc5d01SbHpualRhMmQxR2t3ZDZiRE1melFlTzZvcFZZYldKbEw0REZSQWlockMzdmh5bkExaTltak9MZ3dpeFhpYWtGY1VSWDZCQlJMM0h0V1Q5SndtNldpX2hsdVc1QdIBxAFBVV95cUxNRDJ5VVJnc00wRmhIOTJXVlV2UFc0c3ZuVlR6NE9NNE9Oam5yM2V3UjJaem4yVUJIUzVfTVl5X204d2xCa183cHM3clkyTEJRMTBMc3dZNFRmOC00N1pOcGViVnYzR2RueEtROU5ieVI2QXVWMmNJU2ExTU95bGtSV1hLXzRwZE1uY3pYbXBsWDdTSHdoaWhFTGd2anBUUjZ4LW5BTWxRUzdWNHdFYmJmajh2bDVuQjkzWlRWTjJnVVVxQ0ZZ?oc=5",
+      "source": "NST Online",
+      "country": "Malaysia",
+      "category": "Malaysia",
+      "impact": "Neutral",
+      "published_at": "2026-12-13T02:21:37+00:00",
+      "lang": "en",
+      "snippet": "Riding waves of uncertainty: Malaysia's palm oil, rubber industries stay resilient in 2026 NST Online",
+      "summary": "Riding waves of uncertainty: Malaysia's palm oil, rubber industries stay resilient in 2026 NST Online",
+      "summary_type": "extract"
+    },
+    {
+      "id": "malaysian palm oil futures post second weekly loss",
+      "title": "Malaysian palm oil futures post second weekly loss",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZkc1TUJWM1h2SjNPbkZVODNuSzk4VmFLV3VJaUhZRTRTaGk2ckNIei0yWmoyUmdzNTI4cVJDQ1hyUzBrdGpqM2cyenNOVG14d0xxOU9uRnFZTFl6QjB4NmJnd1lLOWZ2V1N0cTFJRjM0eVZ1R3NRMlRjT0ZZZzBDTFFkVFIwSVhZNW5jTUtnOWotM3Z30gFWQVVfeXFMTVMxdmlHOHNXMWo1RmYwbGRRRTFidUN1aWJ3WjBxaXNxLVcxUktrOHJhbzF0aXZrRkpnTGRXeXZGdXRtT0MxVUN1ckFwR0VvTzFBWG84Rnc?oc=5",
+      "source": "Business Recorder",
+      "country": "Malaysia",
+      "category": "Market",
+      "impact": "Neutral",
+      "published_at": "2026-12-12T23:57:58+00:00",
+      "lang": "en",
+      "snippet": "Malaysian palm oil futures post second weekly loss Business Recorder",
+      "summary": "Malaysian palm oil futures post second weekly loss Business Recorder",
+      "summary_type": "extract"
+    },
     {
       "id": "palm oil prices firm indonesia 12 dec 2026",
       "title": "Palm Oil Prices Firm in Indonesia, 12 Dec 2026",
@@ -1238,9 +1356,8 @@
       "published_at": "2026-12-12T18:12:33+00:00",
       "lang": "en",
       "snippet": "Palm Oil Prices Firm in Indonesia, 12 Dec 2026 CMB News",
-      "summary": "Harga minyak sawit di Indonesia dilaporkan menguat pada tanggal 12 Desember 2026. Perkembangan harga ini menjadi informasi penting bagi para pelaku industri sawit dan pekebun dalam mengamati tren pasar.",
-      "summary_type": "ai",
-      "summary_model": "gemini-3.6-flash"
+      "summary": "Palm Oil Prices Firm in Indonesia, 12 Dec 2026 CMB News",
+      "summary_type": "extract"
     },
     {
       "id": "bpdp perkenalkan inovasi baterai listrik berbahan limbah kelapa sawit di iise 2026 olenka",
@@ -1253,24 +1370,8 @@
       "published_at": "2026-12-12T11:53:39+00:00",
       "lang": "id",
       "snippet": "BPDP Perkenalkan Inovasi Baterai Listrik Berbahan Limbah Kelapa Sawit di IISE 2026 Olenka",
-      "summary": "BPDP memperkenalkan inovasi baterai listrik berbasis limbah kelapa sawit pada ajang IISE 2026. Inovasi ini penting karena membuka peluang pemanfaatan limbah sawit untuk mendukung teknologi energi terbarukan.",
-      "summary_type": "ai",
-      "summary_model": "gemini-3.6-flash"
-    },
-    {
-      "id": "olah limbah tandan kosong sawit jadi emulsifier bahan peledak mahasiswa ugm raih juara ii dbest 2026 haisawit",
-      "title": "Olah Limbah Tandan Kosong Sawit Jadi Emulsifier Bahan Peledak, Mahasiswa UGM Raih Juara II DBEST 2026 - HaiSawit",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWWFFYmZWamwwbnRtMGpuV3JJYXFwbk9LUzZKYkNEVEhUTTVncWc2MGdHQ3FxQWNjZHRBRGtoaHFscGhfRmV1TlVNQm1HMjlDaldpdjZFNk9YTk50aU44cUc3WkFJTDdLMUZiMWtkWGdjT3gxTzMtblVlamp1UDBhbFh3U1ZXcDdmMHA0bmF4NUw4UXdocUt1eEZYcWxlSFpva1NpSXA2MGtiRE12U2NqWDZwc2JsTHowV0p5dHZBMmxfeXpFUkZPMmN5TVN2bHJw?oc=5",
-      "source": "Google News · Perkebunan (Bahasa)",
-      "country": "Indonesia",
-      "category": "Plantation",
-      "impact": "Neutral",
-      "published_at": "2026-12-12T06:38:29+00:00",
-      "lang": "id",
-      "snippet": "Olah Limbah Tandan Kosong Sawit Jadi Emulsifier Bahan Peledak, Mahasiswa UGM Raih Juara II DBEST 2026 HaiSawit",
-      "summary": "Mahasiswa UGM mengolah limbah tandan kosong sawit menjadi emulsifier bahan peledak dan berhasil meraih Juara II pada ajang DBEST 2026. Inovasi ini bernilai penting dalam meningkatkan nilai tambah limbah kelapa sawit.",
-      "summary_type": "ai",
-      "summary_model": "gemini-3.6-flash"
+      "summary": "BPDP Perkenalkan Inovasi Baterai Listrik Berbahan Limbah Kelapa Sawit di IISE 2026 Olenka",
+      "summary_type": "extract"
     },
     {
       "id": "rakercab gapki sumut ajukan perpanjangan hgu lebih awal agar hak tidak gugur",
@@ -1283,9 +1384,8 @@
       "published_at": "2026-12-12T03:00:00+00:00",
       "lang": "id",
       "snippet": "Keterlambatan mengajukan perpanjangan atau pembaruan HGU bisa membuat tanah kembali dikuasai negara.",
-      "summary": "Rakercab GAPKI Sumut mengimbau agar pengajuan perpanjangan atau pembaruan HGU dilakukan lebih awal agar hak tidak gugur. Keterlambatan pengajuan berisiko menyebabkan tanah perkebunan kembali dikuasai oleh negara. Langkah ini penting untuk menjamin kepastian hukum dan kelangsungan usaha perkebunan sawit.",
-      "summary_type": "ai",
-      "summary_model": "gemini-3.6-flash"
+      "summary": "Keterlambatan mengajukan perpanjangan atau pembaruan HGU bisa membuat tanah kembali dikuasai negara.",
+      "summary_type": "extract"
     },
     {
       "id": "harga cpo kpbn inacom jumat 11 desember 2026 naik rp200 jadi rp14 800 kg cpo rotterdam menguat us 25 30 ton agricom id",
@@ -1298,9 +1398,8 @@
       "published_at": "2026-12-12T02:01:00+00:00",
       "lang": "id",
       "snippet": "Harga CPO KPBN Inacom Jumat 11 Desember 2026 Naik Rp200 Jadi Rp14.800/kg, CPO Rotterdam Menguat US$25–30/ton Agricom.id",
-      "summary": "Harga CPO KPBN Inacom pada Jumat, 11 Desember 2026, mengalami kenaikan sebesar Rp200 menjadi Rp14.800/kg. Sementara itu, harga CPO di Rotterdam juga menguat sebesar US$25–30/ton. Kenaikan harga ini memberi dampak positif bagi penguatan harga pasar minyak sawit domestik dan global.",
-      "summary_type": "ai",
-      "summary_model": "gemini-3.6-flash"
+      "summary": "Harga CPO KPBN Inacom Jumat 11 Desember 2026 Naik Rp200 Jadi Rp14.800/kg, CPO Rotterdam Menguat US$25–30/ton Agricom.id",
+      "summary_type": "extract"
     },
     {
       "id": "gapki dukung ruu komoditas strategis usulkan bumn ekspor sebagai perantara tunggal",
@@ -1313,69 +1412,8 @@
       "published_at": "2026-12-12T02:00:00+00:00",
       "lang": "id",
       "snippet": "GAPKI mendukung RUU Komoditas Strategis, namun meminta BUMN ekspor berperan sebagai perantara tunggal yang terbatas pada lima kelompok komoditas agar hilirisasi dan daya saing tetap terjaga.",
-      "summary": "GAPKI mendukung RUU Komoditas Strategis dan mengusulkan agar BUMN ekspor berperan sebagai perantara tunggal yang terbatas pada lima kelompok komoditas. USulan ini penting untuk menjaga keberlanjutan hilirisasi dan daya saing komoditas sawit nasional.",
-      "summary_type": "ai",
-      "summary_model": "gemini-3.6-flash"
-    },
-    {
-      "id": "pemerintah tegaskan penertiban 6 juta hektare lahan sawit hilirisasi jadi agenda strategis",
-      "title": "Pemerintah Tegaskan Penertiban 6 Juta Hektare Lahan Sawit, Hilirisasi Jadi Agenda Strategis",
-      "url": "https://www.infosawit.com/2026/12/12/pemerintah-tegaskan-penertiban-6-juta-hektare-lahan-sawit-hilirisasi-jadi-agenda-strategis/",
-      "source": "InfoSAWIT",
-      "country": "Indonesia",
-      "category": "Policy",
-      "impact": "Neutral",
-      "published_at": "2026-12-12T01:55:00+00:00",
-      "lang": "id",
-      "snippet": "InfoSAWIT, JAKARTA – Pemerintah menegaskan komitmennya menertibkan jutaan hektare lahan sawit sekaligus mempercepat hilirisasi untuk memperkuat kedaulatan ekonomi nasional.",
-      "summary": "Pemerintah menegaskan komitmennya untuk menertibkan jutaan hektare lahan kelapa sawit sekaligus mempercepat program hilirisasi. Langkah strategis ini dinilai penting untuk memperkuat kedaulatan ekonomi nasional.",
-      "summary_type": "ai",
-      "summary_model": "gemini-3.8-flash"
-    },
-    {
-      "id": "stok sawit malaysia naik harga cpo tertekan demokratis co id",
-      "title": "Stok Sawit Malaysia Naik, Harga CPO Tertekan - Demokratis.co.id",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KY2ViWGkwb3JVcTZnSW5jLTdoR01lNlV2ckZ5VzgxZ0JObGNqNjlnbXlkZWszcFhUN2lPYkR3MmFaQ2ZucjJYc0hXeENkR3ZBOFg3Nlk2VEF4dGNNTXJzS3Q1VVUzSXM4VklF?oc=5",
-      "source": "Google News · Malaysia (Bahasa)",
-      "country": "Malaysia",
-      "category": "Market",
-      "impact": "Neutral",
-      "published_at": "2026-12-12T01:33:29+00:00",
-      "lang": "id",
-      "snippet": "Stok Sawit Malaysia Naik, Harga CPO Tertekan Demokratis.co.id",
-      "summary": "Kenaikan stok kelapa sawit di Malaysia dilaporkan menekan pergerakan harga CPO. Bertambahnya persediaan tersebut penting diperhatikan karena dapat mempengaruhi pergerakan harga pasar minyak kelapa sawit.",
-      "summary_type": "ai",
-      "summary_model": "gemini-3.8-flash"
-    },
-    {
-      "id": "harga cpo tak kompak stok membengkak investor id",
-      "title": "Harga CPO Tak Kompak, Stok Membengkak - investor.id",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1SYi1sTUtPY3RrMm9GUmlzUjM5aU5lNXgzWkQycjRwcWE1TkVtM2tCN1VJM0dqZk9BUmJwdnBKTDhYRW5JY2MyTG5tRjZuNEllb2Q4NWpiZU1mY1ZRMG9uVW9HVHhjSXg3QTFldmlDTm5lMUFNTElLM2Fn?oc=5",
-      "source": "Google News · Malaysia (Bahasa)",
-      "country": "Malaysia",
-      "category": "Market",
-      "impact": "Neutral",
-      "published_at": "2026-12-12T01:30:00+00:00",
-      "lang": "id",
-      "snippet": "Harga CPO Tak Kompak, Stok Membengkak investor.id",
-      "summary": "Pergerakan harga CPO terpantau tidak kompak seiring dengan membengkaknya stok minyak kelapa sawit. Penumpukan persediaan ini berisiko membebani kepastian harga pasar komoditas kelapa sawit.",
-      "summary_type": "ai",
-      "summary_model": "gemini-3.8-flash"
-    },
-    {
-      "id": "dbh sawit turun 74 7 dalam dua tahun gubernur kaltim desak pemerintah pusat evaluasi alokasi",
-      "title": "DBH Sawit Turun 74,7% dalam Dua Tahun, Gubernur Kaltim Desak Pemerintah Pusat Evaluasi Alokasi",
-      "url": "https://www.infosawit.com/2026/12/12/dbh-sawit-turun-747-dalam-dua-tahun-gubernur-kaltim-desak-pemerintah-pusat-evaluasi-alokasi/",
-      "source": "InfoSAWIT",
-      "country": "Indonesia",
-      "category": "Policy",
-      "impact": "Negative",
-      "published_at": "2026-12-12T00:33:06+00:00",
-      "lang": "id",
-      "snippet": "InfoSAWIT, JAKARTA – Penurunan alokasi Dana Bagi Hasil (DBH) Sawit dalam dua tahun terakhir menjadi perhatian pemerintah daerah penghasil kelapa sawit.",
-      "summary": "Alokasi Dana Bagi Hasil (DBH) Sawit dilaporkan anjlok sebesar 74,7% dalam dua tahun terakhir dan menjadi sorotan daerah penghasil. Terkait hal tersebut, Gubernur Kalimantan Timur mendesak pemerintah pusat untuk mengevaluasi alokasi DBH Sawit bagi daerah.",
-      "summary_type": "ai",
-      "summary_model": "gemini-3.8-flash"
+      "summary": "GAPKI mendukung RUU Komoditas Strategis, namun meminta BUMN ekspor berperan sebagai perantara tunggal yang terbatas pada lima kelompok komoditas agar hilirisasi dan daya saing tetap terjaga.",
+      "summary_type": "extract"
     },
     {
       "id": "cpo prices expected regain momentum palm oil inventories ease pivb bernamabiz",
@@ -1388,9 +1426,8 @@
       "published_at": "2026-12-11T16:44:18+00:00",
       "lang": "en",
       "snippet": "CPO Prices Expected To Regain Momentum As Palm Oil Inventories Ease -- PIVB BernamaBiz",
-      "summary": "Menurut PIVB, harga CPO diperkirakan akan kembali menguat seiring dengan berkurangnya stok persediaan minyak kelapa sawit. Penurunan persediaan ini diharapkan dapat mendorong kembali tren positif harga pasar CPO.",
-      "summary_type": "ai",
-      "summary_model": "gemini-3.8-flash"
+      "summary": "CPO Prices Expected To Regain Momentum As Palm Oil Inventories Ease -- PIVB BernamaBiz",
+      "summary_type": "extract"
     },
     {
       "id": "cpo futures close mostly lower higher stocks bernamabiz",
@@ -1403,9 +1440,8 @@
       "published_at": "2026-12-11T15:15:22+00:00",
       "lang": "en",
       "snippet": "CPO Futures Close Mostly Lower On Higher Stocks BernamaBiz",
-      "summary": "Perdagangan berjangka CPO ditutup mayoritas lebih rendah akibat peningkatan stok minyak kelapa sawit. Kenaikan pasokan tersebut menjadi sentimen negatif yang menekan harga kontrak berjangka CPO.",
-      "summary_type": "ai",
-      "summary_model": "gemini-3.8-flash"
+      "summary": "CPO Futures Close Mostly Lower On Higher Stocks BernamaBiz",
+      "summary_type": "extract"
     },
     {
       "id": "december 10 2026 commodity price position closing physical exchange market",
@@ -1418,9 +1454,8 @@
       "published_at": "2026-12-11T08:37:23+00:00",
       "lang": "en",
       "snippet": "Commodity Price Position at the Closing of Physical Exchange & Market Date December 10, 2026 for submission in December 2026 CBOT soybean, @bushel USCents 1.272,0 Soy oil, @pound (lb) US Cents 58,15 EU mkt, palm oil crude, Ina/Msia orig, cif Rott, @ton US$ – RBD Olein, Msia orig, fob Msia, @ton…",
-      "summary": "Posisi harga komoditas pada penutupan bursa fisik per 10 Desember 2026 mencatat harga kedelai CBOT sebesar 1.272,0 sen AS per gantang dan minyak kedelai 58,15 sen AS per pon. Laporan ini juga mencakup perkembangan harga CPO asal Indonesia dan Malaysia serta RBD Olein pasar ekspor. Pemantauan harga ini penting bagi pekebun untuk memahami pergerakan pasar minyak nabati global.",
-      "summary_type": "ai",
-      "summary_model": "gemini-3.6-flash"
+      "summary": "Commodity Price Position at the Closing of Physical Exchange & Market Date December 10, 2026 for submission in December 2026 CBOT soybean, @bushel USCents 1.272,0 Soy oil, @pound (lb) US Cents 58,15 EU mkt, palm oil crude, Ina/Msia orig, cif Rott, @ton US$ – RBD Olein, Msia orig, fob Msia, @ton…",
+      "summary_type": "extract"
     },
     {
       "id": "investing oil palm analysis independent smallholder oil palm adoption sumatra indonesia",
@@ -1433,9 +1468,8 @@
       "published_at": "2026-12-11T08:00:23+00:00",
       "lang": "en",
       "snippet": "Investing in oil palm: an analysis of independent smallholder oil palm adoption in Sumatra, Indonesia Landscape Alliance",
-      "summary": "Landscape Alliance mempublikasikan analisis mengenai investasi dan adopsi budidaya kelapa sawit oleh petani swadaya di Sumatra, Indonesia. Kajian ini memberikan gambaran tentang faktor pendukung dan tantangan yang dihadapi petani swadaya dalam mengadopsi tanaman sawit. Informasi ini penting untuk mendukung peningkatan investasi serta kesejahteraan petani swadaya.",
-      "summary_type": "ai",
-      "summary_model": "gemini-3.6-flash"
+      "summary": "Investing in oil palm: an analysis of independent smallholder oil palm adoption in Sumatra, Indonesia Landscape Alliance",
+      "summary_type": "extract"
     },
     {
       "id": "palm oil prices rise malaysia 11 dec 2026",
@@ -1448,70 +1482,24 @@
       "published_at": "2026-12-11T07:40:25+00:00",
       "lang": "en",
       "snippet": "Palm Oil Prices Rise in Malaysia, 11 Dec 2026 CMB News",
-      "summary": "Harga minyak sawit di Malaysia dilaporkan mengalami kenaikan pada 11 Desember 2026 menurut pemberitaan CMB News. Pergerakan positif ini memberikan sinyal baik bagi dinamika pasar komoditas kelapa sawit regional.",
-      "summary_type": "ai",
-      "summary_model": "gemini-3.6-flash"
-    },
-    {
-      "id": "palm oil prices fall malaysia 11 dec 2026 record stocks",
-      "title": "Palm Oil Prices Fall in Malaysia, 11 Dec 2026: Record Stocks",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOazZlWUpJRlZBVTIxNk04dkJFTWRHWkxvWFZ5dUFSbVBOelJOR1B0bHh3T2l0c0pyQ3RrcFB5UmhWSmp4Vk1vaTNoRWlyQnlQdXg0Vl8tLTI5cHROTVp2ZFdzWEc3cHIxSk9xQWJYT0h6NGx2VFBGOUxIMFhKMS1ycUZELTZCQkpzcGdleWFxeUM2NDg?oc=5",
-      "source": "CMB News",
-      "country": "Malaysia",
-      "category": "Market",
-      "impact": "Negative",
-      "published_at": "2026-12-11T06:52:00+00:00",
-      "lang": "en",
-      "snippet": "Palm Oil Prices Fall in Malaysia, 11 Dec 2026: Record Stocks CMB News",
-      "summary": "CMB News melaporkan penurunan harga minyak sawit di Malaysia pada 11 Desember 2026 yang disebabkan oleh rekor tingginya tingkat stok persediaan. Lonjakan stok persediaan ini menjadi perhatian penting karena berpotensi menekan harga CPO dan TBS di tingkat pasar.",
-      "summary_type": "ai",
-      "summary_model": "gemini-3.6-flash"
-    },
-    {
-      "id": "malaysia palm oil inventories likely remain elevated market talk moomoo",
-      "title": "Malaysia Palm Oil Inventories Likely to Remain Elevated -- Market Talk - Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMG4zbGR0UEEtQ21iTkNGbjJnelJnT2RueVR4dXBEc0ZFamp1ZThkdmVtbDFoNlRUY210d2NyMDd1ZzhVcDZkUldRTmpldGZhRDgyZFVRaS0wTTZfRkxqN3oyRmgyZUEwOWJ2LW00NlU3YnQ5U1NzZTJHeGxjV1hOVUtvVFdveG9iRXZ1cW9uRmRhWnlFYXRtWHd4X0FtbVkxdFZCWVhHc2NiZHFyYUlMTg?oc=5",
-      "source": "Google News · Malaysia",
-      "country": "Malaysia",
-      "category": "Malaysia",
-      "impact": "Neutral",
-      "published_at": "2026-12-11T04:22:02+00:00",
-      "lang": "en",
-      "snippet": "Malaysia Palm Oil Inventories Likely to Remain Elevated -- Market Talk Moomoo",
-      "summary": "Stok persediaan minyak sawit di Malaysia diperkirakan masih akan bertahan di tingkat yang tinggi menurut kabar pasar di Moomoo. Tingginya stok persediaan ini penting diantisipasi karena dapat memengaruhi kestabilan harga minyak sawit.",
-      "summary_type": "ai",
-      "summary_model": "gemini-3.6-flash"
-    },
-    {
-      "id": "worst likely over palm oil stockpile seen easing 1q2027 analysts say",
-      "title": "Worst likely over for palm oil as stockpile seen easing in 1Q2027, analysts say",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBiTU5FTVh1S0RCUDNYY2JjZDdkd2VMbDk4aVcybFZnOEVlM05oREhiSG5KdnY3a19nZ1h0MmNsT0V3cUlGTUkxRFRfdFhuX3ZR?oc=5",
-      "source": "The Edge Malaysia",
-      "country": "Malaysia",
-      "category": "Market",
-      "impact": "Neutral",
-      "published_at": "2026-12-11T03:03:17+00:00",
-      "lang": "en",
-      "snippet": "Worst likely over for palm oil as stockpile seen easing in 1Q2027, analysts say The Edge Malaysia",
-      "summary": "Para analis memperkirakan masa-masa terburuk bagi industri minyak sawit telah berlalu, seiring dengan proyeksi meredanya penumpukan stok pada kuartal pertama 2027. Berita dari The Edge Malaysia ini menjadi sentimen positif yang penting bagi prospek pemulihan harga minyak sawit.",
-      "summary_type": "ai",
-      "summary_model": "gemini-3.6-flash"
+      "summary": "Palm Oil Prices Rise in Malaysia, 11 Dec 2026 CMB News",
+      "summary_type": "extract"
     }
   ],
   "health": {
     "feed_error_count": 0,
     "tbs_error_count": 0,
     "cpo_error_count": 0,
-    "summary_error_count": 2,
+    "summary_error_count": 8,
     "sources_total": 15,
     "sources_failed": 0,
-    "rejected_price_count": 0,
+    "rejected_price_count": 3,
     "stages": {
       "feeds": "ok",
       "tbs": "ok",
       "cpo": "ok",
       "master": "ok",
-      "summaries": "ok"
+      "summaries": "partial 6/18"
     }
   }
 }
