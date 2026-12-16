@@ -1,14 +1,8 @@
 {
-  "updated_at": "2026-12-15T16:04:44.769740+00:00",
+  "updated_at": "2026-12-16T04:43:25.850351+00:00",
   "source": "Trading Economics",
   "currency": "MYR",
   "points": [
-    {
-      "date": "2025-12-15",
-      "price": 3962,
-      "source": "Investing.com",
-      "currency": "MYR"
-    },
     {
       "date": "2025-12-16",
       "price": 3966,
@@ -1151,7 +1145,7 @@
     },
     {
       "date": "2026-12-15",
-      "price": 4335.0,
+      "price": 4336.0,
       "source": "Trading Economics",
       "currency": "MYR"
     }
