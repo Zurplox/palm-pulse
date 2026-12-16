@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-16T09:50:15.913458+00:00",
+  "generated_at": "2026-12-16T19:52:06.461633+00:00",
   "timezone": "Asia/Singapore",
   "market_signal": "Constructive",
   "story_count": 18,
   "gemini_enabled": true,
-  "ai_model": null,
-  "master_summary": "RINGKASAN EKSEKUTIF\n- Edisi hari ini memuat 18 berita kelapa sawit: 10 dari Indonesia, 3 dari Malaysia dan 5 berita global.\n\nBERITA UTAMA\n- Harga TBS Sawit Jambi Periode 11–17 Desember 2026 Naik Rp64,71 per Kg, Umur 10–20 Tahun Jadi Rp3.530,34\n- Konsumsi Biodiesel B50 Diprediksi Capai 17,4 Juta Ton pada 2027, GAPKI Usulkan Kebun Khusus Energi dan Badan Pengelola Sawit Terpadu\n- CPO Climbs Above RM4,300, However RHB Keeps Bearish View On The Commodity\n- Palm Oil Prices Rise in Malaysia, 16 Dec 2026\n- Mengenal ISPO Relatif Ala Dr. Eko Jaya Siallagan, Jalan Bertahap Petani Sawit Menuju Sertifikasi Berkelanjutan - sawitsetara.co\n\nCATATAN PENTING\n- Sintesis AI sedang tidak tersedia. Silakan periksa pratinjau penerbit dan sumber aslinya di bawah ini.",
-  "master_summary_type": "extract",
-  "ai_summary_count": 0,
+  "ai_model": "gemini-3.5-flash-lite",
+  "master_summary": "RINGKASAN EKSEKUTIF\n- Industri kelapa sawit global dan domestik bergerak dinamis dengan tren kenaikan harga CPO dan TBS, didorong oleh ekspektasi permintaan yang lebih kuat serta persiapan implementasi kebijakan energi baru.\n- Di Indonesia dan Malaysia, isu strategis berkisar pada penguatan daya saing global, integrasi rantai pasok pekebun mandiri melalui kemitraan pabrik, sertifikasi, serta ekspansi bisnis korporasi.\n- Kebijakan strategis seperti transisi menuju B50 serta pengelolaan regulasi sertifikasi dan peremajaan menjadi fokus utama pemangku kepentingan untuk menjaga keseimbangan pasar dan keberlanjutan.\nINDONESIA\n- Harga TBS kelapa sawit bagi petani mitra swadaya dan plasma menunjukkan tren positif di berbagai daerah, seperti di Provinsi Jambi yang mencatatkan kenaikan harga TBS kelompok umur 10 hingga 20 tahun menjadi Rp3.530,34 per kg untuk periode 11-17 Desember 2026.\n- GAPKI mengubah strategi komunikasi dari defensif menjadi ofensif dengan menggalang sinergi bersama pemerintah dan BPDP untuk memperkuat kepatuhan, mengatasi tantangan global, serta mengusulkan pembentukan kebun khusus energi dan Badan Pengelola Sawit Terpadu guna mendukung proyeksi konsumsi biodiesel B50 yang diprediksi mencapai 17,4 juta ton pada 2027.\n- Organisasi petani seperti APKASINDO mendorong agar Pabrik Kelapa Sawit diwajibkan bermitra dengan petani swadaya, serta meminta agar program peremajaan sawit rakyat atau PSR, sertifikasi ISPO, dan kemitraan terintegrasi dengan baik untuk meningkatkan posisi tawar pekebun.\n- Praktik baik di tingkat daerah terus bergulir, termasuk pelaksanaan tanam perdana program PSR oleh Koperasi Produsen Bakti Nusantara 56 di Muaro Jambi serta inisiatif KUD Sejahtera mendirikan pabrik sendiri untuk memperkuat posisi tawar petani.\n- Terkait regulasi sertifikasi, konsep ISPO relatif yang diperkenalkan Dr. Eko Jaya Siallagan dinilai sebagai jalan bertahap yang bermanfaat dan mempermudah petani sawit menuju sertifikasi keberlanjutan.\nMALAYSIA\n- Harga minyak sawit Malaysia mencapai level tertinggi dalam satu bulan, melampaui angka RM4.300 per ton, akibat ekspektasi peningkatan permintaan global.\n- WTK Holdings mengusulkan rencana akuisisi dua perusahaan perkebunan dari pihak berelasi senilai RM1,2 miliar yang didukung oleh rencana penerbitan hak memesan efek terlebih dahulu atau *rights issue* senilai RM150 juta.\n- Bursa Malaysia terus memperdalam pasar derivatif dengan menawarkan instrumen opsi guna memberikan fleksibilitas lebih bagi pelaku pasar dalam mengelola risiko harga komoditas.\nPENGGERAK HARGA DAN PASAR\n- Harga FCPO dan CPO menguat dan berada di atas level RM4,300 per ton didorong oleh ekspektasi lonjakan permintaan pasar internasional.\n- Pasar impor India dilaporkan mengalami pelonggaran harga minyak sawit, yang dapat memengaruhi dinamika ekspor dari negara produsen utama.\n- Meskipun harga mencatatkan kenaikan ke level tertinggi dalam sebulan, terdapat pandangan analis seperti dari lembaga RHB yang tetap mempertahankan proyeksi *bearish* atau tren turun untuk komoditas ini dalam jangka menengah.\nDAMPAK BAGI PEKEBUN\n- Kenaikan harga TBS di tingkat petani mitra plasma dan swadaya memberikan tambahan pendapatan langsung yang positif bagi kesejahteraan pekebun.\n- Integrasi program seperti PSR, kemitraan wajib dengan PKS, dan pendekatan sertifikasi ISPO yang lebih fleksibel berpotensi mempermudah akses legalitas serta memperkuat posisi tawar pekebun mandiri.\n- Adanya konsultasi publik mengenai rancangan panduan ringkas FPIC atau Persetujuan Atas Dasar Informasi Awal Tanpa Paksaan bagi petani mandiri RSPO yang berlangsung hingga Februari 2027 akan menjadi acuan penting dalam standar keberlanjutan global.\nPANTAUAN\n- Perkembangan realisasi program B50 dan kebijakan terkait kebun khusus energi serta Badan Pengelola Sawit Terpadu oleh pemerintah dan GAPKI.\n- Kelanjutan proses konsolidasi korporasi seperti akuisisi perkebunan oleh WTK Holdings dan dampaknya terhadap struktur pasar.\n- Tren pergerakan harga CPO di bursa berjangka Malaysia dan dampaknya terhadap penetapan harga TBS di tingkat petani daerah pada periode berikutnya.",
+  "master_summary_type": "ai",
+  "ai_summary_count": 18,
   "tbs_prices": [
     {
       "region": "Riau",
       "reference_for": "Siak",
       "scheme": "Plasma",
       "palm_age_years": 9,
-      "price_rp_per_kg": 3684.0,
+      "price_rp_per_kg": 3687.0,
       "age_prices_rp_per_kg": {
-        "9": 3684.0
+        "9": 3687.0
       },
       "change_rp_per_kg": 3.0,
       "valid_from": "2026-12-16",
@@ -59,7 +59,7 @@
       "change_percent": 3.06
     }
   ],
-  "tbs_price_updated_at": "2026-12-16T09:50:15.913458+00:00",
+  "tbs_price_updated_at": "2026-12-16T19:52:06.461633+00:00",
   "cpo_history": [
     {
       "date": "2025-12-16",
@@ -1209,14 +1209,134 @@
     },
     {
       "date": "2026-12-16",
-      "price": 4414.0,
+      "price": 4384.0,
       "source": "Trading Economics",
       "currency": "MYR"
     }
   ],
-  "cpo_price_updated_at": "2026-12-16T09:50:15.913458+00:00",
+  "cpo_price_updated_at": "2026-12-16T19:52:06.461633+00:00",
   "cpo_source": "Trading Economics",
   "stories": [
+    {
+      "id": "harga tbs kelapa sawit petani mitra swadaya kembali menunjukkan tren positif riaupagi com",
+      "title": "Harga TBS Kelapa Sawit Petani Mitra Swadaya Kembali Menunjukkan Tren Positif - RiauPagi.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRHZwdDNIcTBtSDYyc2RwYlhHX0FqQnNqcVlJc0c4TDd5eUc2V0pBLTdaa2tjTGw5NTFsNFRxRkpneDF2U2VTcXVsaXZDUHk3RkhpWkJ1T2o5RzdRb19uWFc1N1Zaek9KSnUzSzVKbzdiTDg4dVpSV0k3TDZjNk9FUzVtd2c0TXpWdHRJbVhpMl9heV9XY0lJaDIyM2dFOHNBSEEwbDNJQUR1eVZHRnRyYUY2bUdBb0k?oc=5",
+      "source": "Google News · Pasar (Bahasa)",
+      "country": "Indonesia",
+      "category": "Plantation",
+      "impact": "Positive",
+      "published_at": "2026-12-16T16:07:17+00:00",
+      "lang": "id",
+      "snippet": "Harga TBS Kelapa Sawit Petani Mitra Swadaya Kembali Menunjukkan Tren Positif RiauPagi.com",
+      "summary": "Harga TBS kelapa sawit petani mitra swadaya kembali mencatatkan tren positif. Perkembangan ini penting bagi petani karena menunjukkan perbaikan harga di tingkat produsen.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "dive deeper into derivatives markets options bursa malaysia tradingview",
+      "title": "Dive deeper into derivatives markets with options from Bursa Malaysia - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Xb3dQbmhMQmo1OTcxZEZOdWg5cElVUktxeXNQY1FCT1l4RXEtSm5lXzkwQW5TZW1tbGR0REJpTGxQTUNqc3FfWWx3UDFpNUNQWEwtczVnNEU2M0JaZV9vd19PVVl3OWVwd1ViMklYZjNxamU5YTQ3andR?oc=5",
+      "source": "Google News · Market",
+      "country": "Malaysia",
+      "category": "Market",
+      "impact": "Neutral",
+      "published_at": "2026-12-16T15:53:58+00:00",
+      "lang": "en",
+      "snippet": "Dive deeper into derivatives markets with options from Bursa Malaysia TradingView",
+      "summary": "Bursa Malaysia menawarkan kesempatan untuk mendalami pasar derivatif melalui perdagangan opsi. Hal ini penting untuk memperluas strategi perdagangan komoditas terkait.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "malaysian palm oil prices hit one month high expectations stronger demand",
+      "title": "Malaysian palm oil prices hit one-month high on expectations of stronger demand - УкрАгроКонсалт",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSFN3U21MZjRGLXZBZ0l2TE9MMGRIcnRMTlN3bmVNU2lhWTdTTkRwSFJqYmEzeE5ZaEs5aEZnR1ZFcXVuZGdSb2xpR0NHNjdCX0NZQllVN3JXdk95NURqQ1FQWWplNHpYdnRoazVYUHE4Q2pfUnBtX01DWGstYlRaOVh2S3dlV0RfdzIzZDQwelRnT3ZMZUlLUW01cUd5N3VwQ3Q0cWl6c1FBU2pxOHhia0I0NGlkZw?oc=5",
+      "source": "Google News · Malaysia",
+      "country": "Malaysia",
+      "category": "Market",
+      "impact": "Neutral",
+      "published_at": "2026-12-16T14:24:37+00:00",
+      "lang": "en",
+      "snippet": "Malaysian palm oil prices hit one-month high on expectations of stronger demand УкрАгроКонсалт",
+      "summary": "Harga minyak sawit Malaysia mencapai level tertinggi dalam satu bulan terakhir akibat ekspektasi penguatan permintaan. Kenaikan harga ini penting karena mencerminkan dinamika pasar global yang positif.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "wtk holdings proposes rm1 2bil acquisitions two plantation firms",
+      "title": "WTK Holdings proposes RM1.2bil acquisitions of two plantation firms",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYkFTal8xY0haX216YUlnRThIVkdrWDN5bkN1MUpfRUxnVkVjYXpWUWZYYnZKVkV0THVPN0QyZy1FU1FBUGxzZW92NV9WM2FmWTF6YmpDZkxhRUo4ZDEwblhuSjFPZldZaXFycllUWU9YYTdDMXcwOGI4SkhtT3FBaGJCamtRS1RpZ1lIZVdld2NNZ2gybWVEUHpXajE1NFhPTWMtd1F6YmRjOXRaN3RNTEVZbFdhYTdMZDkzYjdlVmdPWHA1SkE?oc=5",
+      "source": "The Star",
+      "country": "Global",
+      "category": "Plantation",
+      "impact": "Neutral",
+      "published_at": "2026-12-16T12:41:00+00:00",
+      "lang": "en",
+      "snippet": "WTK Holdings proposes RM1.2bil acquisitions of two plantation firms The Star",
+      "summary": "WTK Holdings mengajukan rencana akuisisi dua perusahaan perkebunan senilai RM1,2 miliar. Langkah korporasi ini penting untuk memperluas skala bisnis dan aset perusahaan di sektor perkebunan.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "wtk rm1 2b plantation acquisition related parties plans rm150m rights issue",
+      "title": "WTK in RM1.2b plantation acquisition from related parties, plans RM150m rights issue",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYzg4RlM1dW9RUk11clhKV0tLREtJVHQ3VjFSbVBTV1RYM1o4bF81c0o2QVRKQUhDQ1ZNZjNBN3FEbGZpbnFFSlpzZGtMd1hxMkVhOEtMcnkzdk13Q3BtVk1hMXJyclV4VEdfQmtHcW9zOUh2QzQ0eTdqampYYWRNeUQxX2VJTFYyNGxOYXdET3FfRl9na3VCc05kWVVqOE1yR3lXcXIycXBaSHVkc09wNko0eWozdzdMX0pzeXpBTWxJckktX1E?oc=5",
+      "source": "The Malaysian Reserve",
+      "country": "Malaysia",
+      "category": "Plantation",
+      "impact": "Neutral",
+      "published_at": "2026-12-16T12:26:12+00:00",
+      "lang": "en",
+      "snippet": "WTK in RM1.2b plantation acquisition from related parties, plans RM150m rights issue The Malaysian Reserve",
+      "summary": "WTK melakukan akuisisi perkebunan senilai RM1,2 miliar dari pihak-pihak berelasi serta berencana menerbitkan hak memesan efek terlebih dahulu senilai RM150 juta. Aksi korporasi ini penting untuk mendanai perluasan bisnis perkebunan perusahaan.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "mengenal ispo relatif ala dr eko jaya siallagan jalan bertahap petani sawit menuju sertifikasi berkelanjutan sawitsetara co",
+      "title": "Mengenal ISPO Relatif Ala Dr. Eko Jaya Siallagan, Jalan Bertahap Petani Sawit Menuju Sertifikasi Berkelanjutan - sawitsetara.co",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORTFmX21SME9iYmQxaGxRWHZqaWFqbTlwM3ZVUVBrWk9nOHd1aWlHdno1MlZRaHVUV0tVV1doQjJiTklDcUJYRGIwOWlJclhrZnZRbUxqWERvVkhRbVVBblZSVXp3Y1p5cVQxT3RNZkxhcE10d3M4WXM3WVRFX3ZBTmRaNV9JT1dRekZDY1FveUhnZ3IzSXRZOERkY0pyaHFwbTlEODQ5SGhYUEsyTHFUa09oYW41NFExU3lyNVR3amw5YXluYlV2MzBxM0RoU3NSRWRqSFVDUFYxVExXcTBVU3cyRDI?oc=5",
+      "source": "Google News · Perkebunan (Bahasa)",
+      "country": "Indonesia",
+      "category": "Policy",
+      "impact": "Neutral",
+      "published_at": "2026-12-16T11:54:58+00:00",
+      "lang": "id",
+      "snippet": "Mengenal ISPO Relatif Ala Dr. Eko Jaya Siallagan, Jalan Bertahap Petani Sawit Menuju Sertifikasi Berkelanjutan sawitsetara.co",
+      "summary": "Dr. Eko Jaya Siallagan memperkenalkan konsep ISPO relatif sebagai jalur bertahap bagi petani sawit untuk mencapai sertifikasi berkelanjutan. Pendekatan ini penting guna memudahkan petani sawit dalam memenuhi standar sertifikasi yang berlaku.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "palm oil hits one month high demand hopes finimize",
+      "title": "Palm Oil Hits A One-Month High On Demand Hopes - Finimize",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLWRzNzI0UUNST2p0YnM2Z1RCN1A4MlBmaE9rRnJLaGwtMGltZTZZUTF2N0tMYzR2WDhKT2FoeHRhckZMcXJvd0ItT2c2Vy1pMTJ2aWsxWHNELWNjelJGNFFReDlWX0oydFlBRTMtTU8tWUtDZnl5NERDSzFWOXV1UQ?oc=5",
+      "source": "Google News · Malaysia",
+      "country": "Malaysia",
+      "category": "Market",
+      "impact": "Neutral",
+      "published_at": "2026-12-16T11:06:32+00:00",
+      "lang": "en",
+      "snippet": "Palm Oil Hits A One-Month High On Demand Hopes Finimize",
+      "summary": "Harga minyak kelapa sawit mencapai level tertinggi dalam satu bulan karena harapan peningkatan permintaan. Kenaikan ini penting untuk memantau tren pasar global.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "ubah komunikasi dari defensif ke ofensif gapki galang sinergi pemerintah dan bpdp perkuat kepatuhan serta daya saing sawit global",
+      "title": "Ubah Komunikasi dari Defensif ke Ofensif, GAPKI Galang Sinergi Pemerintah dan BPDP Perkuat Kepatuhan serta Daya Saing Sawit Global",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVUxwNG1KODlhQ0VzczlVeU9jTXUyN01heTdjRHc5MERXRElNbDFoSTh4Vnc4TnZhTzJNa2FabVlfclkxeFp4SjQySHNBUklRYmVmZGZDc05BTjlYRFV5VF83QWpvSnVKUnlPUUNaUWtTYTZnUm1fTjJRMDR0akM4aFZuY2hMaEhZQXZ2VFQyY2VvSmhKS2p6NWdxaklrUG0zX1pvLW9iSU81ZzdjSTZmU1hQd1FfOVFNY3hZSWtZVmxNdi1QZFVtbVlaaUlOcUFLUGdTZ05oZlg1c3JvbFVMNV82a3BoR1BhT0hqVA?oc=5",
+      "source": "Sawit Indonesia",
+      "country": "Indonesia",
+      "category": "Policy",
+      "impact": "Neutral",
+      "published_at": "2026-12-16T10:05:39+00:00",
+      "lang": "id",
+      "snippet": "Ubah Komunikasi dari Defensif ke Ofensif, GAPKI Galang Sinergi Pemerintah dan BPDP Perkuat Kepatuhan serta Daya Saing Sawit Global Sawit Indonesia",
+      "summary": "GAPKI mengubah strategi komunikasi dari defensif menjadi ofensif dengan menggandeng pemerintah dan BPDP. Langkah ini dilakukan untuk memperkuat kepatuhan serta meningkatkan daya saing sawit nasional di kancah global.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
     {
       "id": "harga tbs sawit jambi periode 11 17 desember 2026 naik rp64 71 per kg umur 10 20 tahun jadi rp3 530 34",
       "title": "Harga TBS Sawit Jambi Periode 11–17 Desember 2026 Naik Rp64,71 per Kg, Umur 10–20 Tahun Jadi Rp3.530,34",
@@ -1228,8 +1348,9 @@
       "published_at": "2026-12-16T08:55:53+00:00",
       "lang": "id",
       "snippet": "InfoSAWIT, JAMBI – Harga tandan buah segar (TBS) kelapa sawit mitra plasma di Provinsi Jambi kembali mengalami kenaikan untuk periode 11–17 Desember [Baca Selengkapnya] The post Harga TBS Sawit Jambi Periode 11–17 Desember 2026 Naik Rp64,71 per Kg, Umur 10–20 Tahun Jadi Rp3.530,34 appeared first…",
-      "summary": "InfoSAWIT, JAMBI – Harga tandan buah segar (TBS) kelapa sawit mitra plasma di Provinsi Jambi kembali mengalami kenaikan untuk periode 11–17 Desember [Baca Selengkapnya] The post Harga TBS Sawit Jambi Periode 11–17 Desember 2026 Naik Rp64,71 per Kg, Umur 10–20 Tahun Jadi Rp3.530,34 appeared first…",
-      "summary_type": "extract"
+      "summary": "Harga tandan buah segar (TBS) kelapa sawit mitra plasma di Provinsi Jambi periode 11–17 Desember 2026 naik sebesar Rp64,71 per kg. Untuk kelompok umur 10–20 tahun, harga baru menjadi Rp3.530,34 per kg. Kenaikan ini penting bagi pekebun karena berdampak langsung pada pendapatan hasil panen sawit.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
     },
     {
       "id": "konsumsi biodiesel b50 diprediksi capai 17 4 juta ton pada 2027 gapki usulkan kebun khusus energi dan badan pengelola sawit terpadu",
@@ -1239,11 +1360,12 @@
       "country": "Indonesia",
       "category": "Policy",
       "impact": "Positive",
-      "published_at": "2026-12-16T08:45:41+00:00",
+      "published_at": "2026-12-16T08:45:26+00:00",
       "lang": "id",
       "snippet": "Konsumsi Biodiesel B50 Diprediksi Capai 17,4 Juta Ton pada 2027, GAPKI Usulkan Kebun Khusus Energi dan Badan Pengelola Sawit Terpadu Sawit Indonesia",
-      "summary": "Konsumsi Biodiesel B50 Diprediksi Capai 17,4 Juta Ton pada 2027, GAPKI Usulkan Kebun Khusus Energi dan Badan Pengelola Sawit Terpadu Sawit Indonesia",
-      "summary_type": "extract"
+      "summary": "Konsumsi biodiesel B50 diprediksi mencapai 17,4 juta ton pada tahun 2027. Terkait hal ini, GAPKI mengusulkan pembentukan kebun khusus energi dan badan pengelola sawit terpadu untuk mendukung program energi.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
     },
     {
       "id": "cpo climbs above rm4 300 however rhb keeps bearish view commodity",
@@ -1256,8 +1378,9 @@
       "published_at": "2026-12-16T08:42:31+00:00",
       "lang": "en",
       "snippet": "CPO Climbs Above RM4,300, However RHB Keeps Bearish View On The Commodity BusinessToday Malaysia",
-      "summary": "CPO Climbs Above RM4,300, However RHB Keeps Bearish View On The Commodity BusinessToday Malaysia",
-      "summary_type": "extract"
+      "summary": "Harga CPO naik di atas RM4.300, meskipun RHB tetap mempertahankan pandangan bearish terhadap komoditas ini. Informasi ini penting bagi pelaku usaha untuk mencermati fluktuasi pasar komoditas.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
     },
     {
       "id": "palm oil prices rise malaysia 16 dec 2026",
@@ -1270,22 +1393,9 @@
       "published_at": "2026-12-16T08:01:42+00:00",
       "lang": "en",
       "snippet": "Palm Oil Prices Rise in Malaysia, 16 Dec 2026 CMB News",
-      "summary": "Palm Oil Prices Rise in Malaysia, 16 Dec 2026 CMB News",
-      "summary_type": "extract"
-    },
-    {
-      "id": "mengenal ispo relatif ala dr eko jaya siallagan jalan bertahap petani sawit menuju sertifikasi berkelanjutan sawitsetara co",
-      "title": "Mengenal ISPO Relatif Ala Dr. Eko Jaya Siallagan, Jalan Bertahap Petani Sawit Menuju Sertifikasi Berkelanjutan - sawitsetara.co",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORTFmX21SME9iYmQxaGxRWHZqaWFqbTlwM3ZVUVBrWk9nOHd1aWlHdno1MlZRaHVUV0tVV1doQjJiTklDcUJYRGIwOWlJclhrZnZRbUxqWERvVkhRbVVBblZSVXp3Y1p5cVQxT3RNZkxhcE10d3M4WXM3WVRFX3ZBTmRaNV9JT1dRekZDY1FveUhnZ3IzSXRZOERkY0pyaHFwbTlEODQ5SGhYUEsyTHFUa09oYW41NFExU3lyNVR3amw5YXluYlV2MzBxM0RoU3NSRWRqSFVDUFYxVExXcTBVU3cyRDI?oc=5",
-      "source": "Google News · Perkebunan (Bahasa)",
-      "country": "Indonesia",
-      "category": "Policy",
-      "impact": "Neutral",
-      "published_at": "2026-12-16T06:44:17+00:00",
-      "lang": "id",
-      "snippet": "Mengenal ISPO Relatif Ala Dr. Eko Jaya Siallagan, Jalan Bertahap Petani Sawit Menuju Sertifikasi Berkelanjutan sawitsetara.co",
-      "summary": "Mengenal ISPO Relatif Ala Dr. Eko Jaya Siallagan, Jalan Bertahap Petani Sawit Menuju Sertifikasi Berkelanjutan sawitsetara.co",
-      "summary_type": "extract"
+      "summary": "Harga minyak kelapa sawit di Malaysia dilaporkan mengalami kenaikan pada 16 Desember 2026. Perkembangan ini penting untuk memantau pergerakan harga pasar regional.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
     },
     {
       "id": "dari kebun plasma ke pabrik sendiri jalan kud sejahtera mengubah posisi tawar petani sawit elaeis co",
@@ -1298,8 +1408,9 @@
       "published_at": "2026-12-16T06:33:00+00:00",
       "lang": "id",
       "snippet": "Dari Kebun Plasma ke Pabrik Sendiri: Jalan KUD Sejahtera Mengubah Posisi Tawar Petani Sawit elaeis.co",
-      "summary": "Dari Kebun Plasma ke Pabrik Sendiri: Jalan KUD Sejahtera Mengubah Posisi Tawar Petani Sawit elaeis.co",
-      "summary_type": "extract"
+      "summary": "KUD Sejahtera mengubah posisi tawar petani sawit dari kebun plasma hingga memiliki pabrik sendiri. Langkah ini penting untuk meningkatkan kesejahteraan dan daya tawar petani sawit.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
     },
     {
       "id": "public consultation draft simplified guide free prior informed consent fpic rspo independent smallholders",
@@ -1312,8 +1423,9 @@
       "published_at": "2026-12-16T06:30:00+00:00",
       "lang": "en",
       "snippet": "We are pleased to announce the public consultation on the Draft Simplified Guide to Free, Prior and Informed Consent (FPIC) for RSPO Independent Smallholders, which will run from 17 December 2026 to 15 February 2027.",
-      "summary": "We are pleased to announce the public consultation on the Draft Simplified Guide to Free, Prior and Informed Consent (FPIC) for RSPO Independent Smallholders, which will run from 17 December 2026 to 15 February 2027.",
-      "summary_type": "extract"
+      "summary": "RSPO mengumumkan konsultasi publik mengenai draf panduan ringkas Persetujuan atas Dasar Informasi Awal Tanpa Paksaan (FPIC) untuk petani mandiri. Konsultasi ini berlangsung dari 17 Desember 2026 hingga 15 Februari 2027. Hal ini penting untuk memastikan hak-hak petani mandiri diakui dalam standar keberlanjutan.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
     },
     {
       "id": "palm oil prices ease india import market 16 dec 2026",
@@ -1326,8 +1438,24 @@
       "published_at": "2026-12-16T06:25:53+00:00",
       "lang": "en",
       "snippet": "Palm Oil Prices Ease in India Import Market, 16 Dec 2026 CMB News",
-      "summary": "Palm Oil Prices Ease in India Import Market, 16 Dec 2026 CMB News",
-      "summary_type": "extract"
+      "summary": "Harga minyak sawit di pasar impor India dilaporkan mengalami pelonggaran pada 16 Desember 2026. Perkembangan ini penting untuk memantau dinamika harga komoditas sawit di pasar global.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "guru besar ipb apresiasi eko jaya siallagan ispo relatif dinilai bermanfaat bagi petani sawit sawitsetara co",
+      "title": "Guru Besar IPB Apresiasi Eko Jaya Siallagan, ISPO Relatif Dinilai Bermanfaat bagi Petani Sawit - sawitsetara.co",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN0dHWDE1QUN0NFc0MzBIVEFZN1pEUWJXR2FVSWdZQjZlc0lIRGpzQ0FZbG1rRHppNktjSlc4Sm9rb2R4LWdienlhSTBOQkZVZU9FTllWN2dScXU3QlZSRFNibEhiRnU5NXBiTU00YkRWYWFRcnBGUXJhNFJLam5HTTJDekgxQVdVLXU1ZHktSEc4dXVCYkhVaFExTGdlZ0N2SmQzbmVvOGNMeklDTkdGTnZjMkI0cmxZUzZaUzl5OVpWb2t5U1gyOWpGRTRtblBq?oc=5",
+      "source": "Google News · Perkebunan (Bahasa)",
+      "country": "Indonesia",
+      "category": "Policy",
+      "impact": "Neutral",
+      "published_at": "2026-12-16T06:18:52+00:00",
+      "lang": "id",
+      "snippet": "Guru Besar IPB Apresiasi Eko Jaya Siallagan, ISPO Relatif Dinilai Bermanfaat bagi Petani Sawit sawitsetara.co",
+      "summary": "Guru Besar IPB memberikan apresiasi kepada Eko Jaya Siallagan karena ISPO dinilai relatif bermanfaat bagi petani sawit. Penilaian ini penting untuk menunjukkan dampak positif sertifikasi terhadap petani.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
     },
     {
       "id": "apkasindo dorong pks yang wajib bermitra dengan petani sawit swadaya psr hingga ispo harus terintegrasi sawitsetara co",
@@ -1340,8 +1468,9 @@
       "published_at": "2026-12-16T05:48:51+00:00",
       "lang": "id",
       "snippet": "APKASINDO Dorong PKS yang Wajib Bermitra dengan Petani Sawit Swadaya, PSR hingga ISPO Harus Terintegrasi sawitsetara.co",
-      "summary": "APKASINDO Dorong PKS yang Wajib Bermitra dengan Petani Sawit Swadaya, PSR hingga ISPO Harus Terintegrasi sawitsetara.co",
-      "summary_type": "extract"
+      "summary": "APKASINDO mendorong agar Pabrik Kelapa Sawit yang wajib bermitra dengan petani sawit swadaya, program PSR, hingga ISPO harus saling terintegrasi. Hal ini penting untuk memperkuat tata kelola kemitraan dan legalitas petani sawit.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
     },
     {
       "id": "kapolres muaro jambi hadiri kegiatan taman perdana program peremajaan sawit rakyat psr koperasi produsen bakti nusantara 56 di desa markandi",
@@ -1354,127 +1483,16 @@
       "published_at": "2026-12-16T05:37:49+00:00",
       "lang": "id",
       "snippet": "Kapolres Muaro Jambi Hadiri Kegiatan Taman Perdana Program Peremajaan Sawit Rakyat (PSR) Koperasi Produsen Bakti Nusantara 56 di Desa Markanding Sekato Jambi",
-      "summary": "Kapolres Muaro Jambi Hadiri Kegiatan Taman Perdana Program Peremajaan Sawit Rakyat (PSR) Koperasi Produsen Bakti Nusantara 56 di Desa Markanding Sekato Jambi",
-      "summary_type": "extract"
-    },
-    {
-      "id": "bupati bambang bayu suseno jangan ragu ikut program psr ptpn iv elaeis co",
-      "title": "Bupati Bambang Bayu Suseno: Jangan Ragu Ikut Program PSR PTPN IV! - elaeis.co",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUENZWHk1MG1xeDRnTW5tWjZVcDRMLUk3RndoRlhEeHhSZFlBWFVBZkpHMXNlalFmcHI5ZmkwTlRKdFNfcEY1MXlTQ2VPSFJSMk85RUVjaHZVUWg3Z0tkWV9xR2tobFItejkzNjcxTG9kcFRCbmJCcE5fZml1WjB4RkljTEV2OHpQM2RpcEVFVGlGZ2UwZ3hSUQ?oc=5",
-      "source": "Google News · Perkebunan (Bahasa)",
-      "country": "Indonesia",
-      "category": "Plantation",
-      "impact": "Neutral",
-      "published_at": "2026-12-16T05:28:00+00:00",
-      "lang": "id",
-      "snippet": "Bupati Bambang Bayu Suseno: Jangan Ragu Ikut Program PSR PTPN IV! elaeis.co",
-      "summary": "Bupati Bambang Bayu Suseno: Jangan Ragu Ikut Program PSR PTPN IV! elaeis.co",
-      "summary_type": "extract"
-    },
-    {
-      "id": "biaya bangun kebun sawit melonjak apkasindo dorong evaluasi dana psr rp60 juta per hektare sawitsetara co",
-      "title": "Biaya Bangun Kebun Sawit Melonjak, APKASINDO Dorong Evaluasi Dana PSR Rp60 Juta per Hektare - sawitsetara.co",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUnpuQXlqcHV5ZmRNa2pWTkpWbkJQaWhVcTBjMW9sOUpySkJnZ1ZYS2lBUTFvZG13akVrQW5FZDMwZWE5Ry1kUWNHai1qckFsLWxhMXFiak41MzItb0RvVHByMFUzdy0taU1EMGppTUR0MGJXeEJzTDZYdGpyNF9JVnFmRU1CTWdxWGpfTmVWb2JCcHM3c0dmLXZweHF5M01BS1BmRjNjcklTM1o5Z3VXOGVXZmdCcktkLXhmeW83OTdQSkNscU9SSGxRZEg?oc=5",
-      "source": "Google News · Perkebunan (Bahasa)",
-      "country": "Indonesia",
-      "category": "Plantation",
-      "impact": "Positive",
-      "published_at": "2026-12-16T05:13:47+00:00",
-      "lang": "id",
-      "snippet": "Biaya Bangun Kebun Sawit Melonjak, APKASINDO Dorong Evaluasi Dana PSR Rp60 Juta per Hektare sawitsetara.co",
-      "summary": "Biaya Bangun Kebun Sawit Melonjak, APKASINDO Dorong Evaluasi Dana PSR Rp60 Juta per Hektare sawitsetara.co",
-      "summary_type": "extract"
-    },
-    {
-      "id": "melonjak rp106 42 per kilogram harga tbs sawit mitra swadaya riau periode 16 22 desember 2026 tembus rp3 586 43 per kilogram",
-      "title": "Melonjak Rp106,42 per Kilogram, Harga TBS Sawit Mitra Swadaya Riau Periode 16–22 Desember 2026 Tembus Rp3.586,43 per Kilogram",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNR1VPTzJ6VkU3NTFSc2lLRXlQdHA0eUhaUEIzdDRtWFZoaHlFQjhsZmduTlNvQmtnN2o2eDVDeS1Wdkp0TW1heGllYy0ySVZnTWlTR1NGeDdqeG5DYzRWaXZyeFZtWDM4OG5nUjVIUWRILU05dThtUjZaYmc0TDY5ZXRMZW5Wbk9XWkx2UVBJaUdkc29fNzMyRXhYWHktVmxNelBsdjlfT0JSUHF6N1FHeFRjQ2NwRlRiQzhHaEREVTJXMmNRV0hxUXZERzNoSXhQVVlFSG1YVldadmpwcmphQjl0QjFVZw?oc=5",
-      "source": "Sawit Indonesia",
-      "country": "Indonesia",
-      "category": "Plantation",
-      "impact": "Positive",
-      "published_at": "2026-12-16T05:04:57+00:00",
-      "lang": "id",
-      "snippet": "Melonjak Rp106,42 per Kilogram, Harga TBS Sawit Mitra Swadaya Riau Periode 16–22 Desember 2026 Tembus Rp3.586,43 per Kilogram Sawit Indonesia",
-      "summary": "Melonjak Rp106,42 per Kilogram, Harga TBS Sawit Mitra Swadaya Riau Periode 16–22 Desember 2026 Tembus Rp3.586,43 per Kilogram Sawit Indonesia",
-      "summary_type": "extract"
-    },
-    {
-      "id": "palm oil market heads into 2027 balancing overflowing tanks tight supply",
-      "title": "Palm oil market heads into 2027 balancing overflowing tanks with tight supply",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRDhvWFJRamk1V01GaXFDNXRBa1hiQUREOEh6ckxFTDNsbEhFZzFwVVhhMjZtanZUY3BJMlB3SFFkaUprLXNkZWJyY0xBS1hjUmVJSUZzaGF6MVVLQ2Z0aG1hVU9hbDZ1RFJCMG9IRS0xcHdCajJTNUJFYXktR1VKSWZMaUU1UU5JanBTcE85YkNPMDgyYnJya1UzSUE5THhDMWdKd29YcTNsUm1hSTh6U2FDZlZFSkNXazhvdQ?oc=5",
-      "source": "Cyprus Shipping News",
-      "country": "Malaysia",
-      "category": "Market",
-      "impact": "Positive",
-      "published_at": "2026-12-16T03:49:55+00:00",
-      "lang": "en",
-      "snippet": "Palm oil market heads into 2027 balancing overflowing tanks with tight supply Cyprus Shipping News",
-      "summary": "Palm oil market heads into 2027 balancing overflowing tanks with tight supply Cyprus Shipping News",
-      "summary_type": "extract"
-    },
-    {
-      "id": "connecting palm oil supply chain rspo iseal advance new approaches scope 3 emissions reporting",
-      "title": "Connecting the Palm Oil Supply Chain: RSPO and ISEAL Advance New Approaches to Scope 3 Emissions Reporting",
-      "url": "https://rspo.org/connecting-the-palm-oil-supply-chain-rspo-and-iseal-advance-new-approaches-to-scope-3-emissions-reporting/",
-      "source": "RSPO",
-      "country": "Global",
-      "category": "Policy",
-      "impact": "Neutral",
-      "published_at": "2026-12-16T01:15:00+00:00",
-      "lang": "en",
-      "snippet": "By Juan Camilo Plazas Ovalle As companies face growing expectations to measure and report their greenhouse gas (GHG) emissions across their value chains, connecting reliable emissions data from producers to downstream businesses is becoming increasingly important.",
-      "summary": "By Juan Camilo Plazas Ovalle As companies face growing expectations to measure and report their greenhouse gas (GHG) emissions across their value chains, connecting reliable emissions data from producers to downstream businesses is becoming increasingly important.",
-      "summary_type": "extract"
-    },
-    {
-      "id": "fatal clash indonesia decades long conflict flares aceh palm oil plantation mongabay",
-      "title": "Fatal clash in Indonesia as decades-long conflict flares at Aceh palm oil plantation - Mongabay",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS2lLYUtnSFNhcmJad2dWVHNOX1VwcHViN1g5M1ZkWU8zQXR6SUZSQ05FVm8wY2hXQVpPY3FYYm0wYTctVG5QRDg2YnlGSmJoZWY3MF9tYkc0TEUwYTNQRzIxWXJhZGR1V2V1S0FTQ2RGWXNoVUwxNzYwenZuZnBrbUIxUHEyUk1IdWd3TDZOYUNQSUhFR1psV01VZFZWNGQ4ZjE2ZzlrOGxOTVpKcUJBalZFbEN6alpLRnVJ0gHAAUFVX3lxTE0yUlB3SkhIdUNDYmstYnByRmMwNDBjWFVrcW9nODdxeVhfVVlSd0t3VTlsU0tXVVFZNC1PQVI4cjk3bXJ0NmRES1F1QmlPa2swRjdzVnNsWFQ3U2xvc1kwQzRrbkUxbW8xTnVlb2JHYTZ4V0dGenotRzRPeVlZNkRhaXVSSXhWakQxVjVlRkszTU5ET0lhSHJfVGRUUl9oaFJyOW43RWdxckJBYVc5SEdNeXBnR0s1d05SbEs3eE0tSg?oc=5",
-      "source": "Google News · Plantation",
-      "country": "Indonesia",
-      "category": "Plantation",
-      "impact": "Neutral",
-      "published_at": "2026-12-16T01:11:45+00:00",
-      "lang": "en",
-      "snippet": "Fatal clash in Indonesia as decades-long conflict flares at Aceh palm oil plantation Mongabay",
-      "summary": "Fatal clash in Indonesia as decades-long conflict flares at Aceh palm oil plantation Mongabay",
-      "summary_type": "extract"
-    },
-    {
-      "id": "brazil s palm oil sector looks sustainable future palmacon ii sets ambitious growth agenda",
-      "title": "Brazil’s Palm Oil Sector Looks to a Sustainable Future as PalmaCon II Sets Ambitious Growth Agenda",
-      "url": "https://rspo.org/brazils-palm-oil-sector-looks-to-a-sustainable-future-as-palmacon-ii-sets-ambitious-growth-agenda/",
-      "source": "RSPO",
-      "country": "Global",
-      "category": "Policy",
-      "impact": "Neutral",
-      "published_at": "2026-12-16T01:00:53+00:00",
-      "lang": "en",
-      "snippet": "By Juan Camilo Plazas Ovalle Brazil is positioning itself as a rising force in sustainable palm oil.",
-      "summary": "By Juan Camilo Plazas Ovalle Brazil is positioning itself as a rising force in sustainable palm oil.",
-      "summary_type": "extract"
-    },
-    {
-      "id": "top moments 2026",
-      "title": "Top Moments of 2026",
-      "url": "https://rspo.org/top-moments-of-2026/",
-      "source": "RSPO",
-      "country": "Global",
-      "category": "Policy",
-      "impact": "Neutral",
-      "published_at": "2026-12-16T00:54:23+00:00",
-      "lang": "en",
-      "snippet": "A Year of RSPO Highlights Firsts, forests and farmers: 2026 was a year of momentum for RSPO.",
-      "summary": "A Year of RSPO Highlights Firsts, forests and farmers: 2026 was a year of momentum for RSPO.",
-      "summary_type": "extract"
+      "summary": "Kapolres Muaro Jambi menghadiri acara tanam perdana Program Peremajaan Sawit Rakyat (PSR) Koperasi Produsen Bakti Nusantara 56 di Desa Markanding. Kegiatan ini penting untuk mendukung peningkatan produktivitas kebun petani melalui peremajaan tanaman.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
     }
   ],
   "health": {
     "feed_error_count": 0,
     "tbs_error_count": 0,
     "cpo_error_count": 0,
-    "summary_error_count": 3,
+    "summary_error_count": 2,
     "sources_total": 15,
     "sources_failed": 0,
     "rejected_price_count": 1,
@@ -1482,7 +1500,8 @@
       "feeds": "ok",
       "tbs": "ok",
       "cpo": "ok",
-      "master": "HTTP 503"
+      "master": "ok",
+      "summaries": "ok"
     }
   }
 }
