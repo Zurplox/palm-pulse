@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T04:46:19.189009+00:00",
+  "updated_at": "2026-12-16T09:50:15.913458+00:00",
   "points": [
     {
       "scheme": "Plasma",
@@ -960,12 +960,12 @@
       "region": "Riau",
       "valid_from": "2026-12-16",
       "valid_to": "2026-12-22",
-      "price_rp_per_kg": 3681.0,
+      "price_rp_per_kg": 3684.0,
       "age_prices_rp_per_kg": {
-        "9": 3681.0
+        "9": 3684.0
       },
       "price_source": "derived",
-      "recorded_at": "2026-12-16T04:46:19.189009+00:00"
+      "recorded_at": "2026-12-16T09:50:15.913458+00:00"
     },
     {
       "scheme": "Swadaya",
@@ -980,7 +980,7 @@
         "9": 3586.43
       },
       "price_source": "published",
-      "recorded_at": "2026-12-16T04:46:19.189009+00:00"
+      "recorded_at": "2026-12-16T09:50:15.913458+00:00"
     }
   ]
 }
