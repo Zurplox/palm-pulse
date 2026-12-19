@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-18T16:08:00.008559+00:00",
+  "generated_at": "2026-12-19T01:11:38.062115+00:00",
   "timezone": "Asia/Singapore",
   "market_signal": "Constructive",
   "story_count": 18,
   "gemini_enabled": true,
-  "ai_model": null,
-  "master_summary": "RINGKASAN EKSEKUTIF\n- Edisi hari ini memuat 18 berita kelapa sawit: 11 dari Indonesia, 3 dari Malaysia dan 4 berita global.\n\nBERITA UTAMA\n- Harga TBS Sawit Bangka Belitung Tercatat Turun Periode 16-31 Desember 2026 - sawitsetara.co\n- Palm Oil Prices Rise in Malaysia, 18 Dec 2026\n- PKS Menunggak Pembayaran TBS Lebih dari Sebulan, Petani Sawit Luwu Utara Meradang - sawitsetara.co\n- Ketum SPKS Harapkan Amran Perkuat Perlindungan Harga Sawit Rakyat - republika.co.id\n- Sertifikasi ISPO Petani Sawit Baru 2,9%, Kementan Genjot Legalitas dan Pendataan Kebun Rakyat - sawitsetara.co\n\nCATATAN PENTING\n- Sintesis AI sedang tidak tersedia. Silakan periksa pratinjau penerbit dan sumber aslinya di bawah ini.",
-  "master_summary_type": "extract",
-  "ai_summary_count": 0,
+  "ai_model": "gemini-3.5-flash-lite",
+  "master_summary": "RINGKASAN EKSEKUTIF\n- Industri sawit global dan regional menghadapi dinamika harga yang menguat di bursa berjangka, tetapi di sisi lain diwarnai tekanan ekspor dan tantangan tata kelola di tingkat lokal.\n- Penguatan harga minyak sawit dipengaruhi oleh kenaikan harga minyak nabati substitusi seperti minyak kedelai di pasar internasional.\n- Perkembangan kebijakan berfokus pada dorongan sertifikasi legalitas, regulasi global, serta inovasi teknologi dan pemanfaatan biomassa untuk energi terbarukan.\nINDONESIA\n- Kinerja ekspor produk kelapa sawit Indonesia mengalami anjlok sebesar 34,80 persen pada Oktober 2026 akibat merosotnya pengiriman ke negara tujuan utama seperti India dan China.\n- Kementerian Pertanian mencatat sertifikasi ISPO bagi petani sawit baru mencapai 2,9 persen, sehingga pemerintah berupaya menggenjot legalitas dan pendataan kebun rakyat.\n- Gapki mendorong kampanye positif sawit serta diplomasi proaktif dalam menghadapi regulasi global, sementara harga TBS di Bangka Belitung dilaporkan turun untuk periode 16 hingga 31 Desember 2026.\n- Petani sawit di Luwu Utara meradang karena pabrik kelapa sawit menunggak pembayaran TBS lebih dari sebulan, dan Ketua Umum SPKS mengharapkan penguatan perlindungan harga sawit rakyat dari pemerintah.\nMALAYSIA\n- Harga minyak sawit di Malaysia mencatatkan kenaikan mingguan terbesar dalam lebih dari sembilan bulan, didorong oleh penguatan harga minyak kedelai dan pergerakan positif di bursa berjangka.\n- Pemerintah Malaysia menyediakan dana sebesar 20 juta ringgit untuk meningkatkan otomatisasi perkebunan sawit dan mengurangi ketergantungan pada pekerja asing.\n- Industri sawit Malaysia juga mengoptimalkan potensi biomassa limbah sawit untuk mendukung pengembangan bahan bakar penerbangan berkelanjutan.\n- RSPO mengesahkan prosedur mekanisme pengaduan baru atau Grievance Mechanism Procedures yang akan mulai berlaku pada 1 Januari 2028.\nPENGGERAK HARGA DAN PASAR\n- Harga CPO pada PT Kharisma Pemasaran Bersama Nusantara atau KPBN dilaporkan mengalami kenaikan pada Jumat, 18 Desember 2026.\n- Perdagangan kontrak berjangka minyak sawit atau FCPO di Bursa Malaysia terus menunjukkan tren penguatan dan mencatatkan kenaikan mingguan yang signifikan.\n- Pergerakan harga CPO global sangat dipengaruhi oleh penguatan harga minyak kedelai di bursa Chicago Board of Trade atau CBOT.\n- Penurunan volume ekspor Indonesia ke India dan China menjadi faktor penekan yang perlu dicermati terhadap keseimbangan pasokan dan permintaan fisik di pasar internasional.\nDAMPAK BAGI PEKEBUN\n- Fluktuasi harga, seperti penurunan harga TBS di Bangka Belitung, secara langsung memengaruhi pendapatan pekebun di daerah tersebut.\n- Masalah penunggakan pembayaran TBS oleh pabrik sawit selama lebih dari sebulan di Luwu Utara sangat merugikan arus kas dan kesejahteraan petani sawit.\n- Dorongan pemerintah terhadap percepatan sertifikasi ISPO dan pendataan kebun menuntut pekebun untuk segera melengkapi legalitas lahan agar memenuhi standar nasional.\n- Kebutuhan akan perlindungan harga sawit rakyat melalui kebijakan yang lebih kuat menjadi harapan utama organisasi petani agar tidak dirugikan oleh permainan pasar.\nPANTAUAN\n- Pantau terus perkembangan harga CPO harian di bursa KPBN dan Bursa Malaysia untuk mengantisipasi tren harga TBS di tingkat petani.\n- Waspadai kendala operasional hilir seperti penundaan pembayaran pabrik sawit kepada petani yang dapat mengganggu stabilitas ekonomi di sentra produksi.\n- Ikuti perkembangan kebijakan pemerintah terkait percepatan sertifikasi ISPO dan regulasi global seperti EUDR yang dapat berdampak pada syarat penjualan TBS dan CPO.",
+  "master_summary_type": "ai",
+  "ai_summary_count": 18,
   "tbs_prices": [
     {
       "region": "Riau",
       "reference_for": "Siak",
       "scheme": "Plasma",
       "palm_age_years": 9,
-      "price_rp_per_kg": 4687.0,
+      "price_rp_per_kg": 5037.0,
       "age_prices_rp_per_kg": {
-        "9": 4687.0
+        "9": 5037.0
       },
       "change_rp_per_kg": 350.0,
       "valid_from": "2026-12-18",
@@ -30,7 +30,7 @@
       "data_quality": "benchmark_only",
       "status": "current_period",
       "trend": "up",
-      "change_percent": 8.07
+      "change_percent": 7.47
     },
     {
       "region": "Riau",
@@ -59,14 +59,8 @@
       "change_percent": 1.65
     }
   ],
-  "tbs_price_updated_at": "2026-12-18T16:08:00.008559+00:00",
+  "tbs_price_updated_at": "2026-12-19T01:11:38.062115+00:00",
   "cpo_history": [
-    {
-      "date": "2025-12-18",
-      "price": 3905,
-      "source": "Investing.com",
-      "currency": "MYR"
-    },
     {
       "date": "2025-12-22",
       "price": 4036,
@@ -1214,9 +1208,84 @@
       "currency": "MYR"
     }
   ],
-  "cpo_price_updated_at": "2026-12-18T16:08:00.008559+00:00",
+  "cpo_price_updated_at": "2026-12-19T01:11:38.062115+00:00",
   "cpo_source": "Trading Economics",
   "stories": [
+    {
+      "id": "pemerintah kabupaten musi banyuasin",
+      "title": "Pemerintah Kabupaten Musi Banyuasin",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPb1dINU5Kc2lEQUs5N1U2WWQ2NC1rOXBBVzloMDR6a3QtaDhxQVVqRGszQm5JTTl3TkNnbWF0YUZuSDdJc2U1SVhrVDFlUlFibzlTcGp5elpaYlBOaEEtd3NnN2RHTEI1SnJzV2h0SWtOczl4Z241NnlGRHFTcDJGQXhoMjJ4N0N0NF8wU3JKRXFHSkl0amMtd0lLMGN4ZWF0UkZUZnBWWlJLTXV6YkJFdFRVVGZrRHBTWkxjX000bUpPQU5DeEVvb0NUM2NuUQ?oc=5",
+      "source": "Pemerintah Kabupaten Musi Banyuasin",
+      "country": "Indonesia",
+      "category": "Policy",
+      "impact": "Neutral",
+      "published_at": "2026-12-18T21:55:19+00:00",
+      "lang": "id",
+      "snippet": "Pemerintah Kabupaten Musi Banyuasin Pemerintah Kabupaten Musi Banyuasin",
+      "summary": "Pemerintah Kabupaten Musi Banyuasin menjalankan berbagai program terkait sektor kelapa sawit di wilayahnya. Informasi ini penting untuk diketahui oleh para pekebun guna memantau kebijakan daerah.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "ekspor sawit indonesia oktober 2026 anjlok 34 80 pengiriman ke india dan china merosot tajam",
+      "title": "Ekspor Sawit Indonesia Oktober 2026 Anjlok 34,80%, Pengiriman ke India dan China Merosot Tajam",
+      "url": "https://www.infosawit.com/2026/12/19/ekspor-sawit-indonesia-oktober-2026-anjlok-3480-pengiriman-ke-india-dan-china-merosot-tajam/",
+      "source": "InfoSAWIT",
+      "country": "Indonesia",
+      "category": "Market",
+      "impact": "Negative",
+      "published_at": "2026-12-18T21:54:17+00:00",
+      "lang": "id",
+      "snippet": "InfoSAWIT, JAKARTA – Kinerja ekspor produk kelapa sawit Indonesia mengalami tekanan pada Oktober 2026.",
+      "summary": "Kinerja ekspor produk kelapa sawit Indonesia mengalami tekanan yang signifikan pada Oktober 2026. Penurunan ini disebabkan oleh merosotnya pengiriman ke negara tujuan utama seperti India dan China. Kondisi ini penting dicermati karena dapat memengaruhi kestabilan harga CPO di dalam negeri.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "harga cpo kpbn inacom naik pada jumat 18 12 2026 perdagangan minyak sawit di bursa malaysia masih masih menguat",
+      "title": "Harga CPO KPBN Inacom Naik Pada Jumat (18/12/2026), Perdagangan Minyak Sawit di Bursa Malaysia Masih Masih Menguat",
+      "url": "https://www.infosawit.com/2026/12/19/harga-cpo-kpbn-inacom-naik-pada-jumat-18-12-2026-perdagangan-minyak-sawit-di-bursa-malaysia-masih-masih-menguat/",
+      "source": "InfoSAWIT",
+      "country": "Indonesia",
+      "category": "Market",
+      "impact": "Positive",
+      "published_at": "2026-12-18T21:49:40+00:00",
+      "lang": "id",
+      "snippet": "InfoSAWIT, JAKARTA – Harga minyak sawit mentah (CPO) pada PT. Kharisma Pemasaran Bersama Nusantara (KPBN) ditetapkan Rp.",
+      "summary": "Harga minyak sawit mentah (CPO) pada PT Kharisma Pemasaran Bersama Nusantara (KPBN) tercatat mengalami kenaikan pada Jumat, 18 Desember 2026. Bersamaan dengan itu, perdagangan minyak sawit di Bursa Malaysia juga terpantau masih menguat. Perkembangan ini penting bagi pekebun karena menjadi acuan dalam menentukan harga jual TBS.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "gapki dorong kampanye positif sawit dan diplomasi proaktif hadapi regulasi global haisawit",
+      "title": "GAPKI Dorong Kampanye Positif Sawit dan Diplomasi Proaktif Hadapi Regulasi Global - HaiSawit",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX0ZWaGZYLXNTaUZGNko5X1gxaUZGaTV2X3k3WkMzODZXTE5Nc3RSR0NhYjFaVzFvNlRmaHJJanpwYTFjck80RnRTemFDQ0d3MF9CanRtYXczaElZTjNEdXZQNF9fUi1JVE44VzhnUHUzSC1USUNiRmRYcWItbW56dmJjalR1dElNUGpzeVgwN0E0emFwMG9nOVJYUHpnYVZKdlh5Y1FGTTFkdEIxZ1ZrQWJQbE14eUE?oc=5",
+      "source": "Google News · Perkebunan (Bahasa)",
+      "country": "Indonesia",
+      "category": "Policy",
+      "impact": "Positive",
+      "published_at": "2026-12-18T15:26:36+00:00",
+      "lang": "id",
+      "snippet": "GAPKI Dorong Kampanye Positif Sawit dan Diplomasi Proaktif Hadapi Regulasi Global HaiSawit",
+      "summary": "GAPKI mendorong pelaksanaan kampanye positif sawit serta diplomasi yang proaktif dalam menghadapi berbagai regulasi global. Langkah ini penting dilakukan untuk melindungi industri kelapa sawit nasional dari tantangan aturan internasional yang semakin ketat.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "malaysian palm oil prices post biggest weekly gain over nine months",
+      "title": "Malaysian palm oil prices post biggest weekly gain in over nine months - УкрАгроКонсалт",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNTE0Y3ZwZ3FxUE13ZkdUenktWmswcEcwNFBXWDRSZ3pzQnBRU1VkRGtKaHBSVXR4NjR5T202cG8zSDVLOTlnZndCLVl1MmFJNTM0R3QyeFkxdnhhMzZYeWxLWlM4OXhFQ3VuV0FSbDBiNjU1ZXRTMGE4aWoydjVRZENxQW9OYjA2b1VNN1V1dGF3Uk5ONzlXX2hKWkdEbWQ4Qm9hRWpuSFB6dw?oc=5",
+      "source": "Google News · Malaysia",
+      "country": "Malaysia",
+      "category": "Market",
+      "impact": "Positive",
+      "published_at": "2026-12-18T15:07:35+00:00",
+      "lang": "en",
+      "snippet": "Malaysian palm oil prices post biggest weekly gain in over nine months УкрАгроКонсалт",
+      "summary": "Harga minyak sawit Malaysia mencatatkan kenaikan mingguan terbesar dalam lebih dari sembilan bulan terakhir. Penguatan harga ini penting karena turut memengaruhi sentimen positif pada pasar minyak sawit global.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
     {
       "id": "harga tbs sawit bangka belitung tercatat turun periode 16 31 desember 2026 sawitsetara co",
       "title": "Harga TBS Sawit Bangka Belitung Tercatat Turun Periode 16-31 Desember 2026 - sawitsetara.co",
@@ -1228,8 +1297,9 @@
       "published_at": "2026-12-18T14:14:09+00:00",
       "lang": "id",
       "snippet": "Harga TBS Sawit Bangka Belitung Tercatat Turun Periode 16-31 Desember 2026 sawitsetara.co",
-      "summary": "Harga TBS Sawit Bangka Belitung Tercatat Turun Periode 16-31 Desember 2026 sawitsetara.co",
-      "summary_type": "extract"
+      "summary": "Harga Tandan Buah Segar (TBS) sawit di wilayah Bangka Belitung tercatat mengalami penurunan untuk periode 16 hingga 31 Desember 2026. Informasi ini sangat penting bagi para pekebun sawit setempat sebagai bahan evaluasi pendapatan hasil panen dalam periode tersebut.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
     },
     {
       "id": "palm oil prices rise malaysia 18 dec 2026",
@@ -1242,8 +1312,9 @@
       "published_at": "2026-12-18T13:26:06+00:00",
       "lang": "en",
       "snippet": "Palm Oil Prices Rise in Malaysia, 18 Dec 2026 CMB News",
-      "summary": "Palm Oil Prices Rise in Malaysia, 18 Dec 2026 CMB News",
-      "summary_type": "extract"
+      "summary": "Harga minyak sawit di Malaysia mengalami kenaikan pada 18 Desember 2026. Informasi ini penting untuk dicermati oleh pelaku pasar dan petani sawit.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
     },
     {
       "id": "pks menunggak pembayaran tbs lebih dari sebulan petani sawit luwu utara meradang sawitsetara co",
@@ -1256,8 +1327,24 @@
       "published_at": "2026-12-18T12:26:16+00:00",
       "lang": "id",
       "snippet": "PKS Menunggak Pembayaran TBS Lebih dari Sebulan, Petani Sawit Luwu Utara Meradang sawitsetara.co",
-      "summary": "PKS Menunggak Pembayaran TBS Lebih dari Sebulan, Petani Sawit Luwu Utara Meradang sawitsetara.co",
-      "summary_type": "extract"
+      "summary": "Petani sawit di Luwu Utara meradang karena PKS menunggak pembayaran TBS selama lebih dari sebulan. Situasi ini sangat merugikan ekonomi petani yang bergantung pada hasil panen tepat waktu.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "sertifikasi ispo petani sawit baru 2 9 kementan genjot legalitas dan pendataan kebun rakyat sawitsetara co",
+      "title": "Sertifikasi ISPO Petani Sawit Baru 2,9%, Kementan Genjot Legalitas dan Pendataan Kebun Rakyat - sawitsetara.co",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSW01U0p5QV8wT2x2dmgtTTZuMlhxNzFJWklkbFhFOWNXVzZBTm0zdzMxN3g2ME9HTlhYZTJIendmdmhjZVY3TW1FOUthR3VsUlo3czBrOFNhQTk3VFFwTFByMS04UlBpa0JteDJXX1RMYXZsbmc4SXoyWW1FQklNZzZCbGNxODJhaksyNXk4NjFBWWZvbEQ4b1loYTF2X3ZlMHgzc0tHdFhCZVUwSFBxWlZMajN2dWNvUVpUbmJ3VFBlSHNSY0d6MU8xbUJVZw?oc=5",
+      "source": "Google News · Perkebunan (Bahasa)",
+      "country": "Indonesia",
+      "category": "Policy",
+      "impact": "Neutral",
+      "published_at": "2026-12-18T12:26:16+00:00",
+      "lang": "id",
+      "snippet": "Sertifikasi ISPO Petani Sawit Baru 2,9%, Kementan Genjot Legalitas dan Pendataan Kebun Rakyat sawitsetara.co",
+      "summary": "Capaian sertifikasi ISPO untuk petani sawit baru mencapai 2,9 persen. Kementerian Pertanian berupaya menggenjot legalitas serta pendataan kebun rakyat guna meningkatkan kepatuhan dan daya saing.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
     },
     {
       "id": "ketum spks harapkan amran perkuat perlindungan harga sawit rakyat republika co id",
@@ -1270,22 +1357,9 @@
       "published_at": "2026-12-18T12:25:00+00:00",
       "lang": "id",
       "snippet": "Ketum SPKS Harapkan Amran Perkuat Perlindungan Harga Sawit Rakyat republika.co.id",
-      "summary": "Ketum SPKS Harapkan Amran Perkuat Perlindungan Harga Sawit Rakyat republika.co.id",
-      "summary_type": "extract"
-    },
-    {
-      "id": "sertifikasi ispo petani sawit baru 2 9 kementan genjot legalitas dan pendataan kebun rakyat sawitsetara co",
-      "title": "Sertifikasi ISPO Petani Sawit Baru 2,9%, Kementan Genjot Legalitas dan Pendataan Kebun Rakyat - sawitsetara.co",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSW01U0p5QV8wT2x2dmgtTTZuMlhxNzFJWklkbFhFOWNXVzZBTm0zdzMxN3g2ME9HTlhYZTJIendmdmhjZVY3TW1FOUthR3VsUlo3czBrOFNhQTk3VFFwTFByMS04UlBpa0JteDJXX1RMYXZsbmc4SXoyWW1FQklNZzZCbGNxODJhaksyNXk4NjFBWWZvbEQ4b1loYTF2X3ZlMHgzc0tHdFhCZVUwSFBxWlZMajN2dWNvUVpUbmJ3VFBlSHNSY0d6MU8xbUJVZw?oc=5",
-      "source": "Google News · Perkebunan (Bahasa)",
-      "country": "Indonesia",
-      "category": "Policy",
-      "impact": "Neutral",
-      "published_at": "2026-12-18T12:22:30+00:00",
-      "lang": "id",
-      "snippet": "Sertifikasi ISPO Petani Sawit Baru 2,9%, Kementan Genjot Legalitas dan Pendataan Kebun Rakyat sawitsetara.co",
-      "summary": "Sertifikasi ISPO Petani Sawit Baru 2,9%, Kementan Genjot Legalitas dan Pendataan Kebun Rakyat sawitsetara.co",
-      "summary_type": "extract"
+      "summary": "Ketua Umum SPKS mengharapkan Menteri Amran memperkuat perlindungan harga sawit rakyat. Langkah ini penting untuk memastikan kesejahteraan petani sawit di tengah fluktuasi pasar.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
     },
     {
       "id": "december 17 2026 commodity price position closing physical exchange market",
@@ -1298,8 +1372,9 @@
       "published_at": "2026-12-18T10:04:30+00:00",
       "lang": "en",
       "snippet": "Commodity Price Position at the Closing of Physical Exchange & Market Date December 17, 2026 for submission in December 2026 CBOT soybean, @bushel USCents 1.264,0 Soy oil, @pound (lb) US Cents 55,98 EU mkt, palm oil crude, Ina/Msia orig, cif Rott, @ton US$ – RBD Olein, Msia orig, fob Msia, @ton…",
-      "summary": "Commodity Price Position at the Closing of Physical Exchange & Market Date December 17, 2026 for submission in December 2026 CBOT soybean, @bushel USCents 1.264,0 Soy oil, @pound (lb) US Cents 55,98 EU mkt, palm oil crude, Ina/Msia orig, cif Rott, @ton US$ – RBD Olein, Msia orig, fob Msia, @ton…",
-      "summary_type": "extract"
+      "summary": "Laporan menyajikan posisi harga komoditas pada penutupan bursa dan pasar fisik per 17 Desember 2026, termasuk data kedelai CBOT, minyak kedelai, serta minyak sawit mentah. Data ini penting bagi pelaku industri untuk memantau tren harga global.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
     },
     {
       "id": "posisi harga komoditas pada penutupan bursa pasar fisik 17 desember 2026",
@@ -1312,64 +1387,24 @@
       "published_at": "2026-12-18T10:03:13+00:00",
       "lang": "id",
       "snippet": "Posisi harga komoditas pada penutupan bursa pasar fisik 17 Desember 2026 menunjukkan pergerakan yang perlu dicermati pelaku industri.",
-      "summary": "Posisi harga komoditas pada penutupan bursa pasar fisik 17 Desember 2026 menunjukkan pergerakan yang perlu dicermati pelaku industri.",
-      "summary_type": "extract"
+      "summary": "Posisi harga komoditas pada penutupan bursa dan pasar fisik tanggal 17 Desember 2026 menunjukkan pergerakan penting. Informasi ini perlu dicermati oleh seluruh pelaku industri sawit.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
     },
     {
-      "id": "harga tbs sawit sumut periode 9 15 desember 2026 umur 10 20 tahun ditetapkan rp3 555 57 per kg",
-      "title": "Harga TBS Sawit Sumut Periode 9–15 Desember 2026, Umur 10–20 Tahun Ditetapkan Rp3.555,57 per Kg",
-      "url": "https://www.infosawit.com/2026/12/18/harga-tbs-sawit-sumut-periode-9-15-desember-2026-umur-10-20-tahun-ditetapkan-rp3-55557-per-kg/",
-      "source": "InfoSAWIT",
-      "country": "Indonesia",
-      "category": "Plantation",
+      "id": "palm oil prices slip malaysia 18 dec 2026",
+      "title": "Palm Oil Prices Slip in Malaysia, 18 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTjNQOXh3M3RhbHctdGZ4aUh3UFlZTnRNSTUxcTRtcXJOenZVVzVwbWNxWDJmQnV6YTc4WTU4VGFoclIwVTBkSklGWWdTdEVHR2VJTjNPS0JmcmxVa0Jvc3h6eElUdlZTaFh6LU5TZUdnQTNZT1p6MUVLZVNjel9jY3BZVFdSaURDU3RRNS1rVUZqaEdHVndta1NwdHFEOE8wSUx1dFBqbFprSGtZLXlQWQ?oc=5",
+      "source": "CMB News",
+      "country": "Malaysia",
+      "category": "Market",
       "impact": "Neutral",
-      "published_at": "2026-12-18T08:22:31+00:00",
-      "lang": "id",
-      "snippet": "InfoSAWIT, MEDAN – Harga tandan buah segar (TBS) kelapa sawit produksi pekebun mitra plasma di Provinsi Sumatera Utara (Sumut) untuk periode 9–15 [Baca Selengkapnya] The post Harga TBS Sawit Sumut Periode 9–15 Desember 2026, Umur 10–20 Tahun Ditetapkan Rp3.555,57 per Kg appeared first on InfoSAWIT .",
-      "summary": "InfoSAWIT, MEDAN – Harga tandan buah segar (TBS) kelapa sawit produksi pekebun mitra plasma di Provinsi Sumatera Utara (Sumut) untuk periode 9–15 [Baca Selengkapnya] The post Harga TBS Sawit Sumut Periode 9–15 Desember 2026, Umur 10–20 Tahun Ditetapkan Rp3.555,57 per Kg appeared first on InfoSAWIT .",
-      "summary_type": "extract"
-    },
-    {
-      "id": "risiko kerja mengintai sumsel tanggung iuran jkk dan jkm 33 440 orang pekerja sawit sawitsetara co",
-      "title": "Risiko Kerja Mengintai, Sumsel Tanggung Iuran JKK dan JKM 33.440 Orang Pekerja Sawit - sawitsetara.co",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR2xBVmpnQ0ZuRGw0OXFrQ3gzd01jdmhMRXRoWUV5OVdzWnc0SWxsX0lRaEowclJJSWJZUXdKRjk3R2pNTDhDNFo2NVJpMmlzUWp4eEp2MWY4R3cxRjA3S1BXU25qVDdzcDJQc3BBdlBjZHNWTTItbll4Y3ZPN1BCRVVvNXFQZ1FzSElycGpId1ptTTRHb0o4eUdJMk5NT3I2aG1OZFlkZmZrQXBnWHBuazViVnN3Rmdob1BmRWJQTWxlaXc?oc=5",
-      "source": "Google News · Perkebunan (Bahasa)",
-      "country": "Indonesia",
-      "category": "Plantation",
-      "impact": "Neutral",
-      "published_at": "2026-12-18T07:22:39+00:00",
-      "lang": "id",
-      "snippet": "Risiko Kerja Mengintai, Sumsel Tanggung Iuran JKK dan JKM 33.440 Orang Pekerja Sawit sawitsetara.co",
-      "summary": "Risiko Kerja Mengintai, Sumsel Tanggung Iuran JKK dan JKM 33.440 Orang Pekerja Sawit sawitsetara.co",
-      "summary_type": "extract"
-    },
-    {
-      "id": "harga cpo 2027 di persimpangan el nino b50 dan gejolak pasar global",
-      "title": "Harga CPO 2027 di Persimpangan: El Nino, B50, dan Gejolak Pasar Global",
-      "url": "https://www.infosawit.com/2026/12/18/harga-cpo-2027-di-persimpangan-el-nino-b50-dan-gejolak-pasar-global/",
-      "source": "InfoSAWIT",
-      "country": "Indonesia",
-      "category": "Policy",
-      "impact": "Positive",
-      "published_at": "2026-12-18T06:58:28+00:00",
-      "lang": "id",
-      "snippet": "InfoSAWIT, JAKARTA – Jika neraca produksi dan konsumsi menjadi fondasi dalam membaca prospek sawit 2027, maka faktor cuaca, energi, dan perdagangan global [Baca Selengkapnya] The post Harga CPO 2027 di Persimpangan: El Nino, B50, dan Gejolak Pasar Global appeared first on InfoSAWIT .",
-      "summary": "InfoSAWIT, JAKARTA – Jika neraca produksi dan konsumsi menjadi fondasi dalam membaca prospek sawit 2027, maka faktor cuaca, energi, dan perdagangan global [Baca Selengkapnya] The post Harga CPO 2027 di Persimpangan: El Nino, B50, dan Gejolak Pasar Global appeared first on InfoSAWIT .",
-      "summary_type": "extract"
-    },
-    {
-      "id": "tiga tahun transformasi palmco beli 12 31 juta ton sawit petani senilai rp34 55 triliun jambilink id",
-      "title": "Tiga Tahun Transformasi, PalmCo Beli 12,31 Juta Ton Sawit Petani Senilai Rp34,55 Triliun - JambiLINK.id",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaE5QcnFzY2QxZXdtWEN1dE4za19BX0lOU0RGRkJ1OGxhczhBQUJYT0pxcm4wSS1GeWdqdVJQaGlsVENVWVVZdkRDUUIxRkQ1cjdKalp2dmxsZzZQZzNuQTFCNXhIbHRGR0w3VTJyU01lZTQ1RXU5WGdFMGpjdUtfalRaY3BxSm9JY25fVkpqLXdObTluekdkc0p6ZThXNldmTG55eTZUU0JMTkpDODFjWkc4VkoyU1dKSnZJcnZB?oc=5",
-      "source": "Google News · Perkebunan (Bahasa)",
-      "country": "Indonesia",
-      "category": "Plantation",
-      "impact": "Neutral",
-      "published_at": "2026-12-18T05:25:00+00:00",
-      "lang": "id",
-      "snippet": "Tiga Tahun Transformasi, PalmCo Beli 12,31 Juta Ton Sawit Petani Senilai Rp34,55 Triliun JambiLINK.id",
-      "summary": "Tiga Tahun Transformasi, PalmCo Beli 12,31 Juta Ton Sawit Petani Senilai Rp34,55 Triliun JambiLINK.id",
-      "summary_type": "extract"
+      "published_at": "2026-12-18T07:37:55+00:00",
+      "lang": "en",
+      "snippet": "Palm Oil Prices Slip in Malaysia, 18 Dec 2026 CMB News",
+      "summary": "Harga minyak sawit di Malaysia dilaporkan mengalami penurunan pada 18 Desember 2026. Perubahan harga ini penting untuk dicermati oleh para pekebun karena berdampak langsung pada pendapatan hasil panen TBS.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
     },
     {
       "id": "introducing rspo grievance mechanism procedures gmp 2026",
@@ -1382,8 +1417,24 @@
       "published_at": "2026-12-18T04:11:24+00:00",
       "lang": "en",
       "snippet": "On 24.07.2026, the RSPO Board of Governors endorsed the Grievance Mechanism Procedures (GMP 2026), which will take effect on 1 January 2028.",
-      "summary": "On 24.07.2026, the RSPO Board of Governors endorsed the Grievance Mechanism Procedures (GMP 2026), which will take effect on 1 January 2028.",
-      "summary_type": "extract"
+      "summary": "Dewan Gubernur RSPO secara resmi mengesahkan Prosedur Mekanisme Pengaduan atau Grievance Mechanism Procedures (GMP 2026) pada 24 Juli 2026. Aturan baru ini dijadwalkan mulai berlaku secara efektif pada 1 Januari 2028.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "rm20m fund boost palm oil automation reduce reliance foreign workers",
+      "title": "RM20m fund to boost palm oil automation, reduce reliance on foreign workers",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWFpzSHJaLUpETkJoQ3NVanBiQTN0V1FoQjE2dHBBaHlMODNDOHlIRTc5WW9NNGNxcEZ3R1lrQ0lZYThWN19zYTFaLVFURGV2VVBKakY2QWxiS3dydkM4ZExLMml6bHE1cEFrN0lTQktNUk1EWUNlRElwZ3h5TmNJOUtyVzZFRFhUT1AtQk91dGQ5MVFCYVdIWDM5VzhpMy10LWRidWUweEt4RmdaMWlWZFlwd0ZfSTJ3QkE?oc=5",
+      "source": "The Malaysian Reserve",
+      "country": "Malaysia",
+      "category": "Malaysia",
+      "impact": "Neutral",
+      "published_at": "2026-12-18T02:51:32+00:00",
+      "lang": "en",
+      "snippet": "RM20m fund to boost palm oil automation, reduce reliance on foreign workers The Malaysian Reserve",
+      "summary": "Pemerintah menyediakan dana sebesar 20 juta ringgit untuk meningkatkan otomatisasi di sektor kelapa sawit. Kebijakan ini bertujuan untuk mengurangi ketergantungan industri terhadap tenaga kerja asing.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
     },
     {
       "id": "malaysia s palm biomass powering next generation sustainable aviation fuel",
@@ -1396,8 +1447,9 @@
       "published_at": "2026-12-18T01:04:54+00:00",
       "lang": "en",
       "snippet": "Feature · Sustainable Aviation Fuel Malaysia’s Palm Biomass: Powering the Next Generation of Sustainable Aviation Fuel From Agricultural Commodity to Renewable Carbon Champion By Hajar Shamsudin The global aviation industry […]",
-      "summary": "Feature · Sustainable Aviation Fuel Malaysia’s Palm Biomass: Powering the Next Generation of Sustainable Aviation Fuel From Agricultural Commodity to Renewable Carbon Champion By Hajar Shamsudin The global aviation industry […]",
-      "summary_type": "extract"
+      "summary": "Biomassa kelapa sawit di Malaysia kini dimanfaatkan sebagai bahan baku utama untuk menghasilkan bahan bakar penerbangan berkelanjutan (Sustainable Aviation Fuel). Langkah ini mengubah komoditas pertanian menjadi juara karbon terbarukan untuk industri penerbangan global.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
     },
     {
       "id": "cpo futures end higher tracking stronger soybean oil prices bernamabiz",
@@ -1410,79 +1462,40 @@
       "published_at": "2026-12-17T16:15:03+00:00",
       "lang": "en",
       "snippet": "CPO Futures End Higher Tracking Stronger Soybean Oil Prices BernamaBiz",
-      "summary": "CPO Futures End Higher Tracking Stronger Soybean Oil Prices BernamaBiz",
-      "summary_type": "extract"
+      "summary": "Kontrak berjangka CPO ditutup lebih tinggi karena mengikuti penguatan harga minyak kedelai di pasar. Perkembangan ini penting bagi pekebun karena pergerakan harga minyak nabati global sering saling mempengaruhi.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
     },
     {
-      "id": "soybean palm oil futures rise despite increasing inventories",
-      "title": "Soybean and palm oil futures rise despite increasing inventories - УкрАгроКонсалт",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW9CS2tfbXJDU0hmNkRuTHN0MWhSVnJ2WERNNjh6Uk5zMjZYdDVDd05qVXdYaExsX1B5WThib1ZKUjUzeHhvX1IyejFfZkttV2liajRoUlJmSXlvbi1IbjVWSHhqYkpINlNKMnNzNXcxWlB0ckoyUGpWTVVzWGxoTldMMFhKT3RwWlkyNDB0cUhVaEJVYmNzUXI2aFpiMk84akE?oc=5",
-      "source": "Google News · Market",
-      "country": "Global",
-      "category": "Market",
-      "impact": "Positive",
-      "published_at": "2026-12-17T11:14:21+00:00",
-      "lang": "en",
-      "snippet": "Soybean and palm oil futures rise despite increasing inventories УкрАгроКонсалт",
-      "summary": "Soybean and palm oil futures rise despite increasing inventories УкрАгроКонсалт",
-      "summary_type": "extract"
-    },
-    {
-      "id": "december 16 2026 commodity price position closing physical exchange market",
-      "title": "December 16, 2026 Commodity Price Position at the Closing of Physical Exchange & Market",
-      "url": "https://gapki.id/en/news/2026/12/17/december-16-2026-commodity-price-position-at-the-closing-of-physical-exchange-market/",
-      "source": "GAPKI",
-      "country": "Indonesia",
-      "category": "Market",
-      "impact": "Neutral",
-      "published_at": "2026-12-17T08:29:16+00:00",
-      "lang": "en",
-      "snippet": "Commodity Price Position at the Closing of Physical Exchange & Market Date December 16, 2026 for submission in December 2026 CBOT soybean, @bushel USCents 1.234,0 Soy oil, @pound (lb) US Cents 57,23 EU mkt, palm oil crude, Ina/Msia orig, cif Rott, @ton US$ – RBD Olein, Msia orig, fob Msia, @ton…",
-      "summary": "Commodity Price Position at the Closing of Physical Exchange & Market Date December 16, 2026 for submission in December 2026 CBOT soybean, @bushel USCents 1.234,0 Soy oil, @pound (lb) US Cents 57,23 EU mkt, palm oil crude, Ina/Msia orig, cif Rott, @ton US$ – RBD Olein, Msia orig, fob Msia, @ton…",
-      "summary_type": "extract"
-    },
-    {
-      "id": "palm oil prices rise malaysia 17 dec 2026",
-      "title": "Palm Oil Prices Rise in Malaysia, 17 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLXRFa1VSbDRkZTZudjVLOWlGRlJBdGxERXozVHpZTHlZT0RDVTI4dEtQcVlpVGRFSjBfQ0dqaHpfUjEzUWhoMFduQkZNQkFHWDE2RFZYS3MzUWtPdFFhVEgxTWtOZzB4UUZQTGoxQzR1SzU4bFdUVUtPa1ducnAxbnA5dTRMTlU5NDUxYTd4ZGdNc1hCZXRFbmEwdVE0VDFWWERXaHVKREU?oc=5",
-      "source": "CMB News",
+      "id": "malaysian palm oil prices continue rise",
+      "title": "Malaysian palm oil prices continue to rise - УкрАгроКонсалт",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbnA5czdqcnNEOGJsQkJNQ1hnN2NpT0IyRWpXeUFzbHc0WW0zV3ZISy1GVDREUG9CTkhISHdHbXQzT2c2TmZRNkM3RmNLNkROTnFhcGZFMWhIOVZNZXFXWWplbnV3WDZ1c2pqbFlSS21jUG1pT1k0T3AxRVlJV3YyOW5fNnk?oc=5",
+      "source": "Google News · Malaysia",
       "country": "Malaysia",
       "category": "Market",
       "impact": "Positive",
-      "published_at": "2026-12-17T07:33:36+00:00",
+      "published_at": "2026-12-17T14:23:13+00:00",
       "lang": "en",
-      "snippet": "Palm Oil Prices Rise in Malaysia, 17 Dec 2026 CMB News",
-      "summary": "Palm Oil Prices Rise in Malaysia, 17 Dec 2026 CMB News",
-      "summary_type": "extract"
-    },
-    {
-      "id": "palm oil dec 27 futures price history barchart com",
-      "title": "Palm Oil Dec '27 Futures Price History - Barchart.com",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BZTVOTjAzY254Y2pfcmVNcWNfalZ0c0szYWxiMlNkM0Y2cEdTQlJ0QkdMTEtnTWdyZUkxZ3R4a3dKX2xXZmlhbWRCVVROQk56UnRSUzJMR1dsNWtWQXRPVnVjclZtY1dOeXF3?oc=5",
-      "source": "Google News · Market",
-      "country": "Global",
-      "category": "Market",
-      "impact": "Neutral",
-      "published_at": "2026-12-17T06:45:00+00:00",
-      "lang": "en",
-      "snippet": "Palm Oil Dec '27 Futures Price History Barchart.com",
-      "summary": "Palm Oil Dec '27 Futures Price History Barchart.com",
-      "summary_type": "extract"
+      "snippet": "Malaysian palm oil prices continue to rise УкрАгроКонсалт",
+      "summary": "Harga minyak sawit Malaysia terpantau terus mencatatkan kenaikan. Tren positif ini memberikan kabar baik bagi para pelaku usaha dan pekebun sawit.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
     }
   ],
   "health": {
-    "feed_error_count": 2,
-    "tbs_error_count": 1,
+    "feed_error_count": 0,
+    "tbs_error_count": 0,
     "cpo_error_count": 0,
-    "summary_error_count": 3,
+    "summary_error_count": 2,
     "sources_total": 15,
-    "sources_failed": 2,
+    "sources_failed": 0,
     "rejected_price_count": 1,
     "stages": {
-      "feeds": "2/15 sources failed",
+      "feeds": "ok",
       "tbs": "ok",
       "cpo": "ok",
-      "master": "HTTP 503"
+      "master": "ok",
+      "summaries": "ok"
     }
   }
 }
