@@ -43,7 +43,7 @@ If the key is missing, invalid, rate-limited or out of free quota, the workflow 
 
 Generated news is deployed directly to GitHub Pages and is **not pushed back to `main`**. This prevents non-fast-forward conflicts when multiple workflow runs overlap.
 
-Summaries are written in **Bahasa Indonesia**. The model chain is `gemini-3.8-flash` → `gemini-3.6-flash` → `gemini-3.5-flash-lite`; the first model that responds wins. Override any step with the Actions **variables** `GEMINI_MODEL`, `GEMINI_FALLBACK_MODEL` or `GEMINI_FALLBACK_MODEL_2`.
+Summaries are written in **Bahasa Indonesia**. The model chain is `gemini-helium` → `gemini-4-hydrogen` → `gemini-3.8-flash` → `gemini-3.6-flash`; the first model that responds wins. Override any step with the Actions **variables** `GEMINI_MODEL`, `GEMINI_FALLBACK_MODEL`, `GEMINI_FALLBACK_MODEL_2` or `GEMINI_FALLBACK_MODEL_3`.
 
 ## Customise sources
 
@@ -127,7 +127,7 @@ deployment stays in place. It will never present week-old news as today's editio
 | Variable | Default | Purpose |
 | --- | --- | --- |
 | `GEMINI_API_KEY` | none | Enables AI summaries. Without it, extractive fallbacks are used. |
-| `GEMINI_MODEL`, `GEMINI_FALLBACK_MODEL`, `GEMINI_FALLBACK_MODEL_2` | see workflow | Model chain, tried in order. |
+| `GEMINI_MODEL`, `GEMINI_FALLBACK_MODEL`, `GEMINI_FALLBACK_MODEL_2`, `GEMINI_FALLBACK_MODEL_3` | see workflow | Model chain, tried in order. |
 | `MAX_STORIES`, `MAX_AI_SUMMARIES` | 18 | Story and summary caps. |
 | `MAX_NEWS_AGE_DAYS` | 4 | Freshness window for the news list. Items published earlier than this are dropped at collection time, so the edition only ever shows recent news. Feed items with no usable date are treated as published now. `scripts/qa.py` warns if a story slips through older than this. |
 | `AI_BATCH_SIZE` | 6 | Stories per summary request. Smaller batches survive token limits. |
