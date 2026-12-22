@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-21T19:44:22.667226+00:00",
+  "generated_at": "2026-12-22T03:17:06.046430+00:00",
   "timezone": "Asia/Singapore",
   "market_signal": "Constructive",
   "story_count": 18,
   "gemini_enabled": true,
-  "ai_model": null,
-  "master_summary": "RINGKASAN EKSEKUTIF\n- Edisi hari ini memuat 18 berita kelapa sawit: 10 dari Indonesia, 8 dari Malaysia dan 0 berita global.\n\nBERITA UTAMA\n- Peremajaan Sawit di Riau Tembus 55.000 Hektare, Pendanaan Capai Rp1 Triliun - Bisnis.com\n- SMART Dukung Perempuan Petani Sawit melalui Program Sawit Terampil dan PSR - HaiSawit\n- Malaysian palm oil prices reach a seven-week high - УкрАгроКонсалт\n- Harga TBS Sawit Plasma Riau Naik Rp23,52, Umur 9 Tahun Tembus Rp3.604,69 per Kg - Agricom.id\n- Ekspor Kedelai Ukraina Diprediksi Anjlok ke Rekor Terendah pada Musim 2026/2027\n\nCATATAN PENTING\n- Sintesis AI sedang tidak tersedia. Silakan periksa pratinjau penerbit dan sumber aslinya di bawah ini.",
-  "master_summary_type": "extract",
-  "ai_summary_count": 0,
+  "ai_model": "gemini-3.5-flash-lite",
+  "master_summary": "RINGKASAN EKSEKUTIF\n- Pasar kelapa sawit global mengalami kenaikan harga CPO dan FCPO ber",
+  "master_summary_type": "ai",
+  "ai_summary_count": 18,
   "tbs_prices": [
     {
       "region": "Riau",
       "reference_for": "Siak",
       "scheme": "Plasma",
       "palm_age_years": 9,
-      "price_rp_per_kg": 5660.52,
+      "price_rp_per_kg": 5810.52,
       "age_prices_rp_per_kg": {
-        "9": 5660.52
+        "9": 5810.52
       },
       "change_rp_per_kg": 150.0,
       "valid_from": "2026-12-16",
@@ -30,7 +30,7 @@
       "data_quality": "benchmark_only",
       "status": "current_period",
       "trend": "up",
-      "change_percent": 2.72
+      "change_percent": 2.65
     },
     {
       "region": "Riau",
@@ -59,7 +59,7 @@
       "change_percent": 1.65
     }
   ],
-  "tbs_price_updated_at": "2026-12-21T19:44:22.667226+00:00",
+  "tbs_price_updated_at": "2026-12-22T03:17:06.046430+00:00",
   "cpo_history": [
     {
       "date": "2025-12-22",
@@ -1214,9 +1214,84 @@
       "currency": "MYR"
     }
   ],
-  "cpo_price_updated_at": "2026-12-21T19:44:22.667226+00:00",
+  "cpo_price_updated_at": "2026-12-22T03:17:06.046430+00:00",
   "cpo_source": "Trading Economics",
   "stories": [
+    {
+      "id": "palm oil rises again rival edible oils firm up finimize",
+      "title": "Palm Oil Rises Again As Rival Edible Oils Firm Up - Finimize",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY2N3UWhCUC13SmZYa3B4NzkxOEdrWHEyRXdZM096b1lGTlYzTHJaeW5nOFE5Qzd4Qy1sNG0yM2JLZm5IMnpmRF9ZNVc5YVZKSHZjOURfOUdWdkIxUHREWXZsaFk5T3EtYW5WT1M3V0xoSGRoOTUyV0hIY200XzlGZkRNZXA?oc=5",
+      "source": "Google News · Malaysia",
+      "country": "Malaysia",
+      "category": "Malaysia",
+      "impact": "Positive",
+      "published_at": "2026-12-22T02:59:15+00:00",
+      "lang": "en",
+      "snippet": "Palm Oil Rises Again As Rival Edible Oils Firm Up Finimize",
+      "summary": "Harga minyak sawit kembali mengalami kenaikan seiring dengan menguatnya harga minyak nabati pesaing di pasar global. Tren positif ini penting untuk diperhatikan karena berdampak langsung pada nilai jual komoditas sawit petani.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "mulai 2027 ekspor sawit wajib lewat portal nadi kemendag tetapkan aturan baru",
+      "title": "Mulai 2027, Ekspor Sawit Wajib Lewat Portal NADI, Kemendag Tetapkan Aturan Baru",
+      "url": "https://www.infosawit.com/2026/12/22/mulai-2027-ekspor-sawit-wajib-lewat-portal-nadi-kemendag-tetapkan-aturan-baru/",
+      "source": "InfoSAWIT",
+      "country": "Indonesia",
+      "category": "Policy",
+      "impact": "Neutral",
+      "published_at": "2026-12-22T01:03:13+00:00",
+      "lang": "id",
+      "snippet": "InfoSAWIT, JAKARTA – Pemerintah memperbarui tata kelola ekspor kelapa sawit melalui penerbitan Peraturan Menteri Perdagangan (Permendag) Nomor 37 Tahun 2026.",
+      "summary": "Kementerian Perdagangan menerbitkan Permendag Nomor 37 Tahun 2026 yang mewajibkan penggunaan portal NADI untuk ekspor kelapa sawit mulai tahun 2027. Kebijakan baru ini bertujuan memperbarui serta memperbaiki tata kelola ekspor komoditas sawit nasional agar berjalan lebih tertib.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "ips petakan 10 tantangan industri sawit indonesia pada 2027 perusahaan diminta perkuat kesiapan",
+      "title": "IPS Petakan 10 Tantangan Industri Sawit Indonesia pada 2027, Perusahaan Diminta Perkuat Kesiapan",
+      "url": "https://www.infosawit.com/2026/12/22/ips-petakan-10-tantangan-industri-sawit-indonesia-pada-2027-perusahaan-diminta-perkuat-kesiapan/",
+      "source": "InfoSAWIT",
+      "country": "Indonesia",
+      "category": "Indonesia",
+      "impact": "Neutral",
+      "published_at": "2026-12-22T00:40:32+00:00",
+      "lang": "id",
+      "snippet": "InfoSAWIT, JAKARTA – Industri kelapa sawit Indonesia diperkirakan menghadapi tantangan yang semakin kompleks pada 2027.",
+      "summary": "Institute for Palm Oil Studies memetakan sepuluh tantangan kompleks yang akan dihadapi industri kelapa sawit Indonesia pada tahun 2027. Seluruh perusahaan sawit diminta memperkuat kesiapan mereka agar mampu menghadapi berbagai tantangan tersebut dengan baik.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "indonesia alokasikan 16 8 juta kiloliter biodiesel sawit pada 2027 berpotensi bertambah",
+      "title": "Indonesia Alokasikan 16,8 Juta kiloliter Biodiesel Sawit pada 2027, Berpotensi Bertambah",
+      "url": "https://www.infosawit.com/2026/12/22/indonesia-alokasikan-168-juta-kiloliter-biodiesel-sawit-pada-2027-berpotensi-bertambah/",
+      "source": "InfoSAWIT",
+      "country": "Indonesia",
+      "category": "Policy",
+      "impact": "Neutral",
+      "published_at": "2026-12-22T00:20:30+00:00",
+      "lang": "id",
+      "snippet": "InfoSAWIT, JAKARTA – Pemerintah Indonesia merencanakan alokasi biodiesel berbasis minyak sawit sebesar 16,8 juta kiloliter untuk 2027.",
+      "summary": "Pemerintah Indonesia merencanakan alokasi biodiesel berbahan baku minyak sawit sebesar 16,8 juta kiloliter untuk tahun 2027 dengan potensi penambahan jumlah. Kebijakan ini penting untuk menjaga penyerapan pasokan sawit di dalam negeri serta memperkuat ketahanan energi nasional.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "plantation stocks could rise higher palm oil prices 2027 but regulatory risks loom",
+      "title": "Plantation stocks could rise on higher palm oil prices in 2027, but regulatory risks loom",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcmYzZndTbVBIV1F5TGVBdXE5YlBOUC00U0ZWNHRKWFZOMWlWX2lCUE9YQ1ZDS3pyNmY2bzBXNmZUdm9yOWItZVNpWENBcmFNTTloRXRWbnMyeXRlZHZoMW56N19PQ3dnaTBqTURTNzVHRDZLZzlqcHpnWklVYnZZSkdrNV9MWV9FcHlGV0R5ank0VXkxSkZZU3IyYWZkRUFqYzJOODU3RVNiRzYyWk1pMjZtZk1VODlOVHE5Vi1BQkFIZ3FVbDI3SF83QnNmcTRXak5VbUdJRndxUGMwX3E0QzF3?oc=5",
+      "source": "The Business Times",
+      "country": "Malaysia",
+      "category": "Plantation",
+      "impact": "Positive",
+      "published_at": "2026-12-21T23:00:00+00:00",
+      "lang": "en",
+      "snippet": "Plantation stocks could rise on higher palm oil prices in 2027, but regulatory risks loom The Business Times",
+      "summary": "Saham sektor perkebunan berpotensi mengalami kenaikan didorong oleh tingginya harga minyak sawit pada tahun 2027, meskipun risiko regulasi tetap ada. Perkembangan ini penting dipantau karena menyangkut dinamika pasar dan regulasi industri sawit.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
     {
       "id": "peremajaan sawit di riau tembus 55 000 hektare pendanaan capai rp1 triliun bisnis com",
       "title": "Peremajaan Sawit di Riau Tembus 55.000 Hektare, Pendanaan Capai Rp1 Triliun - Bisnis.com",
@@ -1228,8 +1303,9 @@
       "published_at": "2026-12-21T19:35:08+00:00",
       "lang": "id",
       "snippet": "Peremajaan Sawit di Riau Tembus 55.000 Hektare, Pendanaan Capai Rp1 Triliun Bisnis.com",
-      "summary": "Peremajaan Sawit di Riau Tembus 55.000 Hektare, Pendanaan Capai Rp1 Triliun Bisnis.com",
-      "summary_type": "extract"
+      "summary": "Program peremajaan sawit di Provinsi Riau telah berhasil mencakup lahan seluas 55.000 hektare dengan total pendanaan mencapai Rp1 triliun. Capaian ini sangat penting untuk meningkatkan produktivitas kebun pekebun melalui penggantian tanaman tua.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
     },
     {
       "id": "smart dukung perempuan petani sawit melalui program sawit terampil dan psr haisawit",
@@ -1239,11 +1315,12 @@
       "country": "Indonesia",
       "category": "Plantation",
       "impact": "Neutral",
-      "published_at": "2026-12-21T13:55:52+00:00",
+      "published_at": "2026-12-21T13:55:35+00:00",
       "lang": "id",
       "snippet": "SMART Dukung Perempuan Petani Sawit melalui Program Sawit Terampil dan PSR HaiSawit",
-      "summary": "SMART Dukung Perempuan Petani Sawit melalui Program Sawit Terampil dan PSR HaiSawit",
-      "summary_type": "extract"
+      "summary": "SMART memberikan dukungan kepada perempuan petani sawit melalui Program Sawit Terampil dan PSR. Langkah ini penting untuk meningkatkan peran serta dan kapasitas perempuan dalam pengelolaan perkebunan kelapa sawit yang berkelanjutan.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
     },
     {
       "id": "malaysian palm oil prices reach seven week high",
@@ -1256,8 +1333,24 @@
       "published_at": "2026-12-21T13:30:20+00:00",
       "lang": "en",
       "snippet": "Malaysian palm oil prices reach a seven-week high УкрАгроКонсалт",
-      "summary": "Malaysian palm oil prices reach a seven-week high УкрАгроКонсалт",
-      "summary_type": "extract"
+      "summary": "Harga minyak sawit Malaysia dilaporkan mencapai level tertinggi dalam tujuh minggu terakhir. Kenaikan harga ini penting karena mencerminkan dinamika pasar global yang dapat memengaruhi pendapatan industri sawit.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "pemprov sulbar minta kesadaran perusahaan sawit bayar pajak air permukaan untuk bagi hasil kabupaten haisawit",
+      "title": "Pemprov Sulbar Minta Kesadaran Perusahaan Sawit Bayar Pajak Air Permukaan untuk Bagi Hasil Kabupaten - HaiSawit",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMlRpTkFZOWswNlg5U2s5WlBSdVVweVM2TjBVWFZCdVA3NFF2SDlRQlFGYzVVS185STJnZzE4VGdyMGJpQV9FdWwzZTJVUHg1Zll4NllmNWxUOWY1T0REcG9LQVhsMWZPd3ZUdmV4azVPbEF4b1JwQzhsQVFUMkxZTUxKSXJmUFMtN21wVERSMEIwZWRDZFZQcllGRkhFMENoYWpVZ0lpZEtmeHFoaVFQbnRsYUtuYTdsb2JSQnBMWWpqUmxMR2k2bzBpdkVDYUxN?oc=5",
+      "source": "Google News · Perkebunan (Bahasa)",
+      "country": "Indonesia",
+      "category": "Policy",
+      "impact": "Neutral",
+      "published_at": "2026-12-21T13:20:23+00:00",
+      "lang": "id",
+      "snippet": "Pemprov Sulbar Minta Kesadaran Perusahaan Sawit Bayar Pajak Air Permukaan untuk Bagi Hasil Kabupaten HaiSawit",
+      "summary": "Pemerintah Provinsi Sulawesi Barat meminta kesadaran perusahaan sawit untuk membayar pajak air permukaan. Pembayaran pajak ini penting guna mendukung dana bagi hasil untuk kabupaten.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
     },
     {
       "id": "harga tbs sawit plasma riau naik rp23 52 umur 9 tahun tembus rp3 604 69 per kg agricom id",
@@ -1270,8 +1363,9 @@
       "published_at": "2026-12-21T11:52:01+00:00",
       "lang": "id",
       "snippet": "Harga TBS Sawit Plasma Riau Naik Rp23,52, Umur 9 Tahun Tembus Rp3.604,69 per Kg Agricom.id",
-      "summary": "Harga TBS Sawit Plasma Riau Naik Rp23,52, Umur 9 Tahun Tembus Rp3.604,69 per Kg Agricom.id",
-      "summary_type": "extract"
+      "summary": "Harga TBS sawit plasma di Riau mengalami kenaikan sebesar Rp23,52 untuk kelompok umur 9 tahun hingga menembus Rp3.604,69 per kg. Kenaikan harga ini penting karena berdampak langsung pada peningkatan pendapatan pekebun mitra plasma.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
     },
     {
       "id": "ekspor kedelai ukraina diprediksi anjlok ke rekor terendah pada musim 2026 2027",
@@ -1284,8 +1378,9 @@
       "published_at": "2026-12-21T11:45:32+00:00",
       "lang": "id",
       "snippet": "InfoSAWIT, KYIV – Ekspor kedelai Ukraina pada musim pemasaran 2026/2027 diperkirakan merosot hingga mencapai rekor terendah.",
-      "summary": "InfoSAWIT, KYIV – Ekspor kedelai Ukraina pada musim pemasaran 2026/2027 diperkirakan merosot hingga mencapai rekor terendah.",
-      "summary_type": "extract"
+      "summary": "Ekspor kedelai Ukraina pada musim pemasaran 2026/2027 diperkirakan merosot hingga mencapai rekor terendah. Penurunan pasokan kedelai global ini penting karena dapat memengaruhi persaingan serta dinamika harga minyak nabati di pasar internasional.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
     },
     {
       "id": "harga tbs sawit sumsel periode ii desember 2026 sebesar rp3 491 57 kg ini daftar lengkapnya",
@@ -1298,8 +1393,9 @@
       "published_at": "2026-12-21T11:37:06+00:00",
       "lang": "id",
       "snippet": "InfoSAWIT, PALEMBANG – Harga tandan buah segar (TBS) kelapa sawit produksi pekebun mitra plasma di Provinsi Sumatera Selatan (Sumsel) untuk periode II [Baca Selengkapnya] The post Harga TBS Sawit Sumsel Periode II Desember 2026 Sebesar Rp3.491,57/Kg, Ini Daftar Lengkapnya appeared first on…",
-      "summary": "InfoSAWIT, PALEMBANG – Harga tandan buah segar (TBS) kelapa sawit produksi pekebun mitra plasma di Provinsi Sumatera Selatan (Sumsel) untuk periode II [Baca Selengkapnya] The post Harga TBS Sawit Sumsel Periode II Desember 2026 Sebesar Rp3.491,57/Kg, Ini Daftar Lengkapnya appeared first on…",
-      "summary_type": "extract"
+      "summary": "Harga TBS kelapa sawit pekebun mitra plasma di Sumatera Selatan untuk periode II Desember 2026 ditetapkan sebesar Rp3.491,57 per kg. Informasi daftar lengkap harga ini penting bagi para pekebun untuk mengetahui kepastian harga jual hasil panen mereka.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
     },
     {
       "id": "high inventories limit crude palm oil price gains malaysia early 2027",
@@ -1312,22 +1408,9 @@
       "published_at": "2026-12-21T11:08:10+00:00",
       "lang": "en",
       "snippet": "High inventories to limit crude palm oil price gains in Malaysia in early 2027 УкрАгроКонсалт",
-      "summary": "High inventories to limit crude palm oil price gains in Malaysia in early 2027 УкрАгроКонсалт",
-      "summary_type": "extract"
-    },
-    {
-      "id": "petani sawit simak apkasindo ulas lima poin penting kepdirjenbun 483 2026 tentang ispo sawitsetara co",
-      "title": "Petani Sawit, Simak! APKASINDO Ulas Lima Poin Penting Kepdirjenbun 483/2026 tentang ISPO - sawitsetara.co",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxON1U0d3V4VVdCOFRmUXdjSEV6cVpIWHJoX0hJQjVKOUdlZjNsbzdjbmdSVUdwcFVBcnIwZ09mcHBCS19RUFdoa2p0OXZIN1ZnNm1TWWdnTVNQcWtOZjZ5YlhIY05rN3ZWQWJEMDA5V2d6ZVZSMFE2cDlnYWZKOVBFOVM0VnRCbGtxVmRjLWt1bDJWR3A4SWtUaFlyZFo4c0xLSlRibFNvVXM1Z3pJaHBxdHloUXRBLTc1MGVFRG11Qy1PZw?oc=5",
-      "source": "Google News · Perkebunan (Bahasa)",
-      "country": "Indonesia",
-      "category": "Policy",
-      "impact": "Neutral",
-      "published_at": "2026-12-21T08:13:38+00:00",
-      "lang": "id",
-      "snippet": "Petani Sawit, Simak! APKASINDO Ulas Lima Poin Penting Kepdirjenbun 483/2026 tentang ISPO sawitsetara.co",
-      "summary": "Petani Sawit, Simak! APKASINDO Ulas Lima Poin Penting Kepdirjenbun 483/2026 tentang ISPO sawitsetara.co",
-      "summary_type": "extract"
+      "summary": "Tingginya stok persediaan diprediksi akan membatasi kenaikan harga CPO di Malaysia pada awal tahun 2027. Kondisi ini penting untuk dicermati oleh para pekebun karena memengaruhi tren harga jual tandan buah segar di pasaran.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
     },
     {
       "id": "palm oil exports fall 34 8 october 2026 stocks rise",
@@ -1340,22 +1423,9 @@
       "published_at": "2026-12-21T07:56:08+00:00",
       "lang": "en",
       "snippet": "Palm oil product exports in October 2026 fell 34.80% to 2,556 thousand tons, CPO and PKO production was 5,297 thousand tons, and ending stocks rose to 2,503 thousand tons.",
-      "summary": "Palm oil product exports in October 2026 fell 34.80% to 2,556 thousand tons, CPO and PKO production was 5,297 thousand tons, and ending stocks rose to 2,503 thousand tons.",
-      "summary_type": "extract"
-    },
-    {
-      "id": "ekspor sawit oktober 2026 turun 34 8 stok meningkat",
-      "title": "Ekspor Sawit Oktober 2026 Turun 34,8%, Stok Meningkat",
-      "url": "https://gapki.id/news/2026/12/21/ekspor-sawit-oktober-2026-turun-stok-meningkat/",
-      "source": "GAPKI (Bahasa)",
-      "country": "Indonesia",
-      "category": "Market",
-      "impact": "Positive",
-      "published_at": "2026-12-21T07:52:40+00:00",
-      "lang": "id",
-      "snippet": "Ekspor produk sawit Oktober 2026 turun 34,80% menjadi 2.556 ribu ton, produksi CPO+PKO 5.297 ribu ton, dan stok akhir Oktober naik menjadi 2.503 ribu ton.",
-      "summary": "Ekspor produk sawit Oktober 2026 turun 34,80% menjadi 2.556 ribu ton, produksi CPO+PKO 5.297 ribu ton, dan stok akhir Oktober naik menjadi 2.503 ribu ton.",
-      "summary_type": "extract"
+      "summary": "Ekspor produk minyak sawit pada Oktober 2026 turun sebesar 34,80% menjadi 2.556 ribu ton. Sementara itu, produksi CPO dan PKO tercatat mencapai 5.297 ribu ton dan stok akhir meningkat menjadi 2.503 ribu ton. Penurunan ekspor dan kenaikan stok ini penting dipantau karena dapat berdampak langsung pada kestabilan harga sawit bagi pekebun.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
     },
     {
       "id": "palm oil prices ease malaysia 21 dec 2026",
@@ -1368,22 +1438,9 @@
       "published_at": "2026-12-21T07:45:49+00:00",
       "lang": "en",
       "snippet": "Palm Oil Prices Ease in Malaysia, 21 Dec 2026 CMB News",
-      "summary": "Palm Oil Prices Ease in Malaysia, 21 Dec 2026 CMB News",
-      "summary_type": "extract"
-    },
-    {
-      "id": "malaysia s palm oil glut puts pressure farmgate prices",
-      "title": "Malaysia’s palm oil glut puts pressure on farmgate prices",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxON3NPSzNGVEl1M29VWl9yOHB4WHFsNFNZaTd2WmdzZ2g2MWhIV1c2VjI4RTdhZkFzUFF3VjN6LU9PT01HNWNFZUJMcDdoci1Dc1Nsem5nZUpDbFdkWnkwZ0tHWHktVmZDMVFXZjA5cW5ORWt5emxaSks1SUpEZ2NRZ3JJeFRTcmR6eDljUzY5cko4UUR1dWxaZVNIR3ZtZw?oc=5",
-      "source": "Traders Union",
-      "country": "Malaysia",
-      "category": "Market",
-      "impact": "Neutral",
-      "published_at": "2026-12-21T07:25:42+00:00",
-      "lang": "en",
-      "snippet": "Malaysia’s palm oil glut puts pressure on farmgate prices Traders Union",
-      "summary": "Malaysia’s palm oil glut puts pressure on farmgate prices Traders Union",
-      "summary_type": "extract"
+      "summary": "Harga minyak sawit di Malaysia dilaporkan mengalami pelemahan pada 21 Desember 2026. Informasi ini penting bagi pekebun untuk mengetahui pergerakan harga pasar terkini.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
     },
     {
       "id": "mpoc sees palm oil prices rm4 350 rm4 650 january 2027 production declines",
@@ -1396,22 +1453,9 @@
       "published_at": "2026-12-21T07:21:43+00:00",
       "lang": "en",
       "snippet": "MPOC Sees Palm Oil Prices At RM4,350-RM4,650 In January 2027 As Production Declines BusinessToday Malaysia",
-      "summary": "MPOC Sees Palm Oil Prices At RM4,350-RM4,650 In January 2027 As Production Declines BusinessToday Malaysia",
-      "summary_type": "extract"
-    },
-    {
-      "id": "cpo bebas tarif 0 ekspor sawit indonesia ke amerika serikat dapat kepastian",
-      "title": "CPO Bebas Tarif 0%: Ekspor Sawit Indonesia ke Amerika Serikat Dapat Kepastian",
-      "url": "https://gapki.id/news/2026/12/21/cpo-bebas-tarif-0-persen-ekspor-sawit-amerika-serikat/",
-      "source": "GAPKI (Bahasa)",
-      "country": "Indonesia",
-      "category": "Market",
-      "impact": "Neutral",
-      "published_at": "2026-12-21T07:00:00+00:00",
-      "lang": "id",
-      "snippet": "Indonesia dan AS menandatangani protokol amendemen perjanjian dagang. CPO masuk 1.819 komoditas bertarif 0%, memberi kepastian bagi eksportir sawit Indonesia.",
-      "summary": "Indonesia dan AS menandatangani protokol amendemen perjanjian dagang. CPO masuk 1.819 komoditas bertarif 0%, memberi kepastian bagi eksportir sawit Indonesia.",
-      "summary_type": "extract"
+      "summary": "MPOC memperkirakan harga CPO berada di kisaran RM4.350 hingga RM4.650 pada Januari 2027 seiring dengan menurunnya produksi. Proyeksi ini penting bagi pekebun untuk memperkirakan potensi pendapatan di tengah tren penurunan jumlah produksi sawit.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
     },
     {
       "id": "cpo prices trade between rm4 350 rm4 650 january mpoc",
@@ -1424,8 +1468,9 @@
       "published_at": "2026-12-21T06:56:28+00:00",
       "lang": "en",
       "snippet": "CPO prices to trade between RM4,350 and RM4,650 in January: MPOC NST Online",
-      "summary": "CPO prices to trade between RM4,350 and RM4,650 in January: MPOC NST Online",
-      "summary_type": "extract"
+      "summary": "MPOC memperkirakan harga CPO akan berada pada kisaran RM4.350 hingga RM4.650 selama bulan Januari. Informasi ini penting diketahui pekebun sebagai acuan dalam memantau dinamika harga di pasar sawit.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
     },
     {
       "id": "malaysia s palm oil glut squeezes growers mills cut buying bloomberg com",
@@ -1438,43 +1483,16 @@
       "published_at": "2026-12-21T06:00:00+00:00",
       "lang": "en",
       "snippet": "Malaysia’s Palm Oil Glut Squeezes Growers as Mills Cut Buying Bloomberg.com",
-      "summary": "Malaysia’s Palm Oil Glut Squeezes Growers as Mills Cut Buying Bloomberg.com",
-      "summary_type": "extract"
-    },
-    {
-      "id": "high palm oil stocks cap cpo price gains january says mpoc",
-      "title": "High palm oil stocks to cap CPO price gains in January, says MPOC",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9EMDVQclhWVlZnSVR0WDJkUkxVR08tSENoVko5OVNhZXJqcUFTWHZ6bHc2M29hdzdzYWxFY0czOHNYWlIyLW0zWXdkcXVmY2tq?oc=5",
-      "source": "The Edge Malaysia",
-      "country": "Malaysia",
-      "category": "Market",
-      "impact": "Positive",
-      "published_at": "2026-12-21T05:59:30+00:00",
-      "lang": "en",
-      "snippet": "High palm oil stocks to cap CPO price gains in January, says MPOC The Edge Malaysia",
-      "summary": "High palm oil stocks to cap CPO price gains in January, says MPOC The Edge Malaysia",
-      "summary_type": "extract"
-    },
-    {
-      "id": "harga cpo rotterdam tembus rp28 187 per kg indonesia masih di bawah malaysia sawitsetara co",
-      "title": "Harga CPO Rotterdam Tembus Rp28.187 per Kg, Indonesia Masih di Bawah Malaysia - sawitsetara.co",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVjRUWXhURmF6dGFIT19TLTVlZkVld1M2alhwZC1DZnBBZklUUzZKUGo4dTFSYVZ0VlA3Y2F4dG9BUnluaU1BMUF0QWR4R2VobWRncG5iWGZoQ3NpaTFUR0dNV1pMcW05S0JCbXBjOVNON09aZVVWaEFhVWNlS053TWNySWJYZVdzQ0FOWERNUVZzazBfZkxWTE9BSm9sRXlxOEpqaTVNZWVuaHJVUzdlUlU5M28?oc=5",
-      "source": "Google News · Bahasa",
-      "country": "Indonesia",
-      "category": "Market",
-      "impact": "Neutral",
-      "published_at": "2026-12-21T05:38:24+00:00",
-      "lang": "id",
-      "snippet": "Harga CPO Rotterdam Tembus Rp28.187 per Kg, Indonesia Masih di Bawah Malaysia sawitsetara.co",
-      "summary": "Harga CPO Rotterdam Tembus Rp28.187 per Kg, Indonesia Masih di Bawah Malaysia sawitsetara.co",
-      "summary_type": "extract"
+      "summary": "Kelebihan pasokan minyak sawit di Malaysia memberikan tekanan bagi para petani karena pabrik-pabrik mengurangi pembelian. Situasi ini sangat penting karena berdampak langsung pada kesulitan pekebun dalam memasarkan hasil panen mereka.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
     }
   ],
   "health": {
     "feed_error_count": 0,
     "tbs_error_count": 0,
     "cpo_error_count": 0,
-    "summary_error_count": 3,
+    "summary_error_count": 2,
     "sources_total": 15,
     "sources_failed": 0,
     "rejected_price_count": 1,
@@ -1482,7 +1500,8 @@
       "feeds": "ok",
       "tbs": "ok",
       "cpo": "ok",
-      "master": "HTTP 503"
+      "master": "ok",
+      "summaries": "ok"
     }
   }
 }
