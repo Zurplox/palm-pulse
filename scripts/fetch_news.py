@@ -370,18 +370,32 @@ def parse_id_number(raw: str) -> float | None:
 def parse_tbs_period(text: str) -> tuple[str, str] | None:
     text = re.sub(r"\s+", " ", text)
     patterns = [
-        r"(\d{1,2})\s*[-–]\s*(\d{1,2})\s+([A-Za-z]+)\s+(20\d{2})",
-        r"(\d{1,2})\s+([A-Za-z]+)\s*[-–]\s*(\d{1,2})\s+([A-Za-z]+)\s+(20\d{2})",
+        # Cross-year with both years explicit (must run before shorter patterns
+        # so the trailing digits of the first year cannot be read as a day).
+        r"\b(\d{1,2})\s+([A-Za-z]+)\s+(20\d{2})\s*[-–—]\s*(\d{1,2})\s+([A-Za-z]+)\s+(20\d{2})\b",
+        # Cross-month range with one year (may still cross Dec -> Jan).
+        r"\b(\d{1,2})\s+([A-Za-z]+)\s*[-–—]\s*(\d{1,2})\s+([A-Za-z]+)\s+(20\d{2})\b",
+        # Same-month range.
+        r"\b(\d{1,2})\s*[-–—]\s*(\d{1,2})\s+([A-Za-z]+)\s+(20\d{2})\b",
     ]
     for index, pattern in enumerate(patterns):
         match = re.search(pattern, text, re.I)
         if not match: continue
         try:
             if index == 0:
+                d1, m1, y1 = int(match[1]), MONTHS_ID[match[2].lower()], int(match[3])
+                d2, m2, y2 = int(match[4]), MONTHS_ID[match[5].lower()], int(match[6])
+                start, end = date(y1, m1, d1), date(y2, m2, d2)
+            elif index == 1:
+                d1, m1 = int(match[1]), MONTHS_ID[match[2].lower()]
+                d2, m2, year = int(match[3]), MONTHS_ID[match[4].lower()], int(match[5])
+                start_year = year - 1 if m1 > m2 else year
+                start, end = date(start_year, m1, d1), date(year, m2, d2)
+            else:
                 d1, d2, month, year = int(match[1]), int(match[2]), MONTHS_ID[match[3].lower()], int(match[4])
-                return date(year, month, d1).isoformat(), date(year, month, d2).isoformat()
-            d1, m1, d2, m2, year = int(match[1]), MONTHS_ID[match[2].lower()], int(match[3]), MONTHS_ID[match[4].lower()], int(match[5])
-            return date(year, m1, d1).isoformat(), date(year, m2, d2).isoformat()
+                start, end = date(year, month, d1), date(year, month, d2)
+            if start <= end:
+                return start.isoformat(), end.isoformat()
         except (KeyError, ValueError): pass
     return None
 

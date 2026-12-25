@@ -45,6 +45,22 @@ class PeriodParsing(unittest.TestCase):
             ("2026-06-29", "2026-07-05"),
         )
 
+    def test_cross_year_range_with_both_years(self):
+        self.assertEqual(
+            fn.parse_tbs_period("Harga TBS Sawit Mitra Swadaya Riau Periode 23 Desember 2026–12 Januari 2027"),
+            ("2026-12-23", "2027-01-12"),
+        )
+        self.assertEqual(
+            fn.parse_tbs_period("Harga TBS Sawit Plasma Riau Periode 23 Desember 2026- 12 Januari 2027 Naik Rp179,08"),
+            ("2026-12-23", "2027-01-12"),
+        )
+
+    def test_cross_year_range_with_end_year_only(self):
+        self.assertEqual(
+            fn.parse_tbs_period("periode 23 Desember - 12 Januari 2027"),
+            ("2026-12-23", "2027-01-12"),
+        )
+
     def test_no_period_returns_none(self):
         self.assertIsNone(fn.parse_tbs_period("Harga TBS naik pekan ini"))
 
