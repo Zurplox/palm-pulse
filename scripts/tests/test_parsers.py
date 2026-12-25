@@ -64,6 +64,24 @@ class PeriodParsing(unittest.TestCase):
     def test_no_period_returns_none(self):
         self.assertIsNone(fn.parse_tbs_period("Harga TBS naik pekan ini"))
 
+    def test_extended_separators_and_short_months(self):
+        self.assertEqual(
+            fn.parse_tbs_period("periode 23 Desember 2026 hingga 12 Januari 2027"),
+            ("2026-12-23", "2027-01-12"),
+        )
+        self.assertEqual(
+            fn.parse_tbs_period("periode 23 Des s.d. 12 Jan 2027"),
+            ("2026-12-23", "2027-01-12"),
+        )
+        self.assertEqual(
+            fn.parse_tbs_period("periode 18 Des s/d 24 Des 2026"),
+            ("2026-12-18", "2026-12-24"),
+        )
+        self.assertEqual(
+            fn.parse_tbs_period("periode 1 sampai dengan 7 Agu 2026"),
+            ("2026-08-01", "2026-08-07"),
+        )
+
 
 class PriceBand(unittest.TestCase):
     def test_price_band_is_configurable(self):
@@ -91,6 +109,72 @@ class PriceBand(unittest.TestCase):
         self.assertAlmostEqual(item["age_prices_rp_per_kg"]["5"], 3639.59)
         self.assertAlmostEqual(item["age_prices_rp_per_kg"]["9"], 3930.55)
         self.assertAlmostEqual(item["change_rp_per_kg"], 39.58)
+
+    def test_targeted_jadi_and_skips_non_price_sebesar(self):
+        title = "Harga TBS Sawit Plasma Riau Periode 23-29 Desember 2026 Naik Rp179,08 per Kg, Umur 9 Tahun Jadi Rp3.783,77 per Kg"
+        body = "Kenaikan sebesar 5% terjadi pada umur 9 tahun sebesar 4,97 persen dan akhirnya menjadi Rp3.783,77 per kg."
+        item = fn.parse_tbs_candidate(
+            title,
+            body,
+            "https://www.infosawit.com/2026/12/22/plasma-riau/",
+            "InfoSAWIT",
+            datetime(2026, 12, 22, tzinfo=timezone.utc),
+        )
+        self.assertIsNotNone(item)
+        self.assertEqual(item["scheme"], "Plasma")
+        self.assertAlmostEqual(item["price_rp_per_kg"], 3783.77)
+        self.assertAlmostEqual(item["change_rp_per_kg"], 179.08)
+
+    def test_rejects_homepage_and_non_riau_or_cpo_titles(self):
+        ts = datetime(2026, 12, 24, tzinfo=timezone.utc)
+        # Homepage soft-redirect URL must be rejected.
+        self.assertIsNone(fn.parse_tbs_candidate(
+            "Harga TBS Sawit Swadaya Riau 23 Desember 2026–12 Januari 2027",
+            "umur 9 tahun Rp3.688,92",
+            "https://www.infosawit.com/",
+            "InfoSAWIT",
+            ts,
+        ))
+        # Non-Riau / greeting / CPO auction headlines must be rejected.
+        for bad_title in (
+            "Natal 2026, InfoSAWIT Berharap Industri Sawit Semakin Kuat",
+            "Harga TBS Sawit Sumbar Periode IV Desember 2026",
+            "Harga CPO KPBN Inacom Naik Rp150 di Riau pada Rabu",
+        ):
+            self.assertIsNone(fn.parse_tbs_candidate(
+                bad_title,
+                "Harga TBS Sawit Swadaya Riau 23 Desember 2026–12 Januari 2027 umur 9 tahun Rp3.688,92",
+                "https://www.infosawit.com/2026/12/24/contoh/",
+                "InfoSAWIT",
+                ts,
+            ))
+
+    def test_title_scheme_wins_over_related_body_mentions(self):
+        item = fn.parse_tbs_candidate(
+            "Harga TBS Sawit Plasma Riau Periode 23-29 Desember 2026",
+            "Umur 9 tahun jadi Rp3.783,77 per kg. Lihat juga harga swadaya Riau Rp3.688,92.",
+            "https://www.infosawit.com/2026/12/22/plasma/",
+            "InfoSAWIT",
+            datetime(2026, 12, 22, tzinfo=timezone.utc),
+        )
+        self.assertIsNotNone(item)
+        self.assertEqual(item["scheme"], "Plasma")
+
+    def test_extract_article_body_strips_related_posts(self):
+        html = """
+        <html><body>
+          <script type="application/ld+json">{"articleBody":"swadaya Rp3.688,92"}</script>
+          <div class="entry-content entry-content-single">
+            <p>Harga TBS plasma Riau umur 9 tahun Rp3.783,77 per kg.</p>
+            <div class="majalahpro-core-related-post">Harga TBS swadaya Riau Rp3.688,92</div>
+          </div>
+        </body></html>
+        """
+        soup = fn.BeautifulSoup(html, "html.parser")
+        body = fn._extract_article_body(soup)
+        self.assertIn("3.783,77", body)
+        self.assertNotIn("swadaya", body.lower())
+        self.assertNotIn("3.688,92", body)
 
 
 class CpoHistory(unittest.TestCase):
@@ -195,6 +279,12 @@ class TextHelpers(unittest.TestCase):
             "harga-tbs-sawit-plasma-riau-22-28-juli-2026",
         )
 
+    def test_slug_normalizes_unicode_en_dash(self):
+        self.assertEqual(
+            fn.infosawit_slug("Harga TBS Sawit Mitra Swadaya Riau 23 Desember 2026–12 Januari 2027"),
+            "harga-tbs-sawit-mitra-swadaya-riau-23-desember-2026-12-januari-2027",
+        )
+
 
 class UrlDiscovery(unittest.TestCase):
     def test_candidates_are_valid_absolute_urls(self):
@@ -213,7 +303,7 @@ class UrlDiscovery(unittest.TestCase):
             datetime(2026, 7, 21, tzinfo=timezone.utc),
             "https://www.infosawit.com/2026/07/21/asli/?utm_source=x",
         )
-        self.assertEqual(candidates[0], "https://www.infosawit.com/2026/07/21/asli/")
+        self.assertEqual(candidates, ["https://www.infosawit.com/2026/07/21/asli/"])
 
 
 class Batching(unittest.TestCase):

@@ -15,9 +15,9 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 SOURCES = json.loads((ROOT / "config" / "sources.json").read_text(encoding="utf-8"))
 KEY = os.getenv("GEMINI_API_KEY", "").strip()
-MODEL = os.getenv("GEMINI_MODEL", "gemini-3.8-flash").strip()
-FALLBACK_MODEL = os.getenv("GEMINI_FALLBACK_MODEL", "gemini-3.6-flash").strip()
-FALLBACK_MODEL_2 = os.getenv("GEMINI_FALLBACK_MODEL_2", "gemini-3.5-flash-lite").strip()
+MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite").strip()
+FALLBACK_MODEL = os.getenv("GEMINI_FALLBACK_MODEL", "gemini-3.8-flash").strip()
+FALLBACK_MODEL_2 = os.getenv("GEMINI_FALLBACK_MODEL_2", "gemini-3.6-flash").strip()
 # Tried in order; the first model that answers wins. Mirrors the Android app.
 MODEL_CHAIN = [m for m in dict.fromkeys([MODEL, FALLBACK_MODEL, FALLBACK_MODEL_2]) if m]
 MAX_STORIES = int(os.getenv("MAX_STORIES", "18"))
@@ -65,7 +65,20 @@ AI_BATCH_PAUSE = int(os.getenv("AI_BATCH_PAUSE", "15"))
 # contains exception text, URLs or keys.
 STAGE_STATUS: dict[str, str] = {}
 REJECTED_PRICES: list[str] = []
-MONTHS_ID = {"januari":1,"februari":2,"maret":3,"april":4,"mei":5,"juni":6,"juli":7,"agustus":8,"september":9,"oktober":10,"november":11,"desember":12}
+MONTHS_ID = {
+    "januari": 1, "jan": 1,
+    "februari": 2, "feb": 2,
+    "maret": 3, "mar": 3,
+    "april": 4, "apr": 4,
+    "mei": 5,
+    "juni": 6, "jun": 6,
+    "juli": 7, "jul": 7,
+    "agustus": 8, "agu": 8, "agt": 8,
+    "september": 9, "sep": 9, "sept": 9,
+    "oktober": 10, "okt": 10,
+    "november": 11, "nov": 11, "nop": 11,
+    "desember": 12, "des": 12,
+}
 TBS_FEEDS = [
     ("InfoSAWIT", "https://www.infosawit.com/feed/"),
     ("InfoSAWIT Riau tag", "https://www.infosawit.com/tag/harga-tbs-sawit-riau/feed/"),
@@ -369,14 +382,15 @@ def parse_id_number(raw: str) -> float | None:
 
 def parse_tbs_period(text: str) -> tuple[str, str] | None:
     text = re.sub(r"\s+", " ", text)
+    sep = r"(?:[-–—]|\bs\.d\.(?=\s)|\bsd\b|\bs/d\b|\bhingga\b|\bsampai(?:\s+dengan)?\b)"
     patterns = [
         # Cross-year with both years explicit (must run before shorter patterns
         # so the trailing digits of the first year cannot be read as a day).
-        r"\b(\d{1,2})\s+([A-Za-z]+)\s+(20\d{2})\s*[-–—]\s*(\d{1,2})\s+([A-Za-z]+)\s+(20\d{2})\b",
+        rf"\b(\d{{1,2}})\s+([A-Za-z]+)\s+(20\d{{2}})\s*{sep}\s*(\d{{1,2}})\s+([A-Za-z]+)\s+(20\d{{2}})\b",
         # Cross-month range with one year (may still cross Dec -> Jan).
-        r"\b(\d{1,2})\s+([A-Za-z]+)\s*[-–—]\s*(\d{1,2})\s+([A-Za-z]+)\s+(20\d{2})\b",
+        rf"\b(\d{{1,2}})\s+([A-Za-z]+)\s*{sep}\s*(\d{{1,2}})\s+([A-Za-z]+)\s+(20\d{{2}})\b",
         # Same-month range.
-        r"\b(\d{1,2})\s*[-–—]\s*(\d{1,2})\s+([A-Za-z]+)\s+(20\d{2})\b",
+        rf"\b(\d{{1,2}})\s*{sep}\s*(\d{{1,2}})\s+([A-Za-z]+)\s+(20\d{{2}})\b",
     ]
     for index, pattern in enumerate(patterns):
         match = re.search(pattern, text, re.I)
@@ -442,17 +456,73 @@ def fetch_article_text(url: str) -> str:
 
 def infosawit_slug(title: str) -> str:
     title = re.sub(r"\s+-\s+InfoSAWIT.*$", "", title, flags=re.I)
+    # Normalize Unicode dashes to ASCII hyphen before NFKD strips them.
+    title = re.sub(r"[–—−]", "-", title)
     title = unicodedata.normalize("NFKD", title).encode("ascii", "ignore").decode("ascii")
     title = re.sub(r"(?<=\d)[.,](?=\d)", "", title)
     title = re.sub(r"\brp\.", "rp", title, flags=re.I)
     return re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")
 
 
-def infosawit_url_candidates(title: str, published: datetime, original_url: str) -> list[str]:
-    candidates = []
-    host = urlparse(original_url).netloc.lower()
+def _is_bare_or_listing_url(url: str) -> bool:
+    """Reject homepage soft-404 redirects and tag/category listing pages."""
+    if not url:
+        return True
+    parsed = urlparse(url)
+    host = parsed.netloc.lower()
+    path = parsed.path.strip("/")
+    if not host:
+        return True
     if "infosawit.com" in host:
-        candidates.append(original_url.split("?", 1)[0])
+        if not path:
+            return True
+        if path.startswith(("tag/", "category/", "page/", "author/")):
+            return True
+    return False
+
+
+def _is_tbs_riau_title(title: str) -> bool:
+    """Gate TBS candidates strictly on the headline to prevent cross-contamination."""
+    t = clean_text(title).lower()
+    has_tbs = "tbs" in t or "tandan buah segar" in t
+    has_riau = bool(re.search(r"\b(riau|siak)\b", t))
+    if not (has_tbs and has_riau):
+        return False
+    # Reject CPO auction headlines even if they mention Riau/TBS incidentally.
+    if ("kpbn" in t or "inacom" in t) and "harga tbs" not in t:
+        return False
+    return True
+
+
+def _extract_article_body(soup: BeautifulSoup) -> str:
+    """Extract only the clean article body, stripping related posts and chrome."""
+    container = None
+    for selector in (".entry-content-single", ".entry-content", ".post-content", "article"):
+        node = soup.select_one(selector)
+        if node:
+            container = node
+            break
+    if container is None:
+        return ""
+    for bad in container.select(
+        "script, style, nav, footer, aside, noscript, iframe, "
+        ".majalahpro-core-related-post, .majalahpro-core-first-related-post, "
+        ".majalahpro-core-related-title, .majalahpro-core-rp-widget, "
+        ".gmr-social-share, .majalahpro-tag-lists, "
+        "[class*='related'], [class*='share'], [class*='comment'], [class*='rp-widget']"
+    ):
+        bad.decompose()
+    return clean_text(container.get_text(" ", strip=True))
+
+
+def infosawit_url_candidates(title: str, published: datetime, original_url: str) -> list[str]:
+    clean_orig = original_url.split("?", 1)[0]
+    host = urlparse(clean_orig).netloc.lower()
+    if "infosawit.com" in host and not _is_bare_or_listing_url(clean_orig):
+        # We already have the exact InfoSAWIT article URL — do NOT guess
+        # offset dates that soft-redirect to the homepage.
+        return [clean_orig]
+    candidates = []
     slug = infosawit_slug(title)
     local_date = published.astimezone(timezone(timedelta(hours=7))).date()
     for offset in (0, -1, 1):
@@ -505,15 +575,11 @@ def fetch_tbs_article(url: str) -> tuple[str, str]:
             soup = BeautifulSoup(raw, "html.parser")
             canonical = soup.find("link", rel="canonical")
             canonical_url = canonical.get("href") if canonical and canonical.get("href") else response.url
-            parts = []
-            for selector in ("article", "main", ".entry-content", ".post-content"):
-                node = soup.select_one(selector)
-                if node:
-                    parts.append(node.get_text(" ", strip=True))
-            for node in soup.select('script[type="application/ld+json"]'):
-                parts.append(node.get_text(" ", strip=True))
-            text = clean_text(" ".join(parts) or soup.get_text(" ", strip=True))
-            if "tbs" in text.lower() and ("riau" in text.lower() or "siak" in text.lower()):
+            # Reject soft-404 redirects to the InfoSAWIT homepage or listing pages.
+            if _is_bare_or_listing_url(response.url) or _is_bare_or_listing_url(canonical_url):
+                continue
+            text = _extract_article_body(soup)
+            if len(text) >= 120 and "tbs" in text.lower() and ("riau" in text.lower() or "siak" in text.lower()):
                 _ARTICLE_CACHE[url] = (text, canonical_url)
                 return text, canonical_url
         except Exception:
@@ -523,29 +589,52 @@ def fetch_tbs_article(url: str) -> tuple[str, str]:
 
 
 def parse_tbs_candidate(title: str, body: str, url: str, publisher: str, published: datetime) -> dict | None:
-    text = clean_text(f"{title} {body}"); lower = text.lower()
-    if "tbs" not in lower or not ("riau" in lower or "siak" in lower): return None
-    period = parse_tbs_period(text)
-    if not period: return None
+    if _is_bare_or_listing_url(url):
+        return None
+    if not _is_tbs_riau_title(title):
+        return None
+    clean_title = clean_text(title)
+    clean_body = clean_text(body)
+    title_lower = clean_title.lower()
+    text = clean_text(f"{clean_title} {clean_body}")
+    lower = text.lower()
+    # Prefer period from the headline so body links/comparisons cannot hijack it.
+    period = parse_tbs_period(clean_title) or parse_tbs_period(clean_body)
+    if not period:
+        return None
     age_prices = {}
     for age in (4, 5, 6, 9):
-        match = re.search(rf"(?:sawit\s*)?(?:umur|usia)\s*{age}\s*tahun\s*(?:[:=-]?\s*)?(?:Rp\.?\s*)?([\d.]+(?:,\d+)?)", text, re.I)
-        value = parse_id_number(match[1]) if match else None
-        if value is not None and PRICE_MIN <= value <= PRICE_MAX: age_prices[str(age)] = round(value, 2)
-        elif value is not None: REJECTED_PRICES.append(f"age {age}: {value} outside {PRICE_MIN:.0f}-{PRICE_MAX:.0f}")
-    targeted = re.search(r"(?:umur|usia)\s*9\s*tahun.{0,260}?(?:menjadi|sebesar|mencapai|dipatok|harga)\s*(?:rp\.?\s*)?([\d.]+(?:,\d+)?)", text, re.I)
-    if "9" not in age_prices and targeted:
-        value = parse_id_number(targeted[1])
-        if value is not None and PRICE_MIN <= value <= PRICE_MAX: age_prices["9"] = round(value, 2)
-    change_match = re.search(r"\b(naik|turun)\s*(?:sebesar\s*)?Rp\.?\s*([\d.]+(?:,\d+)?)", text, re.I)
+        for match in re.finditer(rf"(?:sawit\s*)?(?:umur|usia)\s*{age}\s*tahun\s*(?:[:=-]?\s*)?(?:Rp\.?\s*)?([\d.]+(?:,\d+)?)", text, re.I):
+            value = parse_id_number(match[1])
+            if value is not None and PRICE_MIN <= value <= PRICE_MAX:
+                age_prices[str(age)] = round(value, 2)
+                break
+            elif value is not None:
+                REJECTED_PRICES.append(f"age {age}: {value} outside {PRICE_MIN:.0f}-{PRICE_MAX:.0f}")
+    if "9" not in age_prices:
+        for match in re.finditer(r"(?:umur|usia)\s*9\s*tahun.{0,260}?(?:menjadi|jadi|sebesar|mencapai|dipatok|harga)\s*(?:rp\.?\s*)?([\d.]+(?:,\d+)?)", text, re.I):
+            value = parse_id_number(match[1])
+            if value is not None and PRICE_MIN <= value <= PRICE_MAX:
+                age_prices["9"] = round(value, 2)
+                break
+    change_match = re.search(r"\b(naik|turun)\s*(?:sebesar\s*)?Rp\.?\s*([\d.]+(?:,\d+)?)", clean_title, re.I) \
+        or re.search(r"\b(naik|turun)\s*(?:sebesar\s*)?Rp\.?\s*([\d.]+(?:,\d+)?)", clean_body, re.I)
     change = None
     if change_match:
         magnitude = parse_id_number(change_match[2])
-        if magnitude is not None and magnitude < 1000: change = round(magnitude if change_match[1].lower() == "naik" else -magnitude, 2)
-    if not age_prices and change is None: return None
+        if magnitude is not None and magnitude < 1000:
+            change = round(magnitude if change_match[1].lower() == "naik" else -magnitude, 2)
+    if not age_prices and change is None:
+        return None
     price = age_prices.get("9") or age_prices.get("6") or age_prices.get("5") or age_prices.get("4")
-    scheme = "Swadaya" if "swadaya" in lower else "Plasma" if "plasma" in lower else "Umum"
-    region = "Siak" if "siak" in title.lower() else "Riau"
+    # Classify scheme from headline first so related links cannot flip Plasma -> Swadaya.
+    if "plasma" in title_lower and "swadaya" not in title_lower:
+        scheme = "Plasma"
+    elif "swadaya" in title_lower and "plasma" not in title_lower:
+        scheme = "Swadaya"
+    else:
+        scheme = "Swadaya" if "swadaya" in lower else "Plasma" if "plasma" in lower else "Umum"
+    region = "Siak" if "siak" in title_lower else "Riau"
     source_text = f"{publisher} {url}".lower()
     official = ("disbun", "riau.go.id", "siak.go.id", "media center riau", "pemprov riau", "diskominfo siak")
     priority = 0 if "infosawit" in source_text else 1 if any(x in source_text for x in official) else 2
@@ -725,6 +814,17 @@ def update_history(prices: list[dict], generated_at: str) -> None:
         key = (item.get("scheme"), item.get("valid_from"), item.get("valid_to"))
         if not all(key):
             continue
+        existing_point = index.get(key)
+        # Never overwrite a published figure with a reconstructed derived figure.
+        if (
+            existing_point
+            and existing_point.get("price_source", "published") == "published"
+            and item.get("price_source", "published") == "derived"
+        ):
+            continue
+        price_val = item.get("price_rp_per_kg")
+        if price_val is None or not (PRICE_MIN <= float(price_val) <= PRICE_MAX):
+            continue
         index[key] = {
             "scheme": item.get("scheme"), "region": item.get("region"),
             "valid_from": item.get("valid_from"), "valid_to": item.get("valid_to"),
@@ -763,6 +863,8 @@ def collect_tbs_prices() -> tuple[list[dict], list[str]]:
                 title = clean_text(entry.get("title")); original_url = entry.get("link", "").strip(); content = entry.get("content") or []
                 raw = entry.get("summary") or entry.get("description") or (content[0].get("value", "") if content else "")
                 clean_title, publisher = source_from_title(title, feed_name)
+                if not _is_tbs_riau_title(clean_title):
+                    continue
                 published = parse_date(entry).astimezone(timezone.utc)
                 is_infosawit = "infosawit" in f"{publisher} {feed_name} {clean_title}".lower()
                 source_url = original_url
@@ -776,7 +878,7 @@ def collect_tbs_prices() -> tuple[list[dict], list[str]]:
                         if article_text:
                             source_url = canonical_url
                             break
-                    raw = f"{raw} {article_text}"
+                    raw = f"{raw} {article_text}" if article_text else raw
                     publisher = "InfoSAWIT"
                 item = parse_tbs_candidate(clean_title, raw, source_url, publisher, published)
                 if item: candidates.append(item)
@@ -795,14 +897,30 @@ def collect_tbs_prices() -> tuple[list[dict], list[str]]:
                 best.setdefault("age_prices_rp_per_kg", {}).setdefault(age, value)
             if best.get("price_rp_per_kg") is None and candidate.get("price_rp_per_kg") is not None:
                 best["price_rp_per_kg"] = candidate["price_rp_per_kg"]
-        previous_scheme = sorted([x for x in previous if x.get("scheme") == scheme], key=lambda x:x.get("valid_to", ""), reverse=True)
+        previous_scheme = sorted(
+            [
+                x for x in previous
+                if x.get("scheme") == scheme
+                and x.get("price_source", "published") != "derived"
+                and x.get("price_rp_per_kg") is not None
+                and PRICE_MIN <= float(x["price_rp_per_kg"]) <= PRICE_MAX
+            ],
+            key=lambda x: x.get("valid_to", ""),
+            reverse=True,
+        )
         if best.get("price_rp_per_kg") is None and best.get("change_rp_per_kg") is not None and previous_scheme:
-            old_price = previous_scheme[0].get("price_rp_per_kg")
-            if old_price is not None:
-                best["price_rp_per_kg"] = round(float(old_price) + float(best["change_rp_per_kg"]), 2)
-                # Reconstructed from last week plus the published change, not a
-                # figure InfoSAWIT actually printed. Flagged so it is auditable.
+            prev_item = previous_scheme[0]
+            try:
+                gap_days = abs((date.fromisoformat(best["valid_from"]) - date.fromisoformat(prev_item["valid_to"])).days)
+            except Exception:
+                gap_days = 999
+            derived_price = round(float(prev_item["price_rp_per_kg"]) + float(best["change_rp_per_kg"]), 2)
+            # Never chain derived onto derived, require an adjacent period, and clamp to the sanity band.
+            if gap_days <= 14 and PRICE_MIN <= derived_price <= PRICE_MAX:
+                best["price_rp_per_kg"] = derived_price
                 best["price_source"] = "derived"
+            else:
+                REJECTED_PRICES.append(f"derived {scheme}: {derived_price} (gap={gap_days}d)")
         if best.get("price_rp_per_kg") is None: continue
         best.setdefault("age_prices_rp_per_kg", {})
         best["age_prices_rp_per_kg"].setdefault("9", best["price_rp_per_kg"])

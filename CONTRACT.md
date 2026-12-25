@@ -88,7 +88,7 @@ to add information, and safe to change.
 The website's Malaysia CPO chart reads the additive `cpo_history` list from
 `data/latest.json`. Each point contains an ISO date, a positive MYR/tonne price,
 and a source label. The collector retains the latest rolling year, preferring
-Investing.com daily FCPO history and falling back to Trading Economics. The
+Trading Economics and falling back to Investing.com daily FCPO history. The
 separate `data/cpo_history.json` file is the persisted source of continuity
 between workflow runs.
 
