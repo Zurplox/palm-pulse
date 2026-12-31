@@ -1,0 +1,1532 @@
+{
+  "generated_at": "2026-12-31T02:30:59.877069+00:00",
+  "timezone": "Asia/Singapore",
+  "market_signal": "Constructive",
+  "story_count": 18,
+  "gemini_enabled": true,
+  "ai_model": "gemini-3.6-flash",
+  "master_summary": "RINGKASAN EKSEKUTIF\n- Harga CPO di pasar berjangka bergerak variatif cenderung menguat, didorong oleh proyeksi penurunan produksi di Malaysia serta prospek pasar jangka panjang yang positif.\n- Pemerintah Indonesia memperkuat kemitraan perusahaan dan pekebun, bersamaan dengan kepastian fasilitas bea masuk 0% ke Uni Eropa melalui IEU-CEPA yang mulai berlaku pada 2027.\n- Penurunan produksi sawit di Malaysia selatan sebesar 23,6% memperketat pasokan global dan memberikan dampak positif pada tren harga TBS di tingkat petani.\nINDONESIA\n- Produk minyak sawit Indonesia dipastikan masuk ke pasar Uni Eropa dengan fasilitas bea masuk 0% mulai 1 Januari 2027 lewat perjanjian IEU-CEPA.\n- Kementan terus mendorong penguatan kemitraan antara perusahaan perkebunan dan pekebun untuk meningkatkan produktivitas serta memperkuat industri hulu sawit.\n- Koperasi petani sawit di Kampar, Riau, sukses mengakses program sarana dan prasarana BPDP senilai Rp3,01 miliar berkat pendampingan APKASINDO.\n- Harga TBS petani plasma di Sumatera Utara mengalami kenaikan di seluruh kelompok umur tanaman, sementara GAPKI Kalbar menyiapkan strategi menghadapi target produksi 8,4 juta ton.\nMALAYSIA\n- Produksi kelapa sawit di wilayah selatan Malaysia mengalami penurunan signifikan sebesar 23,6%, yang memperketat kondisi pasokan minyak sawit.\n- Pelaku industri perkebunan seperti Kim Loong diproyeksikan meraih keuntungan dari kondisi pasokan CPO yang lebih ketat hingga tahun 2027.\n- Industri sawit Malaysia terus mempercepat program replanting sebagai bagian dari strategi peremajaan kebun dan pengembangan bisnis baru.\nPENGGERAK HARGA DAN PASAR\n- Harga CPO di Bursa Malaysia bergerak menguat sekitar 0,34% ditopang oleh proyeksi penurunan produksi dan ekspektasi menyusutnya stok minyak sawit.\n- Penguatan harga sawit tetap bertahan meski sempat dibayangi aksi ambil untung (profit-taking) oleh pelaku pasar dan fluktuasi harga minyak mentah dunia.\n- Pasar global merespons positif perkiraan pasokan yang lebih ketat di rantai pasok kelapa sawit menjelang tahun 2027.\nDAMPAK BAGI PEKEBUN\n- Kenaikan harga TBS di wilayah Sumatera Utara memberikan dampak positif langsung terhadap tingkat pendapatan pekebun plasma.\n- Bantuan dana sarana dan prasarana dari BPDP serta kemitraan dengan perusahaan membuka peluang besar bagi pekebun untuk meningkatkan produktivitas lahan.\n- Prospek pasokan global yang ketat dan bebas bea masuk ke Uni Eropa pada 2027 menjadi sinyal positif bagi kepastian harga TBS jangka panjang.\nPANTAUAN\n- Laporan resmi stok dan data produksi bulanan dari MPOB untuk memantau pergerakan harga FCPO selanjutnya.\n- Realisasi penyerapan dana bantuan sarpras BPDP serta pelaksanaan program replanting bagi pekebun swadaya dan plasma.\n- Langkah persiapan teknis petani dan pelaku industri dalam memenuhi standar ISPO, RSPO, dan aturan EUDR menjelang pemberlakuan IEU-CEPA 2027.",
+  "master_summary_type": "ai",
+  "ai_summary_count": 18,
+  "tbs_prices": [
+    {
+      "region": "Riau",
+      "reference_for": "Siak",
+      "scheme": "Plasma",
+      "palm_age_years": 9,
+      "price_rp_per_kg": 3783.77,
+      "age_prices_rp_per_kg": {
+        "4": 3305.34,
+        "5": 3503.48,
+        "6": 3656.35,
+        "9": 3783.77
+      },
+      "change_rp_per_kg": 179.08,
+      "valid_from": "2026-12-23",
+      "valid_to": "2027-01-12",
+      "published_at": "2026-12-22T08:56:36+00:00",
+      "source_name": "InfoSAWIT",
+      "source_url": "https://www.infosawit.com/2026/12/22/harga-tbs-sawit-plasma-riau-periode-23-29-desember-2026-naik-rp17908-per-kg-umur-9-tahun-jadi-rp3-78377-per-kg/",
+      "cross_checked_sources": 1,
+      "confidence": "infosawit",
+      "data_quality": "full_age_table",
+      "price_source": "published",
+      "status": "current_period",
+      "trend": "up",
+      "change_percent": 4.97
+    },
+    {
+      "region": "Riau",
+      "reference_for": "Siak",
+      "scheme": "Swadaya",
+      "palm_age_years": 9,
+      "price_rp_per_kg": 3688.92,
+      "age_prices_rp_per_kg": {
+        "9": 3688.92
+      },
+      "change_rp_per_kg": 102.49,
+      "valid_from": "2026-12-23",
+      "valid_to": "2027-01-12",
+      "published_at": "2026-12-23T00:57:49+00:00",
+      "source_name": "InfoSAWIT",
+      "source_url": "https://www.infosawit.com/2026/12/23/harga-tbs-sawit-mitra-swadaya-riau-periode-23-desember-2026-12-januari-2027-naik-rp10249-per-kg-umur-9-tahun-jadi-rp368892-per-kg/",
+      "cross_checked_sources": 1,
+      "confidence": "infosawit",
+      "data_quality": "benchmark_only",
+      "price_source": "published",
+      "status": "current_period",
+      "trend": "up",
+      "change_percent": 2.86
+    },
+    {
+      "region": "Riau",
+      "reference_for": "Siak",
+      "scheme": "Umum",
+      "palm_age_years": 9,
+      "price_rp_per_kg": 2697.55,
+      "age_prices_rp_per_kg": {
+        "4": 2199.57,
+        "5": 2408.14,
+        "6": 2466.61,
+        "9": 2697.55
+      },
+      "change_rp_per_kg": null,
+      "valid_from": "2022-11-30",
+      "valid_to": "2022-12-06",
+      "published_at": "2022-11-29T08:00:00+00:00",
+      "source_name": "InfoSAWIT",
+      "source_url": "https://sumatera.infosawit.com/2022/11/29/ini-harga-tbs-provinsi-riau-periode-30-november-6-desember-2022/",
+      "cross_checked_sources": 1,
+      "confidence": "infosawit",
+      "data_quality": "full_age_table",
+      "price_source": "published",
+      "status": "latest_available",
+      "trend": "flat"
+    }
+  ],
+  "tbs_price_updated_at": "2026-12-31T02:30:59.877069+00:00",
+  "cpo_history": [
+    {
+      "date": "2026-01-02",
+      "price": 3991,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-01-05",
+      "price": 3990,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-01-06",
+      "price": 4033,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-01-07",
+      "price": 4043,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-01-08",
+      "price": 4036,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-01-12",
+      "price": 4064,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-01-13",
+      "price": 4040,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-01-14",
+      "price": 3980,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-01-15",
+      "price": 4072,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-01-19",
+      "price": 4094,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-01-20",
+      "price": 4154,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-01-21",
+      "price": 4197,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-01-22",
+      "price": 4175,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-01-26",
+      "price": 4260,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-01-27",
+      "price": 4272,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-01-28",
+      "price": 4317,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-01-29",
+      "price": 4229,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-02-03",
+      "price": 4225,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-02-04",
+      "price": 4206,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-02-05",
+      "price": 4154,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-02-09",
+      "price": 4095,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-02-10",
+      "price": 4061,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-02-11",
+      "price": 4037,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-02-12",
+      "price": 4050,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-02-16",
+      "price": 4016,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-02-19",
+      "price": 4092,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-02-23",
+      "price": 4053,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-02-24",
+      "price": 4053,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-02-25",
+      "price": 4005,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-02-26",
+      "price": 4042,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-03-02",
+      "price": 4186,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-03-03",
+      "price": 4179,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-03-04",
+      "price": 4207,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-03-05",
+      "price": 4367,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-03-09",
+      "price": 4428,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-03-10",
+      "price": 4499,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-03-11",
+      "price": 4541,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-03-12",
+      "price": 4572,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-03-16",
+      "price": 4581,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-03-17",
+      "price": 4528,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-03-18",
+      "price": 4611,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-03-24",
+      "price": 4496,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-03-25",
+      "price": 4583,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-03-26",
+      "price": 4631,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-03-30",
+      "price": 4828,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-03-31",
+      "price": 4769,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-04-01",
+      "price": 4791,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-04-02",
+      "price": 4839,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-04-06",
+      "price": 4765,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-04-07",
+      "price": 4586,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-04-08",
+      "price": 4643,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-04-09",
+      "price": 4538,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-04-13",
+      "price": 4466,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-04-14",
+      "price": 4472,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-04-15",
+      "price": 4495,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-04-16",
+      "price": 4450,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-04-20",
+      "price": 4559,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-04-21",
+      "price": 4628,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-04-22",
+      "price": 4579,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-04-23",
+      "price": 4597,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-04-27",
+      "price": 4536,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-04-28",
+      "price": 4578,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-04-29",
+      "price": 4570,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-05-04",
+      "price": 4710,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-05-05",
+      "price": 4579,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-05-06",
+      "price": 4541,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-05-07",
+      "price": 4505,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-05-11",
+      "price": 4481,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-05-12",
+      "price": 4438,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-05-13",
+      "price": 4393,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-05-14",
+      "price": 4420,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-05-18",
+      "price": 4585,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-05-19",
+      "price": 4583,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-05-20",
+      "price": 4458,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-05-21",
+      "price": 4486,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-05-25",
+      "price": 4496,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-05-28",
+      "price": 4535,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-06-03",
+      "price": 4601,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-06-04",
+      "price": 4554,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-06-08",
+      "price": 4528,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-06-09",
+      "price": 4538,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-06-10",
+      "price": 4551,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-06-11",
+      "price": 4475,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-06-15",
+      "price": 4574,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-06-18",
+      "price": 4646,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-06-22",
+      "price": 4658,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-06-23",
+      "price": 4633,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-06-24",
+      "price": 4557,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-06-25",
+      "price": 4568,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-06-29",
+      "price": 4546,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-06-30",
+      "price": 4557,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-07-01",
+      "price": 4506,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-07-02",
+      "price": 4480,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-07-06",
+      "price": 4547,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-07-07",
+      "price": 4609,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-07-08",
+      "price": 4594,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-07-09",
+      "price": 4513,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-07-13",
+      "price": 4573,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-07-14",
+      "price": 4569,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-07-15",
+      "price": 4606,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-07-16",
+      "price": 4597,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-07-20",
+      "price": 4610,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-07-21",
+      "price": 4622,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-07-22",
+      "price": 4710,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-07-23",
+      "price": 4722,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-07-27",
+      "price": 4642,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-07-28",
+      "price": 4664,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-07-29",
+      "price": 4683,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-07-30",
+      "price": 4643,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-08-03",
+      "price": 4696,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-08-04",
+      "price": 4702,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-08-05",
+      "price": 4686,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-08-06",
+      "price": 4677,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-08-10",
+      "price": 4748,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-08-11",
+      "price": 4697,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-08-12",
+      "price": 4724,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-08-13",
+      "price": 4710,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-08-17",
+      "price": 4860,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-08-18",
+      "price": 4893,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-08-19",
+      "price": 4961,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-08-20",
+      "price": 5018,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-08-24",
+      "price": 4946,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-08-26",
+      "price": 4816,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-08-27",
+      "price": 4894,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-09-01",
+      "price": 4958,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-09-02",
+      "price": 4904,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-09-03",
+      "price": 4929,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-09-07",
+      "price": 4976,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-09-08",
+      "price": 4966,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-09-09",
+      "price": 4885,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-09-10",
+      "price": 4814,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-09-14",
+      "price": 4884,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-09-17",
+      "price": 4898,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-09-21",
+      "price": 4810,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-09-22",
+      "price": 4768,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-09-23",
+      "price": 4772,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-09-24",
+      "price": 4672,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-09-28",
+      "price": 4624,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-09-29",
+      "price": 4610,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-09-30",
+      "price": 4554,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-10-01",
+      "price": 4535,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-10-05",
+      "price": 4560,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-10-06",
+      "price": 4524,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-10-07",
+      "price": 4661.0,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-10-08",
+      "price": 4592.0,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-10-12",
+      "price": 4682.0,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-10-13",
+      "price": 4700.0,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-10-14",
+      "price": 4619.0,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-10-15",
+      "price": 4769.0,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-10-19",
+      "price": 4797.0,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-10-20",
+      "price": 4767.0,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-10-21",
+      "price": 4792.0,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-10-22",
+      "price": 4818.0,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-10-26",
+      "price": 4701.0,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-10-27",
+      "price": 4701.0,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-10-28",
+      "price": 4685.0,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-10-29",
+      "price": 4616.0,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-10-30",
+      "price": 4681.0,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-11-02",
+      "price": 4649.0,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-11-03",
+      "price": 4551.0,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-11-04",
+      "price": 4496.0,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-11-05",
+      "price": 4377.0,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-11-06",
+      "price": 4258.0,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-11-10",
+      "price": 4256.0,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-11-11",
+      "price": 4410.0,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-11-12",
+      "price": 4440.0,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-11-13",
+      "price": 4462.0,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-11-16",
+      "price": 4547.0,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-11-17",
+      "price": 4436.0,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-11-18",
+      "price": 4386.0,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-11-19",
+      "price": 4333.0,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-11-20",
+      "price": 4217.0,
+      "source": "Investing.com",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-12-01",
+      "price": 4241.0,
+      "source": "Trading Economics",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-12-02",
+      "price": 4373.0,
+      "source": "Trading Economics",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-12-03",
+      "price": 4300.0,
+      "source": "Trading Economics",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-12-04",
+      "price": 4286.0,
+      "source": "Trading Economics",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-12-07",
+      "price": 4211.0,
+      "source": "Trading Economics",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-12-08",
+      "price": 4138.0,
+      "source": "Trading Economics",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-12-09",
+      "price": 4148.0,
+      "source": "Trading Economics",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-12-10",
+      "price": 4262.0,
+      "source": "Trading Economics",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-12-11",
+      "price": 4263.0,
+      "source": "Trading Economics",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-12-14",
+      "price": 4297.0,
+      "source": "Trading Economics",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-12-15",
+      "price": 4336.0,
+      "source": "Trading Economics",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-12-16",
+      "price": 4384.0,
+      "source": "Trading Economics",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-12-17",
+      "price": 4615.0,
+      "source": "Trading Economics",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-12-18",
+      "price": 4553.0,
+      "source": "Trading Economics",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-12-21",
+      "price": 4675.0,
+      "source": "Trading Economics",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-12-22",
+      "price": 4727.0,
+      "source": "Trading Economics",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-12-24",
+      "price": 4731.0,
+      "source": "Trading Economics",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-12-28",
+      "price": 4754.0,
+      "source": "Trading Economics",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-12-29",
+      "price": 4773.0,
+      "source": "Trading Economics",
+      "currency": "MYR"
+    },
+    {
+      "date": "2026-12-30",
+      "price": 4780.0,
+      "source": "Trading Economics",
+      "currency": "MYR"
+    }
+  ],
+  "cpo_price_updated_at": "2026-12-31T02:30:59.877069+00:00",
+  "cpo_source": "Trading Economics",
+  "stories": [
+    {
+      "id": "kementan perkuat kemitraan perusahaan dan pekebun untuk tingkatkan produktivitas perkebunan",
+      "title": "Kementan Perkuat Kemitraan Perusahaan dan Pekebun untuk Tingkatkan Produktivitas Perkebunan",
+      "url": "https://www.infosawit.com/2026/12/31/kementan-perkuat-kemitraan-perusahaan-dan-pekebun-untuk-tingkatkan-produktivitas-perkebunan/",
+      "source": "InfoSAWIT",
+      "country": "Indonesia",
+      "category": "Policy",
+      "impact": "Positive",
+      "published_at": "2026-12-31T00:55:27+00:00",
+      "lang": "id",
+      "snippet": "InfoSAWIT, JAKARTA – Kementerian Pertanian (Kementan) terus mendorong penguatan kemitraan antara perusahaan perkebunan dan pekebun sebagai salah satu strategi meningkatkan produktivitas usaha [Baca Selengkapnya] The post Kementan Perkuat Kemitraan Perusahaan dan Pekebun untuk Tingkatkan…",
+      "summary": "Kementerian Pertanian (Kementan) terus mendorong penguatan kemitraan antara perusahaan perkebunan dan pekebun. Langkah ini dilakukan sebagai salah satu strategi utama untuk meningkatkan produktivitas usaha perkebunan. Kemitraan yang solid diharapkan dapat memperkuat posisi pekebun dan efisiensi sektor perkebunan secara keseluruhan.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.6-flash"
+    },
+    {
+      "id": "mahasiswa unair kembangkan gagasan filter ispa berbahan serat kelapa sawit dan karbon aktif",
+      "title": "Mahasiswa UNAIR Kembangkan Gagasan Filter ISPA Berbahan Serat Kelapa Sawit dan Karbon Aktif",
+      "url": "https://www.infosawit.com/2026/12/31/mahasiswa-unair-kembangkan-gagasan-filter-ispa-berbahan-serat-kelapa-sawit-dan-karbon-aktif/",
+      "source": "InfoSAWIT",
+      "country": "Indonesia",
+      "category": "Indonesia",
+      "impact": "Neutral",
+      "published_at": "2026-12-31T00:51:07+00:00",
+      "lang": "id",
+      "snippet": "InfoSAWIT, SURABAYA – Limbah biomassa kelapa sawit berpotensi memiliki nilai tambah di luar pemanfaatannya sebagai sumber energi dan bahan baku industri.",
+      "summary": "Mahasiswa UNAIR mengembangkan gagasan inovatif berupa filter ISPA yang memanfaatkan serat kelapa sawit dan karbon aktif. Gagasan ini membuktikan bahwa limbah biomassa kelapa sawit memiliki potensi nilai tambah tinggi di luar pemanfaatannya sebagai sumber energi dan bahan baku industri.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.6-flash"
+    },
+    {
+      "id": "ieu cepa berlaku 2027 sawit indonesia masuk uni eropa dengan bea masuk 0",
+      "title": "IEU-CEPA Berlaku 2027, Sawit Indonesia Masuk Uni Eropa dengan Bea Masuk 0%",
+      "url": "https://www.infosawit.com/2026/12/31/ieu-cepa-berlaku-2027-sawit-indonesia-masuk-uni-eropa-dengan-bea-masuk-0/",
+      "source": "InfoSAWIT",
+      "country": "Indonesia",
+      "category": "Market",
+      "impact": "Neutral",
+      "published_at": "2026-12-31T00:43:40+00:00",
+      "lang": "id",
+      "snippet": "InfoSAWIT, JAKARTA – Mulai 1 Januari 2027, produk minyak sawit Indonesia memperoleh fasilitas bea masuk 0% ke pasar Uni Eropa melalui Indonesia-European [Baca Selengkapnya] The post IEU-CEPA Berlaku 2027, Sawit Indonesia Masuk Uni Eropa dengan Bea Masuk 0% appeared first on InfoSAWIT .",
+      "summary": "Produk minyak sawit Indonesia dipastikan mendapat fasilitas bea masuk 0% ke pasar Uni Eropa mulai 1 Januari 2027 melalui perjanjian IEU-CEPA. Kesepakatan ini menjadi momentum penting untuk meningkatkan daya saing serta memperluas akses pasar ekspor minyak sawit Indonesia di Uni Eropa.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.6-flash"
+    },
+    {
+      "id": "replanting new business palm oil industry",
+      "title": "Replanting new business in the palm oil industry",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV09DZzhpSm9MLTBNSF9seUc4X0NMTy1iOHFLYTJFa191N1BieE5Hemc3RmVpeThuSWlOVXBWdEdNT2VCRmtUa0RxYm5WbXhGVnc1d3F5RWV5eFRtRVJCLU5wTWtRX1ZhTEpuMTRlLTVOZWpSUHN0eGhxV1lwLTZlZnVTQVY2S3pfb0x1NElJZ3lWWVJJRVFsb3JpZzN0Zy0tSlpaYg?oc=5",
+      "source": "The Star",
+      "country": "Malaysia",
+      "category": "Plantation",
+      "impact": "Neutral",
+      "published_at": "2026-12-31T00:11:43+00:00",
+      "lang": "en",
+      "snippet": "Replanting new business in the palm oil industry The Star",
+      "summary": "Peremajaan tanaman (replanting) kini berkembang menjadi peluang bisnis baru yang strategis di dalam industri kelapa sawit. Langkah peremajaan ini penting untuk menjaga keberlanjutan produktivitas dan memperkuat pertumbuhan ekonomi sektor sawit.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.6-flash"
+    },
+    {
+      "id": "harga cpo bergerak variatif di tengah harapan stok malaysia menyusut investor id",
+      "title": "Harga CPO Bergerak Variatif di Tengah Harapan Stok Malaysia Menyusut - investor.id",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa1A3Y3hVZEY4Q2pOZkoxQ0k1RkJ3NWdYbWRZOVVwa013Q3E4V2NnMHI3WGlUZ3F6eDdkLTM0ZU13bE1YQ1FlaW5waWNRNzhNeVZTQ3ZIVDVCVUtUMERmXzJhMjNVaWt0d2V0cXI1MklRcW5hazZ6LXItTkU4WUd1elV5RnA4VWktZWtJcFVyNUZBUWlkWmhKMnR3T2p1VUtaaHRkTA?oc=5",
+      "source": "Google News · Malaysia (Bahasa)",
+      "country": "Malaysia",
+      "category": "Market",
+      "impact": "Neutral",
+      "published_at": "2026-12-30T23:15:12+00:00",
+      "lang": "id",
+      "snippet": "Harga CPO Bergerak Variatif di Tengah Harapan Stok Malaysia Menyusut investor.id",
+      "summary": "Harga CPO dilaporkan bergerak variatif di pasar perdagangan seiring timbulnya harapan akan penurunan stok minyak sawit di Malaysia. Perubahan volume stok di negara produsen utama tersebut menjadi sentimen penting yang memengaruhi arah harga pasar.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.6-flash"
+    },
+    {
+      "id": "cpo futures end mostly higher dcr gains lower production outlook bernama",
+      "title": "CPO Futures End Mostly Higher On DCR Gains, Lower Production Outlook - Bernama",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LeWVUbVk5emIyeU9MX2NoQ19VUDI4bXpONG82SFItZFJhUTdmSnd5dWpBV2tqVTFmaWFVbGd1a2NTcVpob0JTR2dDZkQ1N0dxS190RUtCQUVkVVhmSllWQ1ZCRQ?oc=5",
+      "source": "Google News · Market",
+      "country": "Global",
+      "category": "Market",
+      "impact": "Positive",
+      "published_at": "2026-12-30T20:10:40+00:00",
+      "lang": "en",
+      "snippet": "CPO Futures End Mostly Higher On DCR Gains, Lower Production Outlook Bernama",
+      "summary": "Harga kontrak berjangka CPO sebagian besar ditutup menguat, didorong oleh kenaikan DCR serta perkiraan penurunan produksi. Prospek produksi yang lebih rendah tersebut menjadi pendorong utama yang memberikan sentimen positif bagi pergerakan harga CPO.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.6-flash"
+    },
+    {
+      "id": "malaysian palm oil prices rise despite drop crude oil prices",
+      "title": "Malaysian palm oil prices rise despite a drop in crude oil prices - УкрАгроКонсалт",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQkhORHVCODZvZTl5MjVpcmxHRU1BNG16UkhwU1dGSFhoNHJjRnNCSHRYWXpnZllMYzVLVFRKVGZCVlNhMEZHRHNYVndyUU1NRGlfRk1aOFlFYXpWeVlwclJ4emhFcGh4VEdOeDB5Vk5CMTV3MXdJRlZZV1NwX01zY3VrUWdta2tvSUJwNXB1TjExd1gxLTluMnc4OVBRckt5VzU4?oc=5",
+      "source": "Google News · Malaysia",
+      "country": "Malaysia",
+      "category": "Market",
+      "impact": "Neutral",
+      "published_at": "2026-12-30T12:49:28+00:00",
+      "lang": "en",
+      "snippet": "Malaysian palm oil prices rise despite a drop in crude oil prices УкрАгроКонсалт",
+      "summary": "Harga minyak sawit Malaysia mengalami kenaikan meskipun harga minyak mentah dunia menurun. Penguatan harga sawit ini terjadi di tengah dinamika pergerakan pasar minyak bumi.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.6-flash"
+    },
+    {
+      "id": "harga cpo menguat harga kontrak naik 0 34 untuk pengiriman maret 2027 swa co id",
+      "title": "Harga CPO Menguat, Harga Kontrak Naik 0,34% untuk Pengiriman Maret 2027 - SWA.co.id",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa2VmWmsxNV9mR0NzRWI0QkVEVVhqeVZadDBPRnNaWHFJYUNMaFBpejB4V1VzWnN1QndiYWJYMW1McGx1Y3dLM0RZTEJQVWN1NmRSYlVRNzJXSjlVdFlES0xQSW9SYlg0OVVWSHhCbWwxY2Foa0NiaW1oejRrd2c0V2xvdXZSbm45QXEybWtSemx2dzM5TDBoeW52YzZudzA?oc=5",
+      "source": "Google News · Malaysia (Bahasa)",
+      "country": "Malaysia",
+      "category": "Market",
+      "impact": "Positive",
+      "published_at": "2026-12-30T12:05:00+00:00",
+      "lang": "id",
+      "snippet": "Harga CPO Menguat, Harga Kontrak Naik 0,34% untuk Pengiriman Maret 2027 SWA.co.id",
+      "summary": "Harga CPO menguat dengan harga kontrak naik sebesar 0,34% untuk pengiriman Maret 2027. Kenaikan ini menunjukkan tren positif pada perdagangan CPO untuk masa mendatang.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.6-flash"
+    },
+    {
+      "id": "lewat pendampingan apkasindo koperasi petani sawit di kampar berhasil akses program sarpras bpdp rp3 01 miliar sawitsetara co",
+      "title": "Lewat Pendampingan APKASINDO, Koperasi Petani Sawit di Kampar Berhasil Akses Program Sarpras BPDP Rp3,01 Miliar - sawitsetara.co",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdHpHZ2ZMVUpsQ1pDUF9CUERGa1ljQjNRdmhDYkhHdXV3d3pKUzNFcUlJajh5Nk5Ic0lBRzNzS0dhV2JXX2ZEOE1ReUFKcE9Fc2owTHVvYzZoN0ZaUTZHSkhfQ0VPdHJkREpPYUNBMWJnc2ZGVjZ5SzRLU0VhSjY2MkcwYzBVNWdYdEt4UU8xLWZSSXk0OVNYMWM5NEd1eUFqYmRPZGJGUmc3VEdQZUhsQ0g4NDlaYzAzMEZnVUdzX3g4WS04eUJsREF1R0Z1ZmJmdTVYdUdreVVxZG12MmZqYkhPRllWdW8?oc=5",
+      "source": "Google News · Perkebunan (Bahasa)",
+      "country": "Indonesia",
+      "category": "Plantation",
+      "impact": "Neutral",
+      "published_at": "2026-12-30T10:25:53+00:00",
+      "lang": "id",
+      "snippet": "Lewat Pendampingan APKASINDO, Koperasi Petani Sawit di Kampar Berhasil Akses Program Sarpras BPDP Rp3,01 Miliar sawitsetara.co",
+      "summary": "Koperasi petani sawit di Kampar berhasil mengoperasikan pendampingan dari APKASINDO untuk mengakses dana program sarana dan prasarana BPDP sebesar Rp3,01 miliar. Dukungan ini penting untuk membantu peningkatan fasilitas dan infrastruktur perkebunan milik petani.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.6-flash"
+    },
+    {
+      "id": "gapki kalbar produksi sawit 8 4 juta ton siapkan strategi hadapi 2027",
+      "title": "Gapki Kalbar: Produksi sawit 8,4 juta ton siapkan strategi hadapi 2027",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0xmWENVWVZmaTJlZXQ1LW1XNzNUZ1Z0VDJteThmcEJpQkZrV05HZElUZjJHRVI3WHJPT1R3U29TRmtQRXZuZFlMa251WFBIWVNqWTdHekkzYXNKdDNadl8wdWhUYjJvVDAtbWFENENGXzFvSWc1c19mU3FEbGhhYVpWY0M5RVJISUtXaUFsXzhVQVZmMEdiZ3Z3RUFIcWNZX0M2OHZzMmVOVkxjV2JJ0gGyAUFVX3lxTFBJdU5RTXlxYnp2N05jb0tJX2t1dGU0dlhicGtrLVhkQkxXejJvaFFEZGhZSE16RnZPcHFUcUlWLWVYVVBFa3JUYVVfa0ticGg5cU9JUnlLQ2kxY0pTUWdva1ZqSlZmQ29MLVdZbTZmQmJkMkVON0dFMDFmaHdLQm9ZbTd4RXRySE5QZVlVUWFOSlR1WExBZDNnQkZ4c3NUTVVqZ0VVd0VnY2kzazh1ckNrbEE?oc=5",
+      "source": "ANTARA News",
+      "country": "Indonesia",
+      "category": "Market",
+      "impact": "Neutral",
+      "published_at": "2026-12-30T09:47:37+00:00",
+      "lang": "id",
+      "snippet": "Gapki Kalbar: Produksi sawit 8,4 juta ton siapkan strategi hadapi 2027 ANTARA News",
+      "summary": "GAPKI Kalbar mencatat produksi sawit mencapai 8,4 juta ton dan menyiapkan strategi untuk menghadapi tahun 2027. Persiapan ini dilakukan untuk menjaga keberlanjutan dan produktivitas industri sawit di Kalimantan Barat.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.6-flash"
+    },
+    {
+      "id": "palm oil output southern malaysia falls 23 6",
+      "title": "Palm oil output in southern Malaysia falls 23.6% - УкрАгроКонсалт",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU3JEZzE5V2JNWno0MTBrd2NwWFczOFNrMmpWZVRDbEhNdUpFelRKdjZxQXVWcnZ3T29PSE12WVh6eGFwOU5qQ0pMQlZ3UkRrZ21nVXNvaEk2cThxbjY2ejBHQUZkVFZESUZyVndKMkFISExHUUR1NnFWUGNvN3ZKOVR2dmwzalYxeHJJ?oc=5",
+      "source": "Google News · Malaysia",
+      "country": "Malaysia",
+      "category": "Malaysia",
+      "impact": "Negative",
+      "published_at": "2026-12-30T09:34:13+00:00",
+      "lang": "en",
+      "snippet": "Palm oil output in southern Malaysia falls 23.6% УкрАгроКонсалт",
+      "summary": "Produksi minyak sawit di wilayah selatan Malaysia mengalami penurunan sebesar 23,6%. Penurunan produksi ini mempengaruhi pasokan minyak sawit di kawasan tersebut.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.6-flash"
+    },
+    {
+      "id": "horas harga tbs sawit petani plasma sumut periode 23 29 desember 2026 naik di seluruh kelompok umur",
+      "title": "Horas, Harga TBS Sawit Petani Plasma Sumut Periode 23–29 Desember 2026 Naik di Seluruh Kelompok Umur",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeWN2R29qODNhSmtuMWNRVm0wRkdxYU9PQ3M3VFl4a3FTNG9aWDEyWTRVOFk0TXloMG9IMVdJRGFkUkgzVzhKVmc2ZHVnOHFiYXpkc2NPY2VBc1lEdV80LWs3M1c1c2lRU2FUN3pPektVSjhLRWg0dU5QM1dTZVZFRE92QzRsM3pGWGtsdC1KbkJpV3VzVk1ZV0F2dmFMSV9hZUNHVjNmSkdjem1JMERDMElBcVNZbkxLbVNNRmQwcUgzRkF1?oc=5",
+      "source": "Sawit Indonesia",
+      "country": "Indonesia",
+      "category": "Plantation",
+      "impact": "Positive",
+      "published_at": "2026-12-30T09:25:46+00:00",
+      "lang": "id",
+      "snippet": "Horas, Harga TBS Sawit Petani Plasma Sumut Periode 23–29 Desember 2026 Naik di Seluruh Kelompok Umur Sawit Indonesia",
+      "summary": "Harga TBS sawit untuk petani plasma di Sumatra Utara periode 23–29 Desember 2026 mengalami kenaikan di seluruh kelompok umur tanaman. Peningkatan ini memberi dampak positif langsung bagi tingkat pendapatan petani plasma.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.6-flash"
+    },
+    {
+      "id": "palm oil prices ease malaysia 30 dec 2026",
+      "title": "Palm Oil Prices Ease in Malaysia, 30 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd3JGZWhkRDdFRDZWSXhFSS03MVJaZy1SRjVtVm9HYUo4VUZjOWVRSUlpa1JlM013WGloVGtwa1NvUnhQR2RhR3pRdlE4a2x3OC1ER08tdWlWN1RfVmc0dm1oWDQ3cWJQLVRYemMyMHkxbXNycVVhUEZpUlh2S0prNHJ3YjVvUjQ1T2N0TjgzcElNaGFiWWJxWWxQSQ?oc=5",
+      "source": "CMB News",
+      "country": "Malaysia",
+      "category": "Market",
+      "impact": "Neutral",
+      "published_at": "2026-12-30T08:46:31+00:00",
+      "lang": "en",
+      "snippet": "Palm Oil Prices Ease in Malaysia, 30 Dec 2026 CMB News",
+      "summary": "Harga minyak sawit di Malaysia mengalami penurunan pada tanggal 30 Desember 2026. Perubahan harga ini berdampak langsung pada dinamika perdagangan CPO di pasar.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "harga cpo menguat 0 34 persen di bursa malaysia cwibc co id",
+      "title": "Harga CPO Menguat 0,34 Persen di Bursa Malaysia - cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JTGhpRkVtX0t0cGNRVldaZEdpSEFicUtrTzhDS25BYVBTRDFzNFFuUHFQN1BMUjJaRkEwYS1jaExmMERCT2tFNmV1Yy1fTDhWMDF3U2EtaGhSTHZkZVVkeHc2YmpkRHV6aC1VTk9NcVpoa1Fh?oc=5",
+      "source": "Google News · Malaysia (Bahasa)",
+      "country": "Malaysia",
+      "category": "Market",
+      "impact": "Positive",
+      "published_at": "2026-12-30T08:40:57+00:00",
+      "lang": "id",
+      "snippet": "Harga CPO Menguat 0,34 Persen di Bursa Malaysia cwibc.co.id",
+      "summary": "Harga CPO tercatat menguat sebesar 0,34 persen di Bursa Malaysia. Kenaikan tipis ini menunjukkan adanya pergerakan positif pada komoditas sawit di bursa tersebut.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "palm retreats three day gains profit taking",
+      "title": "Palm retreats from three-day gains on profit-taking",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMVdlcFNuSjR5QWYtOUM4NVAwd25XMnlHdnQ3Ync3d2paVXM2ZGpkaVo0QnpwOFR4SkJqa2dnZ2RJZVBWOFU2SWpqYVFDNzZObmotcDhLcEhubE9mdjZOVXBVU0FKMXkzTHg4ZkNwWmNyRXhfT3lWM0t4UXRGWnNyTGRrOWRwbkNfSmhGblVSVVpYNE5iOGpRU3FwdnFwU3NP0gGmAUFVX3lxTE5WYXlrczlJdW0yVGtFOVowWUdqYnp0Y2FwT2pLbEM4NkYxYlRLSk5hQlZYQWE4N1dEZTVhQXlGWHYxQ2RMUkh0SG5YbmZjMWpkZjJYLXIxeS02YnBJcGE3UWJ4ZlozYWZ5SmUtRHNVVTdFekFMYzduUER4X1l4NVlwdVYwU2RVaWhNMVRPQzJPN2ZmMl9xU1pYd25UWmVNeGlKSmJzTUE?oc=5",
+      "source": "NST Online",
+      "country": "Malaysia",
+      "category": "Malaysia",
+      "impact": "Positive",
+      "published_at": "2026-12-30T07:28:58+00:00",
+      "lang": "en",
+      "snippet": "Palm retreats from three-day gains on profit-taking NST Online",
+      "summary": "Harga minyak sawit turun dari kenaikan yang telah bertahan selama tiga hari akibat aksi ambil untung oleh para pelaku pasar. Penyesuaian harga ini merupakan hal yang wajar dalam aktivitas perdagangan komoditas.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "palm oil prices firm malaysia 30 dec 2026",
+      "title": "Palm Oil Prices Firm in Malaysia, 30 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSlpxLXVTaGpxNXZqbjBDdUlTMjVwQ05XNlVhbmRaVDdpdzB0NlV6V0V2NmhZVnczcGt1eHdIMjlkSzJvbG1PZXdPZ2pPcmJnNmpzR09VYnI5S2pqb1dueTdHcnF6em9rODZERUNSR2s4WDhEUllDUV9VOTZXajBud3BOZlV2OWlzX3drSzJ1emVTdC1q?oc=5",
+      "source": "CMB News",
+      "country": "Malaysia",
+      "category": "Market",
+      "impact": "Neutral",
+      "published_at": "2026-12-30T07:21:38+00:00",
+      "lang": "en",
+      "snippet": "Palm Oil Prices Firm in Malaysia, 30 Dec 2026 CMB News",
+      "summary": "Harga minyak sawit di Malaysia terpantau stabil dan kuat pada 30 Desember 2026. Kondisi ini mencerminkan tetap terjaganya permintaan di pasar sawit.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "momentum revival upstream palm oil industry 2027",
+      "title": "Momentum for the Revival of the Upstream Palm Oil Industry in 2027",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObGpSM19ud3FJek14OW1Ic0ZfU1h1QzRjeUdiMURFN2E5Skx1c2FKZWhQc0F5UjByRzVTQUlTb1pPNkxVRDM0VkVpekF6d21FUmM5X01vMS1SZ1lObUxEOW9VQWhnMUtyRnNzcF84SWdJYU04bTN5b2tDX2xPQWdoWmdqWE5ybW1lTFJZRmxCMHlWZFMyUWhpTw?oc=5",
+      "source": "Sawit Indonesia",
+      "country": "Indonesia",
+      "category": "Indonesia",
+      "impact": "Neutral",
+      "published_at": "2026-12-30T05:20:40+00:00",
+      "lang": "en",
+      "snippet": "Momentum for the Revival of the Upstream Palm Oil Industry in 2027 Sawit Indonesia",
+      "summary": "Industri hulu sawit dinilai memiliki momentum yang tepat untuk bangkit kembali pada tahun 2027. Kebangkitan ini sangat penting bagi pertumbuhan dan penguatan sektor hulu perkebunan sawit.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "kim loong poised benefit tighter palm oil supply 2027",
+      "title": "Kim Loong poised to benefit from tighter palm oil supply in 2027",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZEkxeE55X25DRnFDNjRoU2czZUtDRV9KYjVLcWQ5TEtfaGhqUU5TSE9OSk5nUWNKUTc4ME1aX3Uyb3NkOWVHeEtfS0xOVzJpc1dkV3NSc1NOTGROQ0VLd2JEZV84NUhDM2xNZHlMN1RkWlB0MHdhRGwtWDNicGRSTTVzRGphaEhubUJyODQ4UnFUbUpXWnR0UXl2VnZMUDRjcDFMRGRwaTdWMHp2UDVPSG9WNDQ?oc=5",
+      "source": "KLSE Screener",
+      "country": "Global",
+      "category": "Market",
+      "impact": "Positive",
+      "published_at": "2026-12-30T04:27:46+00:00",
+      "lang": "en",
+      "snippet": "Kim Loong poised to benefit from tighter palm oil supply in 2027 KLSE Screener",
+      "summary": "Perusahaan Kim Loong berada dalam posisi yang menguntungkan untuk mendapat manfaat dari menyusutnya pasokan minyak sawit pada tahun 2027. Situasi pasokan yang ketat ini berpotensi memengaruhi kinerja bisnis perusahaan di tengah dinamika pasar.",
+      "summary_type": "ai",
+      "summary_model": "gemini-3.5-flash-lite"
+    }
+  ],
+  "health": {
+    "feed_error_count": 0,
+    "tbs_error_count": 0,
+    "cpo_error_count": 0,
+    "summary_error_count": 3,
+    "sources_total": 15,
+    "sources_failed": 0,
+    "rejected_price_count": 1,
+    "stages": {
+      "feeds": "ok",
+      "tbs": "ok",
+      "cpo": "ok",
+      "master": "ok",
+      "summaries": "ok"
+    }
+  }
+}
