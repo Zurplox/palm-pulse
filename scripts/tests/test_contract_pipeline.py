@@ -87,7 +87,8 @@ def ai(model, prompt, max_tokens, **kwargs):
                 "- Harga CPO bergerak naik pada perdagangan pekan ini.\n"
                 "- Kebijakan biodiesel B50 masih menjadi penggerak utama pasar.")
     items = json.loads(prompt[prompt.index("["):])
-    return json.dumps([{"id": it["id"], "summary": "Ringkasan AI lengkap. " * 4}
+    return json.dumps([{"id": it["id"], "summary": "Ringkasan AI lengkap. " * 4,
+                        "details": "Konteks tambahan menjelaskan perkembangan ini. Dampaknya bergantung pada tindak lanjut pasar."}
                        for it in items])
 
 
@@ -163,12 +164,14 @@ class GeneratedEditionPassesQa(unittest.TestCase):
         # makes this test pass without exercising any AI code at all.
         self.assertEqual(data["master_summary_type"], "ai")
         self.assertEqual(data["ai_summary_count"], data["story_count"])
+        self.assertTrue(all(story["summary_details"] for story in data["stories"]))
 
     def test_dead_api_key_edition_passes_the_gate(self):
         data = self.generate(dead_key, prices())
         self.gate()
         self.assert_android_can_decode(data)
         self.assertEqual(data["master_summary_type"], "extract")
+        self.assertNotIn("summary_details", data["stories"][0])
 
     def test_edition_without_any_price_passes_the_gate(self):
         data = self.generate(ai, [])
