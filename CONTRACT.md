@@ -34,7 +34,8 @@ below on every CI run and fails the build if it drifts.
 Everything else the app reads is nullable and may be omitted: `timezone`,
 `market_signal`, `gemini_enabled`, `ai_model`, `master_summary_type`,
 `ai_summary_count`, `tbs_prices`, `tbs_price_updated_at`, the optional story
-fields, every `tbs_prices[]` field, and all CPO chart fields.
+fields (including `stories[].summary_details` for the website’s per-story
+“More details” disclosure), every `tbs_prices[]` field, and all CPO chart fields.
 
 ## String vocabularies the app matches on
 
